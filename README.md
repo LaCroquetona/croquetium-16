@@ -263,6 +263,7 @@ La carpeta `circuitos/` tiene la CPU dibujada en [Digital](https://github.com/hn
   - El camino de la ALU: `camino4.dig` (un 74HC157 y un 74HC86 para 4 bits) y `camino_chips.dig` (cuatro de esos y un 74HC08 para los 16 bits).
   - La suma: `suma4.dig` (un 74HC283) y `suma_chips.dig` (cuatro en cadena, el acarreo de uno entra en el siguiente).
   - El núcleo entero de la ALU: `nucleo4.dig` es una rebanada de 4 bits (sus dos caminos, su suma, AND con un 74HC08, F con un 74HC157, NO con un 74HC86 y mitad con otro 74HC157) y `nucleo_chips.dig` pone cuatro en fila más lo del bit 17 (un 74HC08, un 74HC32 y tres 74HC157). Pasa el mismo test que `logica/alu_nucleo.dig`: 41 chips.
+  - La ALU entera: `alu_chips.dig` junta el núcleo con el control. La ROM de la ALU va como chip de verdad (`sst39sf010.dig`, una SST39SF010A con la tabla de las 32 operaciones dentro); un 74HC27 detecta las divisiones entre 2 y saca el cin, un 74HC02 enciende y apaga rotar y encadenar, un 74HC157 deja pasar el carry nuevo solo en las operaciones de ALU y un 74HC175 guarda los tres biestables. Pasa el mismo test que `logica/alu.dig`: 46 chips.
 
 Cómo están dibujados:
 
@@ -429,7 +430,7 @@ Si algún día hace falta más velocidad, hay tres opciones:
 
 - Comparar también M, N y el carry ciclo a ciclo, y probar con programas aleatorios.
 - Decidir si los movimientos (`A => C`, `M => B`) dejan de pisar el carry.
-- Pasar los bloques de Digital a chips 74HC reales (Digital tiene librería 74xx), con los mismos tests.
+- Pasar el resto de bloques de Digital a chips 74HC reales (la ALU ya está), con los mismos tests.
 - Contar chips y medir la ruta crítica con los datos de cada chip.
 - Montar la CPU mínima en protoboard.
 - Vídeo en hardware: la señal VGA de 640×480 a 60 Hz, cómo comparten la CPU y el vídeo la RAM de pantalla, y modos con tiles más adelante.
