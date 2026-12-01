@@ -259,7 +259,9 @@ El `.hex` usa el formato v2.0 raw de Logisim, que también lee Digital.
 La carpeta `circuitos/` tiene la CPU dibujada en [Digital](https://github.com/hneemann/Digital), un simulador de lógica gratuito hecho en Java. Está partida en dos:
 
 - `circuitos/logica/`: la CPU entera con componentes genéricos (registros, multiplexores, sumadores). Es la que se describe abajo.
-- `circuitos/chips/`: los mismos bloques pasados a chips 74HC reales, con sus patas numeradas, y los mismos tests. De momento está el camino de la ALU: `camino4.dig` (un 74HC157 y un 74HC86 para 4 bits) y `camino_chips.dig` (cuatro de esos y un 74HC08 para los 16 bits).
+- `circuitos/chips/`: los mismos bloques pasados a chips 74HC reales, con sus patas numeradas, y los mismos tests. De momento está:
+  - El camino de la ALU: `camino4.dig` (un 74HC157 y un 74HC86 para 4 bits) y `camino_chips.dig` (cuatro de esos y un 74HC08 para los 16 bits).
+  - La suma: `suma4.dig` (un 74HC283) y `suma_chips.dig` (cuatro en cadena, el acarreo de uno entra en el siguiente).
 
 Cómo están dibujados:
 
