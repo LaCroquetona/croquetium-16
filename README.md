@@ -262,6 +262,7 @@ La carpeta `circuitos/` tiene la CPU dibujada en [Digital](https://github.com/hn
 - `circuitos/chips/`: los mismos bloques pasados a chips 74HC reales, con sus patas numeradas, y los mismos tests. De momento está:
   - El camino de la ALU: `camino4.dig` (un 74HC157 y un 74HC86 para 4 bits) y `camino_chips.dig` (cuatro de esos y un 74HC08 para los 16 bits).
   - La suma: `suma4.dig` (un 74HC283) y `suma_chips.dig` (cuatro en cadena, el acarreo de uno entra en el siguiente).
+  - El núcleo entero de la ALU: `nucleo4.dig` es una rebanada de 4 bits (sus dos caminos, su suma, AND con un 74HC08, F con un 74HC157, NO con un 74HC86 y mitad con otro 74HC157) y `nucleo_chips.dig` pone cuatro en fila más lo del bit 17 (un 74HC08, un 74HC32 y tres 74HC157). Pasa el mismo test que `logica/alu_nucleo.dig`: 41 chips.
 
 Cómo están dibujados:
 
