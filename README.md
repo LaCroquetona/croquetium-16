@@ -23,12 +23,13 @@ Todavía no hay nada montado en protoboard. Vídeo, teclado de verdad y el BASIC
 7. [El teclado](#el-teclado)
 8. [El ensamblador](#el-ensamblador)
 9. [El IDE y el emulador](#el-ide-y-el-emulador)
-10. [Los circuitos en Digital](#los-circuitos-en-digital)
-11. [Bloque a bloque](#bloque-a-bloque)
-12. [La palabra de control](#la-palabra-de-control)
-13. [Velocidad](#velocidad)
-14. [Qué falta](#qué-falta)
-15. [De dónde sale cada idea](#de-dónde-sale-cada-idea)
+10. [Demos y rendimiento](#demos-y-rendimiento)
+11. [Los circuitos en Digital](#los-circuitos-en-digital)
+12. [Bloque a bloque](#bloque-a-bloque)
+13. [La palabra de control](#la-palabra-de-control)
+14. [Velocidad](#velocidad)
+15. [Qué falta](#qué-falta)
+16. [De dónde sale cada idea](#de-dónde-sale-cada-idea)
 
 ## La máquina en resumen
 
@@ -253,6 +254,22 @@ python croquetium.py --rom-alu --rom-sistema            escribe las ROMs en .hex
 ```
 
 El `.hex` usa el formato v2.0 raw de Logisim, que también lee Digital.
+
+## Demos y rendimiento
+
+Programas para ver hasta dónde llega la máquina. Todos pintan en 320×240. Los tiempos son a 1 MHz, la velocidad que se espera del hardware (ver [Velocidad](#velocidad)), con los ciclos contados por el emulador.
+
+| Programa | Qué hace | Ciclos | A 1 MHz |
+|---|---|---|---|
+| `sierpinski.cro` | Triángulo de Sierpinski, 16 píxeles por palabra y sin saltos | 49.888 | 0,05 s |
+| `dragon.cro` | Curva del dragón: 4096 tramos, el giro sale de `n & -n` | 512.177 | 0,5 s |
+| `criba.cro` | Criba de Eratóstenes sobre la pantalla: 76.800 números, cuenta 7.550 primos | 1.258.469 | 1,3 s |
+| `mandelbrot.cro` | Conjunto de Mandelbrot entero, 32 vueltas | 9.907.315 | 9,9 s |
+| `mandelbrot_zoom.cro` | 10 fotos acercándose al Mandelbrot pequeño de la antena | 66.504.480 | 66 s |
+
+**Mandelbrot sin multiplicar.** Al arrancar hace una tabla de cuadrados de 32K palabras en M[0x8000] a M[0xFFFF] (438.309 ciclos). Los cuadrados salen de la tabla y el producto también: 2xy = (x+y)² - x² - y². Son tres lecturas por vuelta, unas 45 instrucciones. El corazón y el círculo grande se reconocen con su fórmula sin dar las 32 vueltas, y la mitad de abajo se copia en espejo. Va en coma fija con 2048 = 1.0: el zoom llega a ×22 antes de que se note el redondeo; más hondo haría falta coma fija de 32 bits con `ENCADENAR`.
+
+**Criba.** La pantalla es la tabla de bits. Por cada primo prepara 16 nodos, uno por bit, con la máscara, cuánto avanzar y a qué nodo se llega, así que el bucle de tachar solo sigue punteros: 6 instrucciones por número.
 
 ## Los circuitos en Digital
 

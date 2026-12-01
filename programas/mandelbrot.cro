@@ -1,0 +1,336 @@
+// Conjunto de Mandelbrot en 320x240 (pon la pantalla en 320x240).
+// Para cada pixel c se repite z = z*z + c desde z = 0. Si |z| llega a 2 se escapa
+// y el pixel sale blanco o negro segun las vueltas que ha dado (las bandas);
+// si aguanta 32 vueltas se queda negro: es del conjunto.
+//
+// Numeros con coma fija: 2048 = 1.0, asi que de -16 a 16 con 3 decimales.
+//
+// Croquetium no multiplica, asi que:
+// 1. Al arrancar hace una tabla de cuadrados: M[0xC000 + v] = v*v / 4096, que en
+//    coma fija es la mitad de v al cuadrado. Ocupa M[0x8000] a M[0xFFFF].
+// 2. x*x y y*y salen de la tabla, y x*y tambien: 2xy = (x+y)^2 - x^2 - y^2.
+//    Tres lecturas por vuelta en vez de tres multiplicaciones.
+// 3. Los dos trozos grandes de dentro (el corazon y el circulo de la izquierda) se
+//    reconocen con su formula sin dar las 32 vueltas.
+// 4. La mitad de abajo es la de arriba en espejo: solo se calculan 120 filas.
+
+// T[v] = v*v/4096 para v de 0 a 8191, en M[0xC000+v] y M[0xC000-v].
+// v*v = 4096q + r, y al pasar de v a v+1 se suma d = 2v+1 = 4096dq + dr.
+@16384
+-A => B
+@pp
+B => M
+@pn
+B => M
+@q
+0 => M
+@r
+0 => M
+@dq
+0 => M
+@dr
+1 => M
+@8191
+A => B
+@quedan
+B => M
+(CUADRADO)
+@q
+M => B
+@pp
+M => A
+B => M
+@pn
+M => A
+B => M
+@pp
+M+1 => M
+@pn
+M-1 => M
+@dr
+M => B
+@r
+M+B => M
+@dq
+M => B
+@q
+M+B => M
+@4096
+A => B
+@SIN_Q
+A => C
+@r
+M-B <0
+M-B => M
+@q
+M+1 => M
+(SIN_Q)
+@2
+A => B
+@dr
+M+B => M
+@4096
+A => B
+@SIN_DQ
+A => C
+@dr
+M-B <0
+M-B => M
+@dq
+M+1 => M
+(SIN_DQ)
+@CUADRADO
+A => C
+@quedan
+M-1 => M >=0
+
+// de 4 en adelante: 16383, ya se ha escapado y la suma de dos no se desborda
+@8191
+A => B
+@quedan
+B => M
+@16383
+A => B
+PC+1 => C
+@pp
+M => A
+B => M
+@pn
+M => A
+B => M
+@pp
+M+1 => M
+@pn
+M-1 => M
+@quedan
+M-1 => M >=0
+
+// la imagen: x de -2.375 a 1.06, y de -1.28 a 1.28, un pixel = 22/2048
+@32767
+A+1 => B
+@p
+B => M          // fila de arriba
+@4780
+A+B => B
+@e
+B => M          // su espejo abajo
+@2629
+-A => B
+@cy
+B => M
+@120
+A => B
+@filas
+B => M
+
+(FILA)
+@4864
+-A => B
+@cx
+B => M
+@20
+A => B
+@palabras
+B => M
+
+(PALABRA)
+@pal
+0 => M
+@16
+A => B
+@bits
+B => M
+
+(PIXEL)
+// circulo de la izquierda: (x+1)^2 + y^2 < 1/16
+@DENTRO
+A => C
+@cy
+M => B
+@16384
+B-A => A
+M => B
+@ty
+B => M
+@cx
+M => B
+@2048
+A+B => B
+@16384
+B-A => A
+M => B
+@ty
+M+B => B
+@64
+B-A <0
+
+// corazon: con x' = x - 1/4 y q = x'^2 + y^2, esta dentro si q(q + x') <= y^2/4
+@cx
+M => B
+@512
+B-A => B
+@xp
+B => M
+@16384
+B-A => A
+M => B
+@ty
+M+B => B
+@h
+B => M          // h = q/2
+@NO_CORAZON
+A => C
+@1024
+B-A >=0         // q >= 1: queda lejos
+@h
+2M => B
+@xp
+M+B => B
+@bq
+B => M          // q + x'
+@16384
+B-A => A
+M => B
+@tb
+B => M
+@h
+2M => B
+@16384
+B-A => A
+M => B
+@tb
+M+B => M        // T[q] + T[q+x']
+@h
+2M => B
+@bq
+M+B => B
+@16384
+B-A => A
+M => B
+@tb
+B-M => B        // q(q+x') = T[2q+x'] - T[q] - T[q+x']
+@DENTRO
+A => C
+@ty
+M-2B >=0
+(NO_CORAZON)
+
+@cx
+M => B
+@x
+B => M
+@cy
+M => B
+@y
+B => M
+@31
+A => B
+@vueltas
+B => M
+
+(VUELTA)
+@FUERA
+A => C
+@x
+M => B
+@16384
+B-A => A
+M => B
+@xx
+B => M
+@y
+M => B
+@16384
+B-A => A
+M => B
+@yy
+B => M
+@xx
+M+B => B
+@4096
+B-A >=0         // x^2 + y^2 >= 4
+@x
+M => B
+@y
+M+B => B
+@16384
+B-A => A
+M => B
+@xx
+B-M => B
+@yy
+B-M => B        // x*y
+@cy
+M+2B => B
+@y
+B => M
+@yy
+M => B
+@xx
+2M-2B => B
+@cx
+M+B => B
+@x
+B => M
+@VUELTA
+A => C
+@vueltas
+M-1 => M >0
+
+(DENTRO)
+@b
+0 => M
+@SIGUIENTE
+A => C
+jmp
+(FUERA)
+@1
+A => B
+@vueltas
+M&B => B
+@b
+B => M
+(SIGUIENTE)
+@b
+M => B
+@pal
+2M+B => M
+@22
+A => B
+@cx
+M+B => M
+@PIXEL
+A => C
+@bits
+M-1 => M >0
+
+@p
+M => B
+@pal
+M => N
+@e
+M => B
+@pal
+M => N
+@p
+M+1 => M
+@e
+M+1 => M
+@PALABRA
+A => C
+@palabras
+M-1 => M >0
+
+@40
+A => B
+@e
+M-B => M
+@22
+A => B
+@cy
+M+B => M
+@FILA
+A => C
+@filas
+M-1 => M >0
+PARA

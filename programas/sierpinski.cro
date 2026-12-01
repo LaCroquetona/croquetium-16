@@ -1,0 +1,112 @@
+// Triangulo de Sierpinski en 320x240 (pon la pantalla en 320x240).
+// El pixel (x, y) es blanco si x & y = 0.
+//
+// Prueba de velocidad: no va pixel a pixel sino palabra a palabra, 16 pixeles de golpe.
+// Con x = 16k + j, x & y = 0 si (k & y/16) = 0 y (j & y%16) = 0.
+// - La parte de j es una tabla de 16 palabras en N[0..15], una por cada y%16.
+// - La parte de k elige entre esa palabra y 0 sin saltos: M[0] es la palabra
+//   de la fila y M[1..15] valen 0, asi que basta con leer M[k & y/16].
+// Sale a 8 instrucciones por palabra.
+
+// M[1..15] = 0
+@15
+PC+1 => C
+0 => M
+A-1 => A >0
+
+// tabla[r] en N[r]: el bit 15-j vale 1 si j & r = 0
+@15
+A => B
+@r
+B => M
+(TABLA)
+@w
+0 => M
+@15
+A => B
+@c
+B => M
+(BIT)
+@c
+!M => B         // los 4 bits bajos de !c son 15-c = j
+@r
+M&B => B
+@UNO
+A => C
+@w
+2M => M
+B =0
+@SIGUE
+A => C
+jmp
+(UNO)
+@w
+M+1 => M
+(SIGUE)
+@BIT
+A => C
+@c
+M-1 => M >=0
+@r
+M => B
+@w
+M => N
+@TABLA
+A => C
+@r
+M-1 => M >=0
+
+// la pantalla, fila a fila; cada fila se rellena de la palabra 19 a la 0
+@240
+A => B
+@filas
+B => M
+@32767
+A+1 => B
+@19
+A+B => B
+@p
+B => M
+@y
+0 => M
+
+(FILA)
+@15
+A => B
+@y
+M&B => B
+@0
+N => M          // M[0] = tabla[y%16]
+@y
+M/2 => B
+B/2 => B
+B/2 => B
+B/2 => B
+@yalto
+B => M
+@19
+A => B
+@k
+B => M
+@p
+M => B
+PC+1 => C
+@yalto
+M => N          // la casilla de pantalla hace de apoyo: se pisa justo despues
+@k
+M&N => A
+M => N
+B-1 => B
+@k
+M-1 => M >=0
+@40
+A+B => B        // ultima palabra de la fila siguiente
+@p
+B => M
+@y
+M+1 => M
+@FILA
+A => C
+@filas
+M-1 => M >0
+PARA
