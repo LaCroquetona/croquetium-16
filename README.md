@@ -6,7 +6,7 @@ Ahora mismo hay:
 
 - Un **ensamblador y emulador** en Python (`croquetium.py`).
 - Un **IDE** de escritorio para escribir programas y ejecutarlos paso a paso (`croquetium_ide.py`).
-- La **CPU entera en el simulador Digital**, bloque a bloque, con tests que la comparan ciclo a ciclo con el emulador (`circuitos/`).
+- La **CPU entera en el simulador Digital**, bloque a bloque, con tests que la comparan ciclo a ciclo con el emulador (`circuitos/logica/`), y ya empezando a pasar a chips 74HC (`circuitos/chips/`).
 
 Todavía no hay nada montado en protoboard. Vídeo, teclado de verdad y el BASIC vienen después.
 
@@ -256,7 +256,10 @@ El `.hex` usa el formato v2.0 raw de Logisim, que también lee Digital.
 
 ## Los circuitos en Digital
 
-La carpeta `circuitos/` tiene la CPU dibujada en [Digital](https://github.com/hneemann/Digital), un simulador de lógica gratuito hecho en Java. Por ahora usa componentes genéricos (registros, multiplexores, sumadores), todavía no chips 74HC.
+La carpeta `circuitos/` tiene la CPU dibujada en [Digital](https://github.com/hneemann/Digital), un simulador de lógica gratuito hecho en Java. Está partida en dos:
+
+- `circuitos/logica/`: la CPU entera con componentes genéricos (registros, multiplexores, sumadores). Es la que se describe abajo.
+- `circuitos/chips/`: los mismos bloques pasados a chips 74HC reales, con sus patas numeradas, y los mismos tests. De momento está el camino de la ALU: `camino4.dig` (un 74HC157 y un 74HC86 para 4 bits) y `camino_chips.dig` (cuatro de esos y un 74HC08 para los 16 bits).
 
 Cómo están dibujados:
 
@@ -270,7 +273,7 @@ Cómo están dibujados:
 **Tests.** Cada archivo lleva los suyos. Los de `cpu.dig` cargan los programas de `programas/` (más dos de prueba) y comparan A, B, C y PC en cada ciclo con lo que da el emulador. Un cable mal puesto en cualquier camino que usen esos programas hace fallar el test. Se pasan desde el menú de tests de Digital o por consola:
 
 ```
-java -cp Digital.jar CLI test -circ circuitos/cpu.dig
+java -cp Digital.jar CLI test -circ circuitos/logica/cpu.dig
 ```
 
 **Para verlo funcionar:** abre `cpu.dig` y arranca la simulación. Cada clic en `Clk` cambia el reloj (dos clics, un ciclo). Con `manual` a 1, el reloj avanza con el botón `paso`. Las salidas PC, A, B y C enseñan los registros.
