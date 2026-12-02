@@ -26,10 +26,11 @@ Todavía no hay nada montado en protoboard. Vídeo, teclado de verdad y el BASIC
 10. [Demos y rendimiento](#demos-y-rendimiento)
 11. [Los circuitos en Digital](#los-circuitos-en-digital)
 12. [Bloque a bloque](#bloque-a-bloque)
-13. [La palabra de control](#la-palabra-de-control)
-14. [Velocidad](#velocidad)
-15. [Qué falta](#qué-falta)
-16. [De dónde sale cada idea](#de-dónde-sale-cada-idea)
+13. [La ALU en chips](#la-alu-en-chips)
+14. [La palabra de control](#la-palabra-de-control)
+15. [Velocidad](#velocidad)
+16. [Qué falta](#qué-falta)
+17. [De dónde sale cada idea](#de-dónde-sale-cada-idea)
 
 ## La máquina en resumen
 
@@ -288,11 +289,7 @@ Sale a unas 35 instrucciones por vuelta (la primera versión iba a 45 y tardaba 
 La carpeta `circuitos/` tiene la CPU dibujada en [Digital](https://github.com/hneemann/Digital), un simulador de lógica gratuito hecho en Java. Está partida en dos:
 
 - `circuitos/logica/`: la CPU entera con componentes genéricos (registros, multiplexores, sumadores). Es la que se describe abajo.
-- `circuitos/chips/`: los mismos bloques pasados a chips 74HC reales, con sus patas numeradas, y los mismos tests. De momento está:
-  - El camino de la ALU: `camino4.dig` (un 74HC157 y un 74HC86 para 4 bits) y `camino_chips.dig` (cuatro de esos y un 74HC08 para los 16 bits).
-  - La suma: `suma4.dig` (un 74HC283) y `suma_chips.dig` (cuatro en cadena, el acarreo de uno entra en el siguiente).
-  - El núcleo entero de la ALU: `nucleo4.dig` es una rebanada de 4 bits (sus dos caminos, su suma, AND con un 74HC08, F con un 74HC157, NO con un 74HC86 y mitad con otro 74HC157) y `nucleo_chips.dig` pone cuatro en fila más lo del bit 17 (un 74HC08, un 74HC32 y tres 74HC157). Pasa el mismo test que `logica/alu_nucleo.dig`: 41 chips.
-  - La ALU entera: `alu_chips.dig` junta el núcleo con el control. La ROM de la ALU va como chip de verdad (`sst39sf010.dig`, una SST39SF010A con la tabla de las 32 operaciones dentro); un 74HC27 detecta las divisiones entre 2 y saca el cin, un 74HC02 enciende y apaga rotar y encadenar, un 74HC157 deja pasar el carry nuevo solo en las operaciones de ALU y un 74HC175 guarda los tres biestables. Pasa el mismo test que `logica/alu.dig`: 46 chips.
+- `circuitos/chips/`: los mismos bloques pasados a chips 74HC reales, con sus patas numeradas y los mismos tests. De momento está la ALU entera, 46 chips: ver [La ALU en chips](#la-alu-en-chips).
 
 Cómo están dibujados:
 
@@ -401,6 +398,59 @@ Va como en Ben Eater: automático (`Clk`) o paso a paso (botón `paso`), según 
 
 En protoboard serían tres 555 y unas puertas.
 
+## La ALU en chips
+
+La ALU de `logica/alu.dig` pasada a chips reales en `circuitos/chips/`: 46 chips, todos 74HC menos la ROM. Cada archivo lleva el mismo test que su versión lógica y todos pasan. Será la primera placa.
+
+| Pieza | Chips | Cuántos |
+|---|---|---|
+| Caminos de X e Y | un 74HC157 y un 74HC86 por cada 4 bits, y un 74HC08 para los extremos | 17 |
+| Suma | 74HC283 | 4 |
+| AND, F, NO y mitad | 74HC08, 74HC157, 74HC86 y 74HC157 por cada 4 bits | 16 |
+| Bit 17 y extremos | un 74HC32 y tres 74HC157 | 4 |
+| Control | SST39SF010A, 74HC27, 74HC02, 74HC157 y 74HC175 | 5 |
+| **Total** | | **46** |
+
+### Camino
+
+![Camino de 4 bits](docs/img/chips/camino4.png)
+
+Cada 4 bits de una entrada pasan por un 74HC157 y un 74HC86. El 157 elige entre el número tal cual o doblado (cada bit coge el de su derecha), y su pata G a 1 pone la salida a 0: así hace s y z con un solo chip. Las cuatro XOR del 86 dan la vuelta a los bits cuando n vale 1.
+
+![Camino de 16 bits](docs/img/chips/camino_chips.png)
+
+Cuatro trozos en fila (`camino_chips.dig`). Un 74HC08 saca el bit que entra por abajo al doblar (bit 15 y rotar) y el que se cae (bit 15 y s). En el núcleo ese 08 lo comparten X e Y.
+
+### Suma
+
+![Suma de 16 bits](docs/img/chips/suma_chips.png)
+
+Cuatro 74HC283 (sumadores de 4 bits) en cadena: el acarreo de cada uno entra en el siguiente. La resta sale como en Hack: x - y = !(!x + y).
+
+### Núcleo en rebanadas
+
+![Rebanada de 4 bits](docs/img/chips/nucleo4.png)
+
+El núcleo va cortado en rebanadas de 4 bits, como el 74181 (`nucleo4.dig`). Cada una lleva sus dos caminos, su suma, el AND (74HC08), F (74HC157: AND o suma), NO (74HC86) y mitad (74HC157: tal cual o un bit a la derecha). Nueve chips por rebanada.
+
+![Núcleo de 16 bits](docs/img/chips/nucleo_chips.png)
+
+Cuatro rebanadas en fila (`nucleo_chips.dig`). Entre ellas solo pasan tres cables: el acarreo de la suma y el bit que entra al doblar, hacia los bits altos, y el bit que entra al dividir, hacia los bajos. Debajo van los extremos: el 74HC08 de los dos caminos, un 74HC32 que junta los bits que se caen y tres 74HC157 de un canal que eligen el bit 17, lo que entra por arriba al dividir y lo que va al carry. Esos tres 157 van casi vacíos; en la placa se pueden cambiar por algo más pequeño.
+
+### Control y ALU entera
+
+![ALU en chips](docs/img/chips/alu_chips.png)
+
+`alu_chips.dig` junta el núcleo con el control:
+
+- **ROM de la ALU:** una SST39SF010A (flash de 70 ns) con la tabla en las 32 primeras casillas. A0-A4 reciben la operación; el resto de direcciones, ~CE y ~OE van a masa, y ~WE a VCC. En la placa ~CE, ~OE y ~WE irán a pines aparte para grabarla sin sacarla. Está dibujada como chip propio, con su patillaje, en `sst39sf010.dig`.
+- **74HC27** (tres NOR de 3 entradas): una hace de inversor (!O3), otra saca `mitad` = NOR(!O3, O0, O4) y la tercera el cin = NOR(/encadenar, /carry), que es encadenar AND carry.
+- **74HC175:** los tres biestables (rotar, encadenar y carry) con el mismo reloj. Su reset (~CL) está de momento a VCC; irá al reset de la CPU, porque al encender un biestable arranca con cualquier valor.
+- **74HC02** (cuatro NOR): rotar y encadenar se encienden con SI, se apagan con NO y si no se quedan como estaban: D = NOR(NO, NOR(SI, Q)).
+- **74HC157:** deja pasar el cout al carry solo con `esALU` = 1; si no, el biestable vuelve a guardar el que tenía.
+
+**Pruebas.** Además del test de cada archivo, la ALU entera pasa 6000 ciclos al azar sacados del emulador y el núcleo 24 576 filas con las 32 operaciones. Para ver que los tests pillan fallos se estropearon chips a propósito (un 86 por un 32, el 02 por un 32, el 27 por un 11, un bit de la ROM): siempre fallan. Lo que no miran son tiempos ni electricidad; eso se mide en la placa.
+
 ## La palabra de control
 
 Son 34 bits que salen del decodificador y van a todos los bloques:
@@ -459,6 +509,7 @@ Si algún día hace falta más velocidad, hay tres opciones:
 
 - Comparar también M, N y el carry ciclo a ciclo, y probar con programas aleatorios.
 - Decidir si los movimientos (`A => C`, `M => B`) dejan de pisar el carry.
+- La ALU en KiCad y su placa, y después un datasheet de la ALU con sus tiempos.
 - Pasar el resto de bloques de Digital a chips 74HC reales (la ALU ya está), con los mismos tests.
 - Contar chips y medir la ruta crítica con los datos de cada chip.
 - Montar la CPU mínima en protoboard.
