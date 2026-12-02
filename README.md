@@ -237,6 +237,7 @@ Hace falta Python 3 con Tkinter (el instalador normal de Python en Windows ya lo
   - Las RAM M y N se recorren enteras, siguiendo a A o B o fijas en una dirección.
   - Vista tablero: los bits de varias palabras como una rejilla.
   - Pestaña Pantalla: enseña la pantalla en 640×480 o 320×240 mientras corre el programa; al pasar el ratón dice el píxel, la casilla de N y el bit. Con un clic en ella, el teclado del portátil escribe en TECLA.
+  - Pestaña Benchmarks: mide los programas de `programas/benchmarks/` (ver [Demos y rendimiento](#demos-y-rendimiento)).
   - Casilla "Fuente en M": con ella marcada, cada reset carga `fuente.txt` en M.
   - Pestaña Fuente: las 256 letras dibujadas; al pasar el ratón dice el código, qué es y dónde está en M. Con un clic copia el código y la abre en el editor de al lado, donde se pinta píxel a píxel (espejo, invertir, mover). Lo que cambias entra ya en M; "Guardar fuente.txt" lo deja en el archivo.
   - Pestaña Diseño: pantallas de texto de 40×30 dibujadas con la fuente, como los editores de PICO-8 o TIC-80. Lápiz, texto, cajas (fina, doble, redonda o pegada al borde), líneas que se unen solas con las cajas (┬ ├ ╠ ┼...), relleno y Ctrl+Z. Se guardan como `.pan`, se ven en la pestaña Pantalla o se convierten en un `.cro` que las pinta.
@@ -257,19 +258,30 @@ El `.hex` usa el formato v2.0 raw de Logisim, que también lee Digital.
 
 ## Demos y rendimiento
 
-Programas para ver hasta dónde llega la máquina. Todos pintan en 320×240. Los tiempos son a 1 MHz, la velocidad que se espera del hardware (ver [Velocidad](#velocidad)), con los ciclos contados por el emulador.
+Programas para ver hasta dónde llega la máquina, en `programas/benchmarks/`: cada uno en dos versiones, `320/` y `640/`. Los tiempos son a 1 MHz, la velocidad que se espera del hardware (ver [Velocidad](#velocidad)), con los ciclos contados por el emulador.
 
-| Programa | Qué hace | Ciclos | A 1 MHz |
-|---|---|---|---|
-| `sierpinski.cro` | Triángulo de Sierpinski, 16 píxeles por palabra y sin saltos | 49.888 | 0,05 s |
-| `dragon.cro` | Curva del dragón: 4096 tramos, el giro sale de `n & -n` | 512.177 | 0,5 s |
-| `criba.cro` | Criba de Eratóstenes sobre la pantalla: 76.800 números, cuenta 7.550 primos | 1.258.469 | 1,3 s |
-| `mandelbrot.cro` | Conjunto de Mandelbrot entero, 32 vueltas | 9.907.315 | 9,9 s |
-| `mandelbrot_zoom.cro` | 10 fotos acercándose al Mandelbrot pequeño de la antena | 66.504.480 | 66 s |
+| Programa | 320×240 | A 1 MHz | 640×480 | A 1 MHz |
+|---|---|---|---|---|
+| `sierpinski.cro`: Sierpinski, 16 píxeles por palabra y sin saltos | 49.888 | 0,05 s | 213.633 | 0,21 s |
+| `dragon.cro`: curva del dragón, el giro sale de `n & -n` | 4.096 tramos: 210.028 | 0,21 s | 32.768 tramos: 1.458.284 | 1,46 s |
+| `criba.cro`: criba de Eratóstenes sobre la pantalla | 76.800 números, 7.550 primos: 594.091 | 0,59 s | 307.200 números, 26.588 primos: 2.387.393 | 2,39 s |
+| `mandelbrot.cro`: Mandelbrot entero | 32 vueltas: 6.635.640 | 6,6 s | 48 vueltas: 27.949.300 | 28 s |
+| `mandelbrot_zoom.cro`: zoom al Mandelbrot pequeño de la antena | 10 fotos, hasta ×22: 23.095.195 | 23 s | 11 fotos, hasta ×44: 119.555.446 | 2 min |
 
-**Mandelbrot sin multiplicar.** Al arrancar hace una tabla de cuadrados de 32K palabras en M[0x8000] a M[0xFFFF] (438.309 ciclos). Los cuadrados salen de la tabla y el producto también: 2xy = (x+y)² - x² - y². Son tres lecturas por vuelta, unas 45 instrucciones. El corazón y el círculo grande se reconocen con su fórmula sin dar las 32 vueltas, y la mitad de abajo se copia en espejo. Va en coma fija con 2048 = 1.0: el zoom llega a ×22 antes de que se note el redondeo; más hondo haría falta coma fija de 32 bits con `ENCADENAR`.
+**Pestaña Benchmarks del IDE.** Lista estos programas con lo que dice su cabecera (`// benchmark:` y `// pantalla:`). *Ver* lo abre y pone la pantalla que pide. *Medir* lo corre a tope sin pintar el IDE en cada paso y apunta los ciclos, el tiempo a 1 MHz, lo que ha tardado el PC y a cuántas instrucciones por segundo emula; mientras, la pestaña Pantalla enseña cómo dibuja. Los resultados se guardan por equipo en `benchmarks.json` (no se sube), para comparar un PC con otro.
 
-**Criba.** La pantalla es la tabla de bits. Por cada primo prepara 16 nodos, uno por bit, con la máscara, cuánto avanzar y a qué nodo se llega, así que el bucle de tachar solo sigue punteros: 6 instrucciones por número.
+**Mandelbrot sin multiplicar.** Al arrancar hace una tabla de cuadrados en M, alrededor de M[0x7FFF]. Los cuadrados salen de la tabla y el producto también: 2xy = (x+y)² - x² - y². Lo que más ahorra:
+- las coordenadas se guardan ya sumadas al centro de la tabla, así que mirar un cuadrado son 3 instrucciones;
+- la tabla guarda el cuadrado menos 1.0, y así x² + y² >= 4 es solo mirar el signo de la suma;
+- dos vueltas por bucle con x en dos casillas que se turnan: C se recarga menos y la x nueva no pisa la vieja;
+- el corazón y el círculo grande se reconocen con su fórmula, solo en las filas que pasan por ellos;
+- la mitad de abajo se copia en espejo.
+
+Sale a unas 35 instrucciones por vuelta (la primera versión iba a 45 y tardaba 9,9 s). La de 320 va en coma fija con 2048 = 1.0 y la de 640 con 4096 = 1.0 y la tabla redondeada; el zoom acaba donde el redondeo de 16 bits ya se ve como grano. Más hondo haría falta coma fija de 32 bits con `ENCADENAR`.
+
+**Criba.** La pantalla es la tabla de bits y empieza con los impares en blanco, así que cada primo solo tacha sus múltiplos impares. Por cada primo prepara 16 nodos, uno por bit, con la máscara, cuánto avanzar y a qué nodo se llega: el bucle de tachar solo sigue punteros, 6 instrucciones por número.
+
+**Dragón.** El píxel va como palabra de pantalla y una máscara de un solo bit. A la derecha, la máscara se divide entre 2 con `ROTAR`: el bit que se cae entra por arriba y deja carry, y con `ENCADENAR` la palabra suma ese carry. Sin saltos, 6 instrucciones por píxel. Cada tramo salta a su bloque con una tabla de saltos en M.
 
 ## Los circuitos en Digital
 

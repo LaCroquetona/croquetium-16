@@ -1,4 +1,6 @@
 import copy
+import json
+import platform
 import re
 import sys
 import time
@@ -46,6 +48,9 @@ COLOR_CAMPO = {
     "15": GRIS, "X": AZUL, "Y": AZUL, "OOOOO": AMBAR,
     "DDDDD": VERDE, "JJJ": ROJO, "numero": TEXTO, "sistema": ROSA,
 }
+
+CARPETA_BENCHMARKS = Path(__file__).with_name("programas") / "benchmarks"
+RUTA_MEDIDAS = Path(__file__).with_name("benchmarks.json")
 
 RE_CONDICION = re.compile(r"(>=0|<=0|!=0|>0|<0|=0|jmp)\s*$", re.IGNORECASE)
 
@@ -1410,6 +1415,224 @@ class PestanaSistema:
         self.aviso.config(text=texto, fg=color)
 
 
+def leer_benchmark(ruta):
+    # Las primeras líneas dicen qué es y en qué pantalla va: "// benchmark: ..." y "// pantalla: 640x480".
+    datos = {"que": ruta.stem, "pantalla": None}
+    for linea in ruta.read_text(encoding="utf-8").splitlines()[:10]:
+        linea = linea.strip()
+        if linea.startswith("// benchmark:"):
+            datos["que"] = linea.split(":", 1)[1].strip()
+        elif linea.startswith("// pantalla:"):
+            datos["pantalla"] = linea.split(":", 1)[1].strip()
+    return datos
+
+
+def miles(n):
+    return f"{n:,}".replace(",", ".")
+
+
+def segundos(s):
+    if s >= 60:
+        return f"{int(s // 60)} min {s % 60:04.1f} s".replace(".", ",")
+    return f"{s:.2f} s".replace(".", ",")
+
+
+class PestanaBenchmarks:
+    COLUMNAS = ("programa", "pantalla", "qué hace", "ciclos", "a 1 MHz", "tu PC", "instr/s", "medido")
+
+    def __init__(self, padre, ide):
+        self.ide = ide
+        self.equipo = platform.node() or "este PC"
+        self.medidas = self.leer_medidas()
+        self.programas = {}
+        self.cola = []
+        self.maquina = None
+        self.actual = None
+        self.tiempo = 0.0
+        self.ultimo_pintado = 0.0
+
+        cuerpo = tk.Frame(padre, bg=FONDO)
+        cuerpo.pack(fill="both", expand=True, padx=6, pady=6)
+        cabecera = tk.Frame(cuerpo, bg=PANEL, padx=6, pady=6)
+        cabecera.pack(fill="x")
+        tk.Label(cabecera, text="Benchmarks", font=FUENTE_GRANDE, fg=AMBAR, bg=PANEL).pack(side="left")
+        etiqueta(cabecera, "resultados de").pack(side="left", padx=(16, 4))
+        self.elegido = tk.StringVar(value=self.equipo)
+        self.equipos = ttk.Combobox(cabecera, textvariable=self.elegido, state="readonly", width=24, font=FUENTE)
+        self.equipos.pack(side="left")
+        self.equipos.bind("<<ComboboxSelected>>", lambda e: self.pintar())
+
+        etiqueta(cuerpo, "Medir corre el programa a tope sin pintar el IDE en cada paso: mide cuántos ciclos "
+                 "gasta y a qué velocidad emula tu PC. Mientras, en la pestaña Pantalla se ve cómo dibuja.",
+                 bg=FONDO, wraplength=760, justify="left").pack(anchor="w", pady=(6, 4))
+        marco, self.tabla = nueva_tabla(cuerpo, self.COLUMNAS, (150, 75, 330, 95, 75, 75, 80, 95), 14)
+        marco.pack(fill="both", expand=True)
+        for col in ("ciclos", "a 1 MHz", "tu PC", "instr/s"):
+            self.tabla.column(col, anchor="e")
+        self.tabla.tag_configure("midiendo", foreground=AMBAR)
+        self.tabla.bind("<Double-1>", lambda e: self.ver())
+
+        botones = tk.Frame(cuerpo, bg=FONDO)
+        botones.pack(fill="x", pady=(6, 0))
+        boton(botones, "Ver", self.ver).pack(side="left", padx=2)
+        boton(botones, "Medir", self.medir_elegidos).pack(side="left", padx=2)
+        boton(botones, "Medir todos", self.medir_todos).pack(side="left", padx=2)
+        self.boton_parar = boton(botones, "Parar", self.parar)
+        self.boton_parar.pack(side="left", padx=2)
+        boton(botones, "Recargar lista", self.cargar).pack(side="left", padx=2)
+        self.aviso = etiqueta(cuerpo, "", TEXTO, bg=FONDO, anchor="w")
+        self.aviso.pack(fill="x", pady=(6, 0))
+        self.cargar()
+
+    def leer_medidas(self):
+        try:
+            return json.loads(RUTA_MEDIDAS.read_text(encoding="utf-8"))
+        except (OSError, ValueError):
+            return {}
+
+    def guardar_medidas(self):
+        RUTA_MEDIDAS.write_text(json.dumps(self.medidas, indent=1, ensure_ascii=False), encoding="utf-8")
+
+    def cargar(self):
+        self.programas = {}
+        for ruta in sorted(CARPETA_BENCHMARKS.glob("*/*.cro")):
+            self.programas[f"{ruta.parent.name}/{ruta.name}"] = (ruta, leer_benchmark(ruta))
+        equipos = sorted(set(self.medidas) | {self.equipo})
+        self.equipos.config(values=equipos)
+        self.pintar()
+        if not self.programas:
+            self.avisar(f"No hay programas en {CARPETA_BENCHMARKS}", ROJO)
+
+    def pintar(self):
+        elegidas = self.tabla.selection()
+        self.tabla.delete(*self.tabla.get_children())
+        medidas = self.medidas.get(self.elegido.get(), {})
+        for clave, (ruta, datos) in self.programas.items():
+            m = medidas.get(clave)
+            if m:
+                fila = (miles(m["ciclos"]), segundos(m["ciclos"] / 1e6), segundos(m["segundos"]),
+                        miles(round(m["ciclos"] / m["segundos"])), m["fecha"])
+            else:
+                fila = ("-", "-", "-", "-", "")
+            nombre = ruta.stem
+            self.tabla.insert("", "end", iid=clave, values=(nombre, datos["pantalla"] or "-", datos["que"]) + fila,
+                              tags=("midiendo",) if clave == self.actual else ())
+        for clave in elegidas:
+            if self.tabla.exists(clave):
+                self.tabla.selection_add(clave)
+
+    def avisar(self, texto, color=TEXTO):
+        self.aviso.config(text=texto, fg=color)
+
+    def abrir(self, clave):
+        ruta, datos = self.programas[clave]
+        self.ide.parar()
+        self.ide.abrir_ruta(ruta)
+        if not self.ide.valido:
+            return False
+        if datos["pantalla"] in cq.MODOS_PANTALLA:
+            self.ide.pantalla.modo.set(datos["pantalla"])
+            self.ide.pantalla.cambiar_modo()
+        return True
+
+    def ver(self):
+        elegidas = self.tabla.selection()
+        if not elegidas or self.cola or not self.ide.seguir_sin_guardar():
+            return
+        if not self.abrir(elegidas[0]):
+            return
+        self.ide.velocidad.set(len(VELOCIDADES) - 1)
+        self.ide.poner_velocidad()
+        self.ide.pestanas.select(self.ide.pestana_pantalla)
+        self.ide.estado("Cargado. F5 para correrlo a 1 MHz y verlo dibujarse", VERDE)
+
+    def medir_elegidos(self):
+        self.medir(list(self.tabla.selection()))
+
+    def medir_todos(self):
+        self.medir(list(self.programas))
+
+    def medir(self, claves):
+        if self.cola or not claves or not self.ide.seguir_sin_guardar():
+            return
+        self.cola = claves
+        self.boton_parar.config(fg=AMBAR)
+        self.siguiente()
+
+    def siguiente(self):
+        if not self.cola:
+            self.terminar()
+            return
+        self.actual = self.cola[0]
+        if not self.abrir(self.actual):
+            self.avisar(f"{self.actual} no ensambla: lo salto", ROJO)
+            self.cola.pop(0)
+            self.siguiente()
+            return
+        # Una máquina limpia, sin los inputs ni la fuente del IDE, para que todos midan lo mismo.
+        self.maquina = cq.Croquetium(self.ide.programa)
+        self.ide.maquina = self.maquina
+        self.tiempo = 0.0
+        self.pintar()
+        self.ide.raiz.after(1, self.tic)
+
+    def tic(self):
+        if not self.cola:
+            return
+        m = self.maquina
+        paso = m.paso
+        empiezo = time.perf_counter()
+        # Tandas de 2000 pasos durante 0,1 s y se devuelve el control a la ventana; solo cuenta el tiempo emulando.
+        while time.perf_counter() - empiezo < 0.1 and not m.parado and not m.fuera_del_programa():
+            for _ in range(2000):
+                paso()
+                if m.parado:
+                    break
+        ahora = time.perf_counter()
+        self.tiempo += ahora - empiezo
+        if m.parado or m.fuera_del_programa():
+            self.apuntar()
+            self.cola.pop(0)
+            self.siguiente()
+            return
+        if ahora - self.ultimo_pintado > 0.5:
+            self.ultimo_pintado = ahora
+            self.avisar(f"Midiendo {self.actual}: {miles(m.ciclos)} ciclos, {segundos(self.tiempo)}", AMBAR)
+            if self.ide.pestanas.select() == str(self.ide.pestana_pantalla):
+                self.ide.pantalla.refrescar()
+        self.ide.raiz.after(1, self.tic)
+
+    def apuntar(self):
+        m = self.maquina
+        self.medidas.setdefault(self.equipo, {})[self.actual] = {
+            "ciclos": m.ciclos, "segundos": round(self.tiempo, 3), "fecha": time.strftime("%d/%m %H:%M")}
+        try:
+            self.guardar_medidas()
+        except OSError as e:
+            self.avisar(f"No se pudo guardar {RUTA_MEDIDAS.name}: {e}", ROJO)
+        self.ide.fin = f"PARA en {m.PC}" if m.parado else "se acabo el programa"
+        self.ide.refrescar()
+
+    def parar(self):
+        if not self.cola:
+            return
+        self.cola = []
+        self.avisar(f"Parado. {self.actual} se queda a medias en el IDE: F5 para seguir", GRIS)
+        self.actual = None
+        self.boton_parar.config(fg=TEXTO)
+        self.pintar()
+        self.ide.refrescar()
+
+    def terminar(self):
+        hecho = self.actual
+        self.actual = None
+        self.boton_parar.config(fg=TEXTO)
+        self.elegido.set(self.equipo)
+        self.cargar()
+        if hecho:
+            self.avisar(f"Hecho. {hecho} queda cargado en el IDE con su dibujo en Pantalla", VERDE)
+
+
 class IDE:
     def __init__(self, raiz):
         self.raiz = raiz
@@ -1534,6 +1757,7 @@ class IDE:
         self.pestanas.pack(fill="both", expand=True)
         maquina = tk.Frame(self.pestanas, bg=FONDO)
         pantalla = tk.Frame(self.pestanas, bg=FONDO)
+        medidas = tk.Frame(self.pestanas, bg=FONDO)
         letras = tk.Frame(self.pestanas, bg=FONDO)
         diseno = tk.Frame(self.pestanas, bg=FONDO)
         roms = tk.Frame(self.pestanas, bg=FONDO)
@@ -1541,6 +1765,7 @@ class IDE:
         hoja = tk.Frame(self.pestanas, bg=FONDO)
         self.pestanas.add(maquina, text="Máquina")
         self.pestanas.add(pantalla, text="Pantalla")
+        self.pestanas.add(medidas, text="Benchmarks")
         self.pestanas.add(letras, text="Fuente")
         self.pestanas.add(diseno, text="Diseño")
         self.pestanas.add(roms, text="ROMs")
@@ -1551,6 +1776,7 @@ class IDE:
         self.montar_maquina(maquina)
         self.pantalla = PestanaPantalla(pantalla, self)
         self.pestana_pantalla = pantalla
+        self.benchmarks = PestanaBenchmarks(medidas, self)
         self.letras = PestanaFuente(letras, self)
         self.diseno = PestanaDiseno(diseno, self)
         self.montar_roms(roms)
@@ -1970,7 +2196,7 @@ class IDE:
             self.parar()
             self.refrescar()
             return
-        if self.fin or not self.valido:
+        if self.fin or not self.valido or self.benchmarks.cola:
             return
         self.corriendo = True
         self.saltar_punto = True
