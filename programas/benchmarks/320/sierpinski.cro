@@ -1,4 +1,6 @@
-// Triangulo de Sierpinski en 320x240 (pon la pantalla en 320x240).
+// benchmark: Sierpinski, 16 pixeles por palabra
+// pantalla: 320x240
+//
 // El pixel (x, y) es blanco si x & y = 0.
 //
 // Prueba de velocidad: no va pixel a pixel sino palabra a palabra, 16 pixeles de golpe.

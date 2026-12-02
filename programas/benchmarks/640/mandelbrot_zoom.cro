@@ -1,0 +1,516 @@
+// benchmark: Zoom al Mandelbrot pequeno, 11 fotos
+// pantalla: 640x480
+//
+// Se acerca a la antena de la izquierda, en -1.768, donde hay un Mandelbrot pequeno
+// metido dentro del grande. Cada foto ve unos 3/4 de la anterior. Pinta pixeles de 2x2
+// para que cada foto tarde menos. Las cuentas son las de mandelbrot.cro, con 64 vueltas.
+//
+// Coma fija: 4096 = 1.0. El zoom acaba en x44: un pixel ya es 1/4096 y la tabla
+// de cuadrados no da para mas. Mas hondo haria falta coma fija de 32 bits (ENCADENAR).
+
+// T'[v] = v*v/8192 - 4096 en M[32767+v] y M[32767-v]: en coma fija, la mitad de v al cuadrado menos 1.0.
+// Va sumando: v*v + 4096 = 8192q + r, y de v a v+1 se suma d = 2v+1 = 8192dq + dr.
+// Empezar r en 4096 redondea al mas cercano en vez de truncar.
+@32767
+A => B
+@pp
+B => M
+@pn
+B => M
+@2048
+2A => B
+-B => B
+@q
+B => M
+@4096
+A => B
+@r
+B => M
+@dq
+0 => M
+@dr
+1 => M
+@11585
+A => B
+@quedan
+B => M
+(CUADRADO)
+@q
+M => B
+@pp
+M => A
+B => M
+@pn
+M => A
+B => M
+@pp
+M+1 => M
+@pn
+M-1 => M
+@dr
+M => B
+@r
+M+B => M
+@dq
+M => B
+@q
+M+B => M
+@8192
+A => B
+@SIN_Q
+A => C
+@r
+M-B <0
+M-B => M
+@q
+M+1 => M
+(SIN_Q)
+@2
+A => B
+@dr
+M+B => M
+@8192
+A => B
+@SIN_DQ
+A => C
+@dr
+M-B <0
+M-B => M
+@dq
+M+1 => M
+(SIN_DQ)
+@CUADRADO
+A => C
+@quedan
+M-1 => M >=0
+
+// a partir de ahi el maximo: ya se ha escapado, y dos juntos no se desbordan
+@19414
+A => B
+@quedan
+B => M
+@12287
+A => B
+PC+1 => C
+@pp
+M => A
+B => M
+@pn
+M => A
+B => M
+@pp
+M+1 => M
+@pn
+M-1 => M
+@quedan
+M-1 => M >=0
+
+// centro de las fotos y primer paso
+@7242
+-A => B
+@32767
+A+B => B
+@ox
+B => M
+@44
+A => B
+@paso
+B => M
+
+(FOTO)
+// xmin = centro - 160 pasos; ymin = -120 pasos + medio paso
+@160
+A => B
+@cont
+B => M
+@ox
+M => B
+PC+1 => C
+@paso
+B-M => B
+@cont
+M-1 => M >0
+@cx0
+B => M
+@120
+A => B
+@cont
+B => M
+@32767
+A => B
+PC+1 => C
+@paso
+B-M => B
+@cont
+M-1 => M >0
+@paso
+M/2 => A
+A+B => B
+@cy
+B => M
+@32767
+A+1 => B
+@p
+B => M          // fila de arriba
+@19160
+A+B => B
+@e
+B => M          // su espejo de abajo
+@120
+A => B
+@filas
+B => M
+
+(FILA)
+@cx0
+M => B
+@cx
+B => M
+@40
+A => B
+@palabras
+B => M
+// por fila: T'[y], y si la fila queda lejos del corazon y del circulo (|y| > 0.66) no se miran
+@cy
+M => A
+M => B
+@ty
+B => M
+@12288
+A+B => B
+@ty3
+B => M
+@8192
+A => B
+@cy
+M-B => B
+@cyb
+B => M
+@ITERAR
+A => B
+@entrada
+B => M
+@PALABRA
+A => C
+@ty
+M => B
+@3195
+A+B >0
+@PIXEL
+A => B
+@entrada
+B => M
+
+(PALABRA)
+@pal
+0 => M
+@8
+A => B
+@bits
+B => M
+@entrada
+M => C
+jmp
+
+// La tabla guarda T' = T - 1.0, asi que T[a] + T[b] >= 2.0 es T'[a] + T'[b] >= 0.
+(PIXEL)
+// circulo de la izquierda: (x+1)^2 + y^2 < 1/16
+@DENTRO
+A => C
+@cx
+M => B
+@4096
+A+B => A
+M => B
+@ty
+M+B => B
+@8064
+A+B <0
+
+// corazon: con x' = x - 1/4 y q = x'^2 + y^2, esta dentro si q(q + x') <= y^2/4
+@cx
+M => B
+@1024
+B-A => B
+@xp
+B => M
+B => A
+M => B
+@ty
+M+B => B
+@h
+B => M          // h = q/2 - 2.0
+@ITERAR
+A => C
+@6144
+A+B >=0         // q >= 1: queda lejos
+@h
+2M => B
+@16384
+A+B => B
+@qq
+B => M          // q
+@xp
+M+B => B
+@bq
+B => M          // q + x'
+B => A
+M => B
+@tb
+B => M
+@qq
+M => B
+@32767
+A+B => A
+M => B
+@tb
+M+B => M
+@qq
+M => B
+@bq
+M+B => B        // 2q + x'
+B => A
+M => B
+@tb
+B-M => B        // q(q + x') + 1.0
+@DENTRO
+A => C
+@ty3
+M-2B >=0
+
+// dos vueltas por bucle para recargar C la mitad de veces; la primera sale de z = c
+(ITERAR)
+@31
+A => B
+@vueltas
+B => M
+@FUERA_PAR
+A => C
+@cx
+M => A
+M => B
+@xx
+B => M
+@cy
+M => A
+M => B
+@xx
+M+B => B >=0    // x^2 + y^2 >= 4
+@s
+B => M
+@xx
+2M-B => B
+@cx
+M+2B => B
+@x1
+B => M          // x = x^2 - y^2 + cx
+@cx
+M => B
+@cy
+M+B => B
+@32767
+B-A => A
+M => B
+@s
+B-M => B        // x*y + 1.0
+@cyb
+M+2B => B
+@y
+B => M          // y = 2xy + cy
+@FUERA_IMPAR
+A => C
+@x1
+M => A
+M => B
+@xx
+B => M
+@y
+M => A
+M => B
+@xx
+M+B => B >=0    // x^2 + y^2 >= 4
+@s
+B => M
+@xx
+2M-B => B
+@cx
+M+2B => B
+@x0
+B => M          // x = x^2 - y^2 + cx
+@x1
+M => B
+@y
+M+B => B
+@32767
+B-A => A
+M => B
+@s
+B-M => B        // x*y + 1.0
+@cyb
+M+2B => B
+@y
+B => M          // y = 2xy + cy
+(VUELTA)
+@FUERA_PAR
+A => C
+@x0
+M => A
+M => B
+@xx
+B => M
+@y
+M => A
+M => B
+@xx
+M+B => B >=0    // x^2 + y^2 >= 4
+@s
+B => M
+@xx
+2M-B => B
+@cx
+M+2B => B
+@x1
+B => M          // x = x^2 - y^2 + cx
+@x0
+M => B
+@y
+M+B => B
+@32767
+B-A => A
+M => B
+@s
+B-M => B        // x*y + 1.0
+@cyb
+M+2B => B
+@y
+B => M          // y = 2xy + cy
+@FUERA_IMPAR
+A => C
+@x1
+M => A
+M => B
+@xx
+B => M
+@y
+M => A
+M => B
+@xx
+M+B => B >=0    // x^2 + y^2 >= 4
+@s
+B => M
+@xx
+2M-B => B
+@cx
+M+2B => B
+@x0
+B => M          // x = x^2 - y^2 + cx
+@x1
+M => B
+@y
+M+B => B
+@32767
+B-A => A
+M => B
+@s
+B-M => B        // x*y + 1.0
+@cyb
+M+2B => B
+@y
+B => M          // y = 2xy + cy
+@VUELTA
+A => C
+@vueltas
+M-1 => M >0
+
+(DENTRO)
+@pal
+2M => M
+2M => M
+@SIGUIENTE
+A => C
+jmp
+(FUERA_IMPAR)
+@pal
+2M => M
+2M => M
+@SIGUIENTE
+A => C
+jmp
+(FUERA_PAR)
+@1
+A => B
+@pal
+2M+B => M
+2M+B => M
+(SIGUIENTE)
+@paso
+M => B
+@cx
+M+B => M
+@entrada
+M => C
+@bits
+M-1 => M >0
+
+// cada palabra va en su fila, en la de debajo y en las dos del espejo
+@p
+M => B
+@pal
+M => N
+@40
+A+B => B
+@pal
+M => N
+@e
+M => B
+@pal
+M => N
+@40
+B-A => B
+@pal
+M => N
+@p
+M+1 => M
+@e
+M+1 => M
+@PALABRA
+A => C
+@palabras
+M-1 => M >0
+
+@40
+A => B
+@p
+M+B => M
+@120
+A => B
+@e
+M-B => M
+@paso
+M => B
+@cy
+M+B => M
+@FILA
+A => C
+@filas
+M-1 => M >0
+
+// siguiente foto: paso = paso - (paso+3)/4, un cuarto redondeado hacia arriba
+@FIN
+A => C
+@2
+A => B
+@paso
+M-B <0
+@3
+A => B
+@paso
+(M+B)/2 => B
+B/2 => B
+@paso
+M-B => M
+@FOTO
+A => C
+jmp
+(FIN)
+PARA

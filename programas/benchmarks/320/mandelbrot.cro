@@ -1,0 +1,460 @@
+// benchmark: Mandelbrot entero, 32 vueltas
+// pantalla: 320x240
+//
+// Para cada pixel c se repite z = z*z + c desde z = 0. Si |z| llega a 2 se escapa
+// y el pixel sale blanco o negro segun las vueltas que ha dado (las bandas);
+// si aguanta 32 vueltas se queda negro: es del conjunto.
+//
+// Coma fija: 2048 = 1.0. Croquetium no multiplica, asi que:
+// 1. Al arrancar hace una tabla de cuadrados en M, alrededor de M[0x7FFF].
+// 2. x*x e y*y salen de la tabla, y x*y tambien: 2xy = (x+y)^2 - x^2 - y^2.
+// 3. Las coordenadas se guardan sumadas al centro de la tabla, asi que mirar un cuadrado
+//    son 3 instrucciones. La tabla guarda el cuadrado menos 1.0, y asi x^2 + y^2 >= 4
+//    es solo mirar el signo de la suma.
+// 4. Dos vueltas por bucle, con x en dos casillas que se turnan: C se recarga menos y
+//    la x nueva se calcula sin pisar la vieja.
+// 5. El corazon y el circulo grande de dentro se reconocen con su formula, sin dar
+//    las vueltas, en las filas que pasan por ellos.
+// 6. La mitad de abajo es la de arriba en espejo.
+
+// T'[v] = v*v/4096 - 2048 en M[32767+v] y M[32767-v]: en coma fija, la mitad de v al cuadrado menos 1.0.
+// Va sumando: v*v = 4096q + r, y de v a v+1 se suma d = 2v+1 = 4096dq + dr.
+@32767
+A => B
+@pp
+B => M
+@pn
+B => M
+@1024
+2A => B
+-B => B
+@q
+B => M
+@r
+0 => M
+@dq
+0 => M
+@dr
+1 => M
+@8191
+A => B
+@quedan
+B => M
+(CUADRADO)
+@q
+M => B
+@pp
+M => A
+B => M
+@pn
+M => A
+B => M
+@pp
+M+1 => M
+@pn
+M-1 => M
+@dr
+M => B
+@r
+M+B => M
+@dq
+M => B
+@q
+M+B => M
+@4096
+A => B
+@SIN_Q
+A => C
+@r
+M-B <0
+M-B => M
+@q
+M+1 => M
+(SIN_Q)
+@2
+A => B
+@dr
+M+B => M
+@4096
+A => B
+@SIN_DQ
+A => C
+@dr
+M-B <0
+M-B => M
+@dq
+M+1 => M
+(SIN_DQ)
+@CUADRADO
+A => C
+@quedan
+M-1 => M >=0
+
+// a partir de ahi el maximo: ya se ha escapado, y dos juntos no se desbordan
+@5324
+A => B
+@quedan
+B => M
+@14335
+A => B
+PC+1 => C
+@pp
+M => A
+B => M
+@pn
+M => A
+B => M
+@pp
+M+1 => M
+@pn
+M-1 => M
+@quedan
+M-1 => M >=0
+
+@4864
+-A => B
+@32767
+A+B => B
+@cx0
+B => M
+@2629
+-A => B
+@32767
+A+B => B
+@cy
+B => M
+@22
+A => B
+@paso
+B => M
+@32767
+A+1 => B
+@p
+B => M          // fila de arriba
+@4780
+A+B => B
+@e
+B => M          // su espejo de abajo
+@120
+A => B
+@filas
+B => M
+
+(FILA)
+@cx0
+M => B
+@cx
+B => M
+@20
+A => B
+@palabras
+B => M
+// por fila: T'[y], y si la fila queda lejos del corazon y del circulo (|y| > 0.66) no se miran
+@cy
+M => A
+M => B
+@ty
+B => M
+@6144
+A+B => B
+@ty3
+B => M
+@4096
+A => B
+@cy
+M-B => B
+@cyb
+B => M
+@ITERAR
+A => B
+@entrada
+B => M
+@PALABRA
+A => C
+@ty
+M => B
+@1597
+A+B >0
+@PIXEL
+A => B
+@entrada
+B => M
+
+(PALABRA)
+@pal
+0 => M
+@16
+A => B
+@bits
+B => M
+@entrada
+M => C
+jmp
+
+// La tabla guarda T' = T - 1.0, asi que T[a] + T[b] >= 2.0 es T'[a] + T'[b] >= 0.
+(PIXEL)
+// circulo de la izquierda: (x+1)^2 + y^2 < 1/16
+@DENTRO
+A => C
+@cx
+M => B
+@2048
+A+B => A
+M => B
+@ty
+M+B => B
+@4032
+A+B <0
+
+// corazon: con x' = x - 1/4 y q = x'^2 + y^2, esta dentro si q(q + x') <= y^2/4
+@cx
+M => B
+@512
+B-A => B
+@xp
+B => M
+B => A
+M => B
+@ty
+M+B => B
+@h
+B => M          // h = q/2 - 2.0
+@ITERAR
+A => C
+@3072
+A+B >=0         // q >= 1: queda lejos
+@h
+2M => B
+@8192
+A+B => B
+@qq
+B => M          // q
+@xp
+M+B => B
+@bq
+B => M          // q + x'
+B => A
+M => B
+@tb
+B => M
+@qq
+M => B
+@32767
+A+B => A
+M => B
+@tb
+M+B => M
+@qq
+M => B
+@bq
+M+B => B        // 2q + x'
+B => A
+M => B
+@tb
+B-M => B        // q(q + x') + 1.0
+@DENTRO
+A => C
+@ty3
+M-2B >=0
+
+// dos vueltas por bucle para recargar C la mitad de veces; la primera sale de z = c
+(ITERAR)
+@15
+A => B
+@vueltas
+B => M
+@FUERA_PAR
+A => C
+@cx
+M => A
+M => B
+@xx
+B => M
+@cy
+M => A
+M => B
+@xx
+M+B => B >=0    // x^2 + y^2 >= 4
+@s
+B => M
+@xx
+2M-B => B
+@cx
+M+2B => B
+@x1
+B => M          // x = x^2 - y^2 + cx
+@cx
+M => B
+@cy
+M+B => B
+@32767
+B-A => A
+M => B
+@s
+B-M => B        // x*y + 1.0
+@cyb
+M+2B => B
+@y
+B => M          // y = 2xy + cy
+@FUERA_IMPAR
+A => C
+@x1
+M => A
+M => B
+@xx
+B => M
+@y
+M => A
+M => B
+@xx
+M+B => B >=0    // x^2 + y^2 >= 4
+@s
+B => M
+@xx
+2M-B => B
+@cx
+M+2B => B
+@x0
+B => M          // x = x^2 - y^2 + cx
+@x1
+M => B
+@y
+M+B => B
+@32767
+B-A => A
+M => B
+@s
+B-M => B        // x*y + 1.0
+@cyb
+M+2B => B
+@y
+B => M          // y = 2xy + cy
+(VUELTA)
+@FUERA_PAR
+A => C
+@x0
+M => A
+M => B
+@xx
+B => M
+@y
+M => A
+M => B
+@xx
+M+B => B >=0    // x^2 + y^2 >= 4
+@s
+B => M
+@xx
+2M-B => B
+@cx
+M+2B => B
+@x1
+B => M          // x = x^2 - y^2 + cx
+@x0
+M => B
+@y
+M+B => B
+@32767
+B-A => A
+M => B
+@s
+B-M => B        // x*y + 1.0
+@cyb
+M+2B => B
+@y
+B => M          // y = 2xy + cy
+@FUERA_IMPAR
+A => C
+@x1
+M => A
+M => B
+@xx
+B => M
+@y
+M => A
+M => B
+@xx
+M+B => B >=0    // x^2 + y^2 >= 4
+@s
+B => M
+@xx
+2M-B => B
+@cx
+M+2B => B
+@x0
+B => M          // x = x^2 - y^2 + cx
+@x1
+M => B
+@y
+M+B => B
+@32767
+B-A => A
+M => B
+@s
+B-M => B        // x*y + 1.0
+@cyb
+M+2B => B
+@y
+B => M          // y = 2xy + cy
+@VUELTA
+A => C
+@vueltas
+M-1 => M >0
+
+(DENTRO)
+@pal
+2M => M
+@SIGUIENTE
+A => C
+jmp
+(FUERA_IMPAR)
+@pal
+2M => M
+@SIGUIENTE
+A => C
+jmp
+(FUERA_PAR)
+@1
+A => B
+@pal
+2M+B => M
+(SIGUIENTE)
+@paso
+M => B
+@cx
+M+B => M
+@entrada
+M => C
+@bits
+M-1 => M >0
+
+@p
+M => B
+@pal
+M => N
+@e
+M => B
+@pal
+M => N
+@p
+M+1 => M
+@e
+M+1 => M
+@PALABRA
+A => C
+@palabras
+M-1 => M >0
+
+@40
+A => B
+@e
+M-B => M
+@paso
+M => B
+@cy
+M+B => M
+@FILA
+A => C
+@filas
+M-1 => M >0
+PARA

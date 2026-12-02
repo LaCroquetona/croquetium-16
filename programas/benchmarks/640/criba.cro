@@ -1,9 +1,11 @@
-// Criba de Eratostenes sobre la pantalla (pon la pantalla en 320x240).
-// El pixel n, contando fila a fila (n = 320y + x), es el numero n: acaba blanco si n es primo.
-// Es el benchmark clasico de la revista BYTE (1981), aqui con 76800 numeros en vez de 8191.
-// Al final cuenta los primos en M[primos].
+// benchmark: Criba de Eratostenes, 307.200 numeros
+// pantalla: 640x480
 //
-// Para cada primo p se tachan 2p, 3p...: la casilla avanza p/16 palabras y p%16 bits.
+// El pixel n, contando fila a fila (n = 640y + x), es el numero n: acaba blanco si es primo.
+// Es el benchmark clasico de la revista BYTE (1981). Al final cuenta los primos en M[primos].
+//
+// Los pares ya salen tachados del patron inicial (0x5555: solo los impares en blanco),
+// asi que cada primo p solo tacha 3p, 5p, 7p...: avanza 2p cada vez.
 // Para no calcular nada dentro del bucle, cada primo se prepara 16 nodos, uno por bit:
 //   M[256+4b]     ultima palabra de la pantalla (para saber cuando parar)
 //   M[256+4b+1]   mascara que borra el bit b
@@ -11,17 +13,26 @@
 //   M[256+4b+3]   nodo del bit al que se llega
 // y el bucle solo sigue punteros: 6 instrucciones por numero tachado.
 
-// pantalla en blanco menos el 0 y el 1
+// pantalla: los impares en blanco; en la primera palabra, el 1 no y el 2 si
+@19200
+A => B
+@cuenta
+B => M
+@21845
+A => B
+@impares
+B => M
 @32767
 A+1 => B
-@4800
 PC+1 => C
--1 => N
+@impares
+M => N
 B+1 => B
-A-1 => A >0
+@cuenta
+M-1 => M >0
 @32767
 A+1 => B
-@0x3FFF
+@0x3555
 A => N
 
 // M[b] = el bit b contando desde la izquierda (0x8000 >> b)
@@ -47,7 +58,7 @@ B => M
 (FIJOS)
 @32767
 A+1 => B
-@4799
+@19199
 A+B => B
 @a
 M => A
@@ -67,8 +78,8 @@ A => C
 @b
 M-1 => M >=0
 
-// p de 2 a 277 (277 al cuadrado ya se sale de la pantalla)
-@2
+// p impar de 3 a 553 (555 al cuadrado ya se sale de la pantalla)
+@3
 A => B
 @pb
 B => M
@@ -90,19 +101,36 @@ M => B
 M => A
 M&N =0          // ya tachado: no es primo
 
-// q = p/16 y s = p%16: el nodo del bit b avanza q (o q+1 si b+s pasa de 15) y va al bit (b+s)%16
+// el paso es 2p: q = 2p/16 palabras y s = 2p%16 bits. El nodo del bit b avanza q
+// (o q+1 si b+s pasa de 15) y va al bit (b+s)%16
 @32767
 B-A => B
 B-1 => B
 @sal
-B => M
+2B => M
 @pb
 2M => B
+@dosb
+B => M
+@15
+A => B
+@dosb
+M&B => B
+2B => B
 2B => B
 @256
 A+B => B
 @sig
 B => M
+@16
+A => B
+@SAL_HECHO
+A => C
+@dosb
+M-B <0
+@sal
+M+1 => M
+(SAL_HECHO)
 @258
 A => B
 @a
@@ -146,10 +174,17 @@ A => C
 @cuenta
 M-1 => M >=0
 
-// tacha desde p; tras 16 vueltas sig ha vuelto al nodo de p
+// tacha desde p, que esta en el nodo de su bit
+@pb
+2M => B
+2B => B
+@256
+A+B => B
+@nodo
+B => M
 @pw
 M => B
-@sig
+@nodo
 M => A
 PC+1 => C
 A+1 => A
@@ -167,16 +202,20 @@ M => B
 M => A
 M|N => N
 
+// siguiente impar: pb + 2; si pasa de 15 vuelve a 1 y se cambia de palabra
 (SIGUE)
+@2
+A => B
+@pb
+M+B => M
 @15
 A => B
 @pb
-M+1 => M
 M&B => M
 @NO_PALABRA
 A => C
 @pb
-M !=0
+M-1 !=0
 @pw
 M+1 => M
 (NO_PALABRA)
@@ -190,7 +229,7 @@ M-1 => M >0
 A+1 => B
 @ptr
 B => M
-@4800
+@19200
 A => B
 @quedan
 B => M

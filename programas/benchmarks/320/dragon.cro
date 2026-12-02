@@ -1,0 +1,177 @@
+// benchmark: Curva del dragon, 4.096 tramos
+// pantalla: 320x240
+//
+// Es lo que sale al doblar una tira de papel por la mitad 12 veces y abrirla en angulos
+// rectos: 4.096 tramos de 3 pixeles que no se cruzan nunca.
+// El giro numero n sale de un truco de bits: n & -n deja solo el bit 1 mas bajo de n;
+// si el bit de su izquierda tambien esta en n se gira a la derecha, si no a la izquierda.
+//
+// El pixel se lleva como palabra de pantalla (ptr) y mascara con un solo bit (m):
+// - a la derecha, m/2 con ROTAR: el bit que se cae entra por arriba y deja carry,
+//   y con ENCADENAR, ptr + 0 suma ese carry. Sin un solo salto.
+// - a la izquierda igual con 2m, y arriba y abajo es ptr -/+ 20.
+// Cada tramo salta a su bloque con una tabla de saltos: M[dir] es donde empieza.
+
+// pantalla en negro
+@32767
+A+1 => B
+@4800
+PC+1 => C
+0 => N
+B+1 => B
+A-1 => A >0
+
+// tabla de saltos. dir: 0 derecha, 1 abajo, 2 izquierda, 3 arriba
+@DERECHA
+A => B
+@0
+B => M
+@ABAJO
+A => B
+@1
+B => M
+@IZQUIERDA
+A => B
+@2
+B => M
+@ARRIBA
+A => B
+@3
+B => M
+
+@32767
+A+1 => B
+@1774
+A+B => B
+@ptr
+B => M
+@1
+A => B
+@m
+B => M
+@dir
+0 => M
+@n
+0 => M
+@4095
+A => B
+@quedan
+B => M
+ROTAR
+
+(TRAMO)
+@dir
+M => A
+M => C
+@ptr
+M => B
+ENCADENAR
+jmp
+
+(DERECHA)
+@m
+M/2 => M
+@0
+A+B => B
+@m
+M|N => N
+@m
+M/2 => M
+@0
+A+B => B
+@m
+M|N => N
+@m
+M/2 => M
+@0
+A+B => B
+@m
+M|N => N
+@GIRO
+A => C
+jmp
+(ABAJO)
+@20
+A+B => B
+@m
+M|N => N
+@20
+A+B => B
+@m
+M|N => N
+@20
+A+B => B
+@m
+M|N => N
+@GIRO
+A => C
+jmp
+(IZQUIERDA)
+@m
+2M => M
+@0
+B-A => B
+@m
+M|N => N
+@m
+2M => M
+@0
+B-A => B
+@m
+M|N => N
+@m
+2M => M
+@0
+B-A => B
+@m
+M|N => N
+@GIRO
+A => C
+jmp
+(ARRIBA)
+@20
+B-A => B
+@m
+M|N => N
+@20
+B-A => B
+@m
+M|N => N
+@20
+B-A => B
+@m
+M|N => N
+
+// giro: ((n & -n) * 2) & n
+(GIRO)
+NO ENCADENAR
+@ptr
+B => M
+@n
+M+1 => M
+-M => B
+M&B => B
+2B => B
+M&B => B
+@DERECHA_GIRO
+A => C
+B !=0
+@dir
+M+1 => M
+@GIRADO
+A => C
+jmp
+(DERECHA_GIRO)
+@dir
+M-1 => M
+(GIRADO)
+@3
+A => B
+@dir
+M&B => M
+@TRAMO
+A => C
+@quedan
+M-1 => M >=0
+NO ROTAR
+PARA
