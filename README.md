@@ -464,7 +464,8 @@ Lleva un chip más que en Digital: un **74HCT541** entre la ROM y las 8 señales
 - 64 LEDs con 2,2 kΩ: RES en rojo; Z, N y P en verde; las 8 señales de la ROM, mitad y cin en amarillo; carry, rotar y encadenar en azul; X e Y en blanco.
 - Conectores por grupos, por debajo de la placa: X a la izquierda, Y a la derecha, RES + carry + ~Z abajo, control y alimentación arriba. Las entradas llevan pull-downs de 10 kΩ para que no floten sin la placa de pruebas.
 - Un condensador de 100 nF por chip y dos de 10 µF en la entrada; planos de GND y VCC en las capas de dentro.
-- Cada pieza lleva su número de LCSC para montarla en JLC.
+- Chips en TSSOP, resistencias de los LEDs en redes de 4 y conectores de 1,27 mm: así cabe en 100 × 100 mm. Los bits van en columnas como un número (el 15 a la izquierda) y los datos bajan en el orden en que se calculan; los LEDs de X e Y quedan encima de sus bits y los de RES debajo.
+- Cada pieza lleva el fabricante y la referencia; los números de LCSC de los TSSOP están por buscar.
 
 ## La palabra de control
 
