@@ -1179,7 +1179,7 @@
         (number "2"
           (effects
             (font (size 1.27 1.27)))))
-      (pin output line
+      (pin input line
         (at -10.16 6.35 0)
         (length 2.54)
         (name "Q_0"
@@ -1197,7 +1197,7 @@
         (number "4"
           (effects
             (font (size 1.27 1.27)))))
-      (pin output line
+      (pin input line
         (at -10.16 1.27 0)
         (length 2.54)
         (name "Q_1"
@@ -1215,7 +1215,7 @@
         (number "6"
           (effects
             (font (size 1.27 1.27)))))
-      (pin output line
+      (pin input line
         (at -10.16 -3.81 0)
         (length 2.54)
         (name "Q_2"
@@ -1233,7 +1233,7 @@
         (number "8"
           (effects
             (font (size 1.27 1.27)))))
-      (pin output line
+      (pin input line
         (at -10.16 -8.89 0)
         (length 2.54)
         (name "Q_3"
@@ -1260,7 +1260,7 @@
         (number "11"
           (effects
             (font (size 1.27 1.27)))))
-      (pin output line
+      (pin input line
         (at 10.16 -8.89 180)
         (length 2.54)
         (name "Q_4"
@@ -1278,7 +1278,7 @@
         (number "13"
           (effects
             (font (size 1.27 1.27)))))
-      (pin output line
+      (pin input line
         (at 10.16 -3.81 180)
         (length 2.54)
         (name "Q_5"
@@ -1296,7 +1296,7 @@
         (number "15"
           (effects
             (font (size 1.27 1.27)))))
-      (pin output line
+      (pin input line
         (at 10.16 1.27 180)
         (length 2.54)
         (name "Q_6"
@@ -1314,7 +1314,7 @@
         (number "17"
           (effects
             (font (size 1.27 1.27)))))
-      (pin output line
+      (pin input line
         (at 10.16 6.35 180)
         (length 2.54)
         (name "Q_7"

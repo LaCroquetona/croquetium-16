@@ -1,7 +1,7 @@
 (kicad_sch
   (version 20230121)
   (generator eeschema)
-  (uuid "6d567b0d-9575-4ecc-8b6a-07982e4a6477")
+  (uuid "d701cd11-5b1a-4038-b153-85f70086a311")
   (paper "A4")
   (title_block
     (title "ALU de Croquetium 16")
@@ -19,7 +19,7 @@
     (fields_autoplaced)
     (stroke (width 0.1524) (type solid))
     (fill (color 0 0 0 0))
-    (uuid "7481e1c3-88d7-4f2f-8a6f-5203b0d883e2")
+    (uuid "a15089ac-1986-4a09-be14-c991551f50f9")
     (property "Sheetname" "Conectores y alimentación"
       (at 25.4 29.68 0)
       (effects
@@ -32,14 +32,14 @@
         (justify left top)))
     (instances
       (project "alu"
-        (path "/6d567b0d-9575-4ecc-8b6a-07982e4a6477" (page "2")))))
+        (path "/d701cd11-5b1a-4038-b153-85f70086a311" (page "2")))))
   (sheet
     (at 101.6 30.48)
     (size 60.96 30.48)
     (fields_autoplaced)
     (stroke (width 0.1524) (type solid))
     (fill (color 0 0 0 0))
-    (uuid "e839df31-c254-4f6c-8de6-3cd486959c32")
+    (uuid "2d548b60-9f0c-45d4-899f-e12f2689b026")
     (property "Sheetname" "Control: ROM, buffer y biestables"
       (at 101.6 29.68 0)
       (effects
@@ -52,14 +52,14 @@
         (justify left top)))
     (instances
       (project "alu"
-        (path "/6d567b0d-9575-4ecc-8b6a-07982e4a6477" (page "3")))))
+        (path "/d701cd11-5b1a-4038-b153-85f70086a311" (page "3")))))
   (sheet
     (at 177.8 30.48)
     (size 60.96 30.48)
     (fields_autoplaced)
     (stroke (width 0.1524) (type solid))
     (fill (color 0 0 0 0))
-    (uuid "11f7e96d-35e0-422b-a76d-06109e4d0e5d")
+    (uuid "3186cd47-5b91-40f8-8d36-ecfc874e4430")
     (property "Sheetname" "Bits 0-3"
       (at 177.8 29.68 0)
       (effects
@@ -72,14 +72,14 @@
         (justify left top)))
     (instances
       (project "alu"
-        (path "/6d567b0d-9575-4ecc-8b6a-07982e4a6477" (page "4")))))
+        (path "/d701cd11-5b1a-4038-b153-85f70086a311" (page "4")))))
   (sheet
     (at 25.4 76.2)
     (size 60.96 30.48)
     (fields_autoplaced)
     (stroke (width 0.1524) (type solid))
     (fill (color 0 0 0 0))
-    (uuid "ab5a0386-963b-4bd7-8636-b1c8966f510e")
+    (uuid "2660a291-eeb2-4b5f-b72a-858eb699635b")
     (property "Sheetname" "Bits 4-7"
       (at 25.4 75.4 0)
       (effects
@@ -92,14 +92,14 @@
         (justify left top)))
     (instances
       (project "alu"
-        (path "/6d567b0d-9575-4ecc-8b6a-07982e4a6477" (page "5")))))
+        (path "/d701cd11-5b1a-4038-b153-85f70086a311" (page "5")))))
   (sheet
     (at 101.6 76.2)
     (size 60.96 30.48)
     (fields_autoplaced)
     (stroke (width 0.1524) (type solid))
     (fill (color 0 0 0 0))
-    (uuid "d5537f9c-22f9-40a4-89fd-b4d6a509a1a2")
+    (uuid "ef169200-b795-4738-b881-05f450014322")
     (property "Sheetname" "Bits 8-11"
       (at 101.6 75.4 0)
       (effects
@@ -112,14 +112,14 @@
         (justify left top)))
     (instances
       (project "alu"
-        (path "/6d567b0d-9575-4ecc-8b6a-07982e4a6477" (page "6")))))
+        (path "/d701cd11-5b1a-4038-b153-85f70086a311" (page "6")))))
   (sheet
     (at 177.8 76.2)
     (size 60.96 30.48)
     (fields_autoplaced)
     (stroke (width 0.1524) (type solid))
     (fill (color 0 0 0 0))
-    (uuid "fd3839ab-318e-4a23-9402-42e6faa8ce44")
+    (uuid "f343d377-1e04-4881-8f50-4f2a6472cb46")
     (property "Sheetname" "Bits 12-15"
       (at 177.8 75.4 0)
       (effects
@@ -132,14 +132,14 @@
         (justify left top)))
     (instances
       (project "alu"
-        (path "/6d567b0d-9575-4ecc-8b6a-07982e4a6477" (page "7")))))
+        (path "/d701cd11-5b1a-4038-b153-85f70086a311" (page "7")))))
   (sheet
     (at 25.4 121.92)
     (size 60.96 30.48)
     (fields_autoplaced)
     (stroke (width 0.1524) (type solid))
     (fill (color 0 0 0 0))
-    (uuid "b9cb8b31-5d4d-4ade-a4c9-503073dde862")
+    (uuid "1cd0f469-de3e-4bfc-b865-d2643db27611")
     (property "Sheetname" "Bit 17 y extremos"
       (at 25.4 121.12 0)
       (effects
@@ -152,14 +152,14 @@
         (justify left top)))
     (instances
       (project "alu"
-        (path "/6d567b0d-9575-4ecc-8b6a-07982e4a6477" (page "8")))))
+        (path "/d701cd11-5b1a-4038-b153-85f70086a311" (page "8")))))
   (sheet
     (at 101.6 121.92)
     (size 60.96 30.48)
     (fields_autoplaced)
     (stroke (width 0.1524) (type solid))
     (fill (color 0 0 0 0))
-    (uuid "bf563686-08c6-48b5-b196-dd51823b6dcf")
+    (uuid "1761bbff-511a-4dd4-839f-a4719200d3d1")
     (property "Sheetname" "Flag Z"
       (at 101.6 121.12 0)
       (effects
@@ -172,14 +172,14 @@
         (justify left top)))
     (instances
       (project "alu"
-        (path "/6d567b0d-9575-4ecc-8b6a-07982e4a6477" (page "9")))))
+        (path "/d701cd11-5b1a-4038-b153-85f70086a311" (page "9")))))
   (sheet
     (at 177.8 121.92)
     (size 60.96 30.48)
     (fields_autoplaced)
     (stroke (width 0.1524) (type solid))
     (fill (color 0 0 0 0))
-    (uuid "080a0904-6b91-4096-ab8f-4cbc984d8191")
+    (uuid "26c70977-96e9-4db8-8bef-7b7a47e692f2")
     (property "Sheetname" "LEDs"
       (at 177.8 121.12 0)
       (effects
@@ -192,6 +192,6 @@
         (justify left top)))
     (instances
       (project "alu"
-        (path "/6d567b0d-9575-4ecc-8b6a-07982e4a6477" (page "10")))))
+        (path "/d701cd11-5b1a-4038-b153-85f70086a311" (page "10")))))
   (sheet_instances
     (path "/" (page "1"))))

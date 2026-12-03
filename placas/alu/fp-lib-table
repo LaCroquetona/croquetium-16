@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "croquetium")(type "KiCad")(uri "${KIPRJMOD}/croquetium.pretty")(options "")(descr "Dibujos y tablas de la placa"))
+)

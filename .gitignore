@@ -8,3 +8,5 @@ benchmarks.json
 *-backups/
 .history/
 fp-info-cache
+*.rpt
+*_report.txt

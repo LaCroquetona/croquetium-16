@@ -1,7 +1,7 @@
 (kicad_sch
   (version 20230121)
   (generator eeschema)
-  (uuid "259611c2-dbf5-4f84-af2c-b26dfa9f432a")
+  (uuid "c310d8b1-a0a2-4b02-8cc5-2dda08df1422")
   (paper "A2")
   (title_block
     (title "ALU de Croquetium 16 - LEDs")
@@ -389,7 +389,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "ed83341e-8d1b-4c6b-a9a7-8a66daac10db")
+    (uuid "23cee1bc-6750-446e-a0ac-5dc1f8b755f8")
     (property "Reference" "RN1"
       (at 40.64 38.64 0)
       (effects
@@ -408,22 +408,27 @@
       (effects
         (font (size 1.27 1.27))
         hide))
-    (property "Fabricante" "Uniroyal 4D03WGJ0222T5E"
+    (property "LCSC" "C1734175"
       (at 40.64 40.64 0)
       (effects
         (font (size 1.27 1.27))
         hide))
-    (pin "1" (uuid "8ff6cd27-6b8b-4e04-834a-329e0400eef2"))
-    (pin "2" (uuid "996cdec7-7219-4762-ab10-873b5390006e"))
-    (pin "3" (uuid "8aadc92f-b080-4808-9666-03710603f52f"))
-    (pin "4" (uuid "db8cedd9-27af-4093-9ed5-f1644e49021d"))
-    (pin "5" (uuid "1847ba92-0ac1-4647-baeb-c95481c6d021"))
-    (pin "6" (uuid "9b0f8ef9-ef90-483a-89e3-57b3c9000dfd"))
-    (pin "7" (uuid "6689a1bc-f126-4e3c-8e97-a189378e8a05"))
-    (pin "8" (uuid "cb6143d2-0d32-46e4-877a-c1c54eb02dd2"))
+    (property "Fabricante" "Bourns CAY16-2201F4LF"
+      (at 40.64 40.64 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (pin "1" (uuid "6173a3e4-9e30-44b7-8b08-81548c8238bc"))
+    (pin "2" (uuid "d65d6451-75ad-497f-9505-bda2228728dc"))
+    (pin "3" (uuid "63b39074-05c2-436c-b846-5a0576187ee9"))
+    (pin "4" (uuid "253b2552-9330-486a-9e32-94944ea9bf78"))
+    (pin "5" (uuid "bbdc3bd3-90b7-4332-acfc-8ff26893511a"))
+    (pin "6" (uuid "b1565eac-42bd-4f11-9048-110879af957c"))
+    (pin "7" (uuid "eebd3f93-3777-492c-90de-0181a0a26308"))
+    (pin "8" (uuid "20275f0e-8373-4f3b-ac69-4858ff0da6ff"))
     (instances
       (project "alu"
-        (path "/6d567b0d-9575-4ecc-8b6a-07982e4a6477/080a0904-6b91-4096-ab8f-4cbc984d8191"
+        (path "/d701cd11-5b1a-4038-b153-85f70086a311/26c70977-96e9-4db8-8bef-7b7a47e692f2"
           (reference "RN1")
           (unit 1)))))
   (global_label "RES0"
@@ -433,7 +438,7 @@
     (effects
       (font (size 1.27 1.27))
       (justify right))
-    (uuid "56105fec-1a95-44f3-bc47-455502c62603")
+    (uuid "052a99e0-ac32-4458-8f1b-d323feecd6c7")
     (property "Intersheetrefs" "${INTERSHEET_REFS}"
       (at 35.56 45.72 0)
       (effects
@@ -446,7 +451,7 @@
     (effects
       (font (size 1.27 1.27))
       (justify right))
-    (uuid "c548f8e9-c535-40a1-b8e7-6d221aa37e37")
+    (uuid "9d72386f-7799-45e6-94a3-235c6064d550")
     (property "Intersheetrefs" "${INTERSHEET_REFS}"
       (at 38.1 45.72 0)
       (effects
@@ -459,7 +464,7 @@
     (effects
       (font (size 1.27 1.27))
       (justify right))
-    (uuid "29465252-b40c-4925-892c-264aec4625c6")
+    (uuid "52ffa544-90c0-4f75-9466-fc4106a87a62")
     (property "Intersheetrefs" "${INTERSHEET_REFS}"
       (at 40.64 45.72 0)
       (effects
@@ -472,7 +477,7 @@
     (effects
       (font (size 1.27 1.27))
       (justify right))
-    (uuid "e26fde0b-0e32-4c77-babb-101c2f1fc771")
+    (uuid "31ee0588-6245-4eae-99cc-680da8bc3034")
     (property "Intersheetrefs" "${INTERSHEET_REFS}"
       (at 43.18 45.72 0)
       (effects
@@ -484,28 +489,28 @@
     (effects
       (font (size 1.27 1.27))
       (justify left))
-    (uuid "f6a3bbca-2fed-4746-b2a6-340bf434566a"))
+    (uuid "c4c70c35-1e85-469a-9c62-6964f815576f"))
   (label "LED_RES2"
     (at 40.64 35.56 90)
     (fields_autoplaced)
     (effects
       (font (size 1.27 1.27))
       (justify left))
-    (uuid "91660d21-b993-4704-ad44-10f327945e69"))
+    (uuid "c12abc04-eb90-4d9d-97ee-9db5558ce178"))
   (label "LED_RES1"
     (at 38.1 35.56 90)
     (fields_autoplaced)
     (effects
       (font (size 1.27 1.27))
       (justify left))
-    (uuid "b682c6ab-87f1-4be8-aba9-0ca5df5f9620"))
+    (uuid "5b31ba50-7abd-4b9f-a632-d8a6e0d2bec8"))
   (label "LED_RES0"
     (at 35.56 35.56 90)
     (fields_autoplaced)
     (effects
       (font (size 1.27 1.27))
       (justify left))
-    (uuid "9fec2977-5af8-4491-97ae-3af10239d8a9"))
+    (uuid "f5195510-884d-49e9-9f8b-4daedf272f19"))
   (symbol
     (lib_id "Device:LED")
     (at 40.64 58.42 0)
@@ -513,7 +518,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "bb857f50-aa29-4892-969e-1eb9f74fec58")
+    (uuid "6d20a764-8d41-4aad-a0dd-f200fc8eec15")
     (property "Reference" "D1"
       (at 40.64 56.42 0)
       (effects
@@ -547,11 +552,11 @@
       (at 40.64 53.92 0)
       (effects
         (font (size 1.8 1.8) bold)))
-    (pin "1" (uuid "d22023ae-62fb-43a7-a0d6-8fa81d3eb412"))
-    (pin "2" (uuid "f8a90b2e-6e0e-4e1c-86d9-0634751fb80a"))
+    (pin "1" (uuid "014a03ea-0411-4a6b-b68a-0b8a8db4c459"))
+    (pin "2" (uuid "28580eef-efe7-4c66-a272-4bbb53141a02"))
     (instances
       (project "alu"
-        (path "/6d567b0d-9575-4ecc-8b6a-07982e4a6477/080a0904-6b91-4096-ab8f-4cbc984d8191"
+        (path "/d701cd11-5b1a-4038-b153-85f70086a311/26c70977-96e9-4db8-8bef-7b7a47e692f2"
           (reference "D1")
           (unit 1)))))
   (symbol
@@ -561,7 +566,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "8c3c874d-1d69-43d3-8fdd-17071abac083")
+    (uuid "45bae25d-4a66-4026-9951-2294f7f17e09")
     (property "Reference" "#PWR344"
       (at 36.83 56.42 0)
       (effects
@@ -572,10 +577,10 @@
       (effects
         (font (size 1.27 1.27))
         hide))
-    (pin "1" (uuid "f079db9b-8c41-43af-82a5-e09a0a790b10"))
+    (pin "1" (uuid "6622f75b-3421-4b3c-9aaf-8bac70a8cc6e"))
     (instances
       (project "alu"
-        (path "/6d567b0d-9575-4ecc-8b6a-07982e4a6477/080a0904-6b91-4096-ab8f-4cbc984d8191"
+        (path "/d701cd11-5b1a-4038-b153-85f70086a311/26c70977-96e9-4db8-8bef-7b7a47e692f2"
           (reference "#PWR344")
           (unit 1)))))
   (label "LED_RES0"
@@ -584,7 +589,7 @@
     (effects
       (font (size 1.27 1.27))
       (justify left))
-    (uuid "c1b506bb-2703-40c2-8a6b-3d8fb8856443"))
+    (uuid "6e5664de-35ae-4236-85ed-7189e8d72dfa"))
   (symbol
     (lib_id "Device:LED")
     (at 40.64 76.2 0)
@@ -592,7 +597,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "f7487612-968c-46ab-a8ce-86a3350ceee7")
+    (uuid "a64178dc-3a08-4b8b-b11c-75a7bba124dc")
     (property "Reference" "D2"
       (at 40.64 74.2 0)
       (effects
@@ -626,11 +631,11 @@
       (at 40.64 71.7 0)
       (effects
         (font (size 1.8 1.8) bold)))
-    (pin "1" (uuid "292d5fe4-7b8b-487a-8d0e-628721f7a759"))
-    (pin "2" (uuid "4ddb8cc9-2f98-42b9-81a2-d4dc9ca94f27"))
+    (pin "1" (uuid "b56e9ee1-3813-4ddc-b81a-36e4c205bc60"))
+    (pin "2" (uuid "d4671ed8-18c7-4d98-a038-2831d8240530"))
     (instances
       (project "alu"
-        (path "/6d567b0d-9575-4ecc-8b6a-07982e4a6477/080a0904-6b91-4096-ab8f-4cbc984d8191"
+        (path "/d701cd11-5b1a-4038-b153-85f70086a311/26c70977-96e9-4db8-8bef-7b7a47e692f2"
           (reference "D2")
           (unit 1)))))
   (symbol
@@ -640,7 +645,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "ea090b14-bc07-456c-b9a8-0cd9f8800059")
+    (uuid "2ccbb37a-e64b-4fc5-a39e-6e01be861b4d")
     (property "Reference" "#PWR345"
       (at 36.83 74.2 0)
       (effects
@@ -651,10 +656,10 @@
       (effects
         (font (size 1.27 1.27))
         hide))
-    (pin "1" (uuid "5b424b68-baf0-47d8-b663-f088057f2142"))
+    (pin "1" (uuid "5deafa6d-be45-4d42-b84a-6947a3ebb8fc"))
     (instances
       (project "alu"
-        (path "/6d567b0d-9575-4ecc-8b6a-07982e4a6477/080a0904-6b91-4096-ab8f-4cbc984d8191"
+        (path "/d701cd11-5b1a-4038-b153-85f70086a311/26c70977-96e9-4db8-8bef-7b7a47e692f2"
           (reference "#PWR345")
           (unit 1)))))
   (label "LED_RES1"
@@ -663,7 +668,7 @@
     (effects
       (font (size 1.27 1.27))
       (justify left))
-    (uuid "31f1b7a9-cb86-4a9a-b670-7862230e40cf"))
+    (uuid "2625bf8e-6332-45a8-94de-e0be816dedf7"))
   (symbol
     (lib_id "Device:LED")
     (at 40.64 93.98 0)
@@ -671,7 +676,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "a5a85c4c-83cf-44d6-99ac-ef3c923ce987")
+    (uuid "9edb6e28-e873-49cb-825c-241972682080")
     (property "Reference" "D3"
       (at 40.64 91.98 0)
       (effects
@@ -705,11 +710,11 @@
       (at 40.64 89.48 0)
       (effects
         (font (size 1.8 1.8) bold)))
-    (pin "1" (uuid "98facabe-5406-43da-b4c3-3f95fead4141"))
-    (pin "2" (uuid "41aac06e-643e-488b-89f8-da22c80046df"))
+    (pin "1" (uuid "5ba58d0e-95ca-4828-b2d7-e7c044c3a024"))
+    (pin "2" (uuid "d7529453-7a40-4f5b-9514-348fcda03d65"))
     (instances
       (project "alu"
-        (path "/6d567b0d-9575-4ecc-8b6a-07982e4a6477/080a0904-6b91-4096-ab8f-4cbc984d8191"
+        (path "/d701cd11-5b1a-4038-b153-85f70086a311/26c70977-96e9-4db8-8bef-7b7a47e692f2"
           (reference "D3")
           (unit 1)))))
   (symbol
@@ -719,7 +724,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "aaa29475-8a72-4a4a-9948-129c0921a465")
+    (uuid "c49966a0-2556-4df3-a819-df19b5a1974b")
     (property "Reference" "#PWR346"
       (at 36.83 91.98 0)
       (effects
@@ -730,10 +735,10 @@
       (effects
         (font (size 1.27 1.27))
         hide))
-    (pin "1" (uuid "5f15b7ff-eb84-4583-8e42-99461342e3be"))
+    (pin "1" (uuid "44b25942-47dd-475e-9e16-6079203daed7"))
     (instances
       (project "alu"
-        (path "/6d567b0d-9575-4ecc-8b6a-07982e4a6477/080a0904-6b91-4096-ab8f-4cbc984d8191"
+        (path "/d701cd11-5b1a-4038-b153-85f70086a311/26c70977-96e9-4db8-8bef-7b7a47e692f2"
           (reference "#PWR346")
           (unit 1)))))
   (label "LED_RES2"
@@ -742,7 +747,7 @@
     (effects
       (font (size 1.27 1.27))
       (justify left))
-    (uuid "3f5f46f7-0d99-4a9c-953c-7ff090ca3e87"))
+    (uuid "955a804c-d61f-4c32-b238-8b8d37eb4eb3"))
   (symbol
     (lib_id "Device:LED")
     (at 40.64 111.76 0)
@@ -750,7 +755,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "5b3b3c67-b4e4-40e3-9b6b-2f080d24af38")
+    (uuid "5f8d7c21-da4d-49ec-874a-cae817eeaed2")
     (property "Reference" "D4"
       (at 40.64 109.76 0)
       (effects
@@ -784,11 +789,11 @@
       (at 40.64 107.26 0)
       (effects
         (font (size 1.8 1.8) bold)))
-    (pin "1" (uuid "f944f1ed-53b4-4978-a4f9-1fef35316be7"))
-    (pin "2" (uuid "2ebad1fe-a642-4d0b-b330-49381a2f9dbe"))
+    (pin "1" (uuid "d0586685-750d-4c3f-9a3d-2f00b7854d92"))
+    (pin "2" (uuid "a753a79f-7ced-4b5b-a77f-b6c03389d61a"))
     (instances
       (project "alu"
-        (path "/6d567b0d-9575-4ecc-8b6a-07982e4a6477/080a0904-6b91-4096-ab8f-4cbc984d8191"
+        (path "/d701cd11-5b1a-4038-b153-85f70086a311/26c70977-96e9-4db8-8bef-7b7a47e692f2"
           (reference "D4")
           (unit 1)))))
   (symbol
@@ -798,7 +803,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "6233df73-a1cb-4f5a-88ad-d4db87496a95")
+    (uuid "bebed666-e5e1-4e64-bf46-df896359dd4f")
     (property "Reference" "#PWR347"
       (at 36.83 109.76 0)
       (effects
@@ -809,10 +814,10 @@
       (effects
         (font (size 1.27 1.27))
         hide))
-    (pin "1" (uuid "2c526ab0-6aaa-4ea7-b795-397def1958ad"))
+    (pin "1" (uuid "e6b509e3-1781-49dc-aa74-9fdce8c2f1df"))
     (instances
       (project "alu"
-        (path "/6d567b0d-9575-4ecc-8b6a-07982e4a6477/080a0904-6b91-4096-ab8f-4cbc984d8191"
+        (path "/d701cd11-5b1a-4038-b153-85f70086a311/26c70977-96e9-4db8-8bef-7b7a47e692f2"
           (reference "#PWR347")
           (unit 1)))))
   (label "LED_RES3"
@@ -821,7 +826,7 @@
     (effects
       (font (size 1.27 1.27))
       (justify left))
-    (uuid "8e062a48-02a9-405b-b604-ea5d1991ff58"))
+    (uuid "58c813b5-d4a2-4206-9b38-186994494fd7"))
   (symbol
     (lib_id "Device:R_Pack04")
     (at 40.64 129.54 0)
@@ -829,7 +834,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "9e6c35d3-90ff-407e-8be4-e963f8169795")
+    (uuid "e1df6b7f-1fc1-4551-bd34-30544779b0b5")
     (property "Reference" "RN2"
       (at 40.64 127.54 0)
       (effects
@@ -848,22 +853,27 @@
       (effects
         (font (size 1.27 1.27))
         hide))
-    (property "Fabricante" "Uniroyal 4D03WGJ0222T5E"
+    (property "LCSC" "C1734175"
       (at 40.64 129.54 0)
       (effects
         (font (size 1.27 1.27))
         hide))
-    (pin "1" (uuid "62b6dd18-c012-484b-bec3-2c29f620d8f5"))
-    (pin "2" (uuid "353db0a2-55d4-43ac-bfc7-9f39a932e1d4"))
-    (pin "3" (uuid "76e39770-91aa-4210-9bd4-33d66cd419e8"))
-    (pin "4" (uuid "5124db31-f064-440c-aac7-e274414881cc"))
-    (pin "5" (uuid "e9ef6f38-8b99-45c0-94fa-0c43a4afc2b2"))
-    (pin "6" (uuid "6559afc8-eee2-4d4b-90ff-37da349b0f9a"))
-    (pin "7" (uuid "d97745fe-d762-40b0-94bd-6a58fdfb6fcb"))
-    (pin "8" (uuid "7a14d0a1-3743-49fb-88a3-3a7526f932f7"))
+    (property "Fabricante" "Bourns CAY16-2201F4LF"
+      (at 40.64 129.54 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (pin "1" (uuid "eae41b85-55be-48dd-8924-4a63ab6a6ce0"))
+    (pin "2" (uuid "ced33b22-1628-4eb4-9cae-0c3b5c662e46"))
+    (pin "3" (uuid "369842cf-3b34-48c9-adf7-c0979832b87e"))
+    (pin "4" (uuid "c71cfc0c-0cbf-4ee4-b45c-540ae7fd948b"))
+    (pin "5" (uuid "64ef1e36-924a-4662-ac00-d061f8fe9e61"))
+    (pin "6" (uuid "5a6e6d3e-0607-439b-8fb8-7704687550fb"))
+    (pin "7" (uuid "b5eee4dd-81c9-4903-91e0-314250150181"))
+    (pin "8" (uuid "559ffb97-60c7-484d-9ece-3c96a6e33578"))
     (instances
       (project "alu"
-        (path "/6d567b0d-9575-4ecc-8b6a-07982e4a6477/080a0904-6b91-4096-ab8f-4cbc984d8191"
+        (path "/d701cd11-5b1a-4038-b153-85f70086a311/26c70977-96e9-4db8-8bef-7b7a47e692f2"
           (reference "RN2")
           (unit 1)))))
   (global_label "RES4"
@@ -873,7 +883,7 @@
     (effects
       (font (size 1.27 1.27))
       (justify right))
-    (uuid "a45b1ff9-bb22-4d45-b4d5-bb7856e5406b")
+    (uuid "fb2d5a07-a055-4ef2-87af-a148995a8510")
     (property "Intersheetrefs" "${INTERSHEET_REFS}"
       (at 35.56 134.62 0)
       (effects
@@ -886,7 +896,7 @@
     (effects
       (font (size 1.27 1.27))
       (justify right))
-    (uuid "f4f8499b-48bb-4b5b-966d-988a7b2334c1")
+    (uuid "1d31f7ae-389a-448a-a1cc-9ff8359751ba")
     (property "Intersheetrefs" "${INTERSHEET_REFS}"
       (at 38.1 134.62 0)
       (effects
@@ -899,7 +909,7 @@
     (effects
       (font (size 1.27 1.27))
       (justify right))
-    (uuid "4fbe6791-7b5c-435c-8852-b8e1f9234c60")
+    (uuid "c5b2bdf9-00a0-4129-b5d6-acc2cc2030df")
     (property "Intersheetrefs" "${INTERSHEET_REFS}"
       (at 40.64 134.62 0)
       (effects
@@ -912,7 +922,7 @@
     (effects
       (font (size 1.27 1.27))
       (justify right))
-    (uuid "818d46b4-8183-4955-8589-3f145b9c5360")
+    (uuid "07391cd1-35a0-41c2-8dd5-610de3040c7c")
     (property "Intersheetrefs" "${INTERSHEET_REFS}"
       (at 43.18 134.62 0)
       (effects
@@ -924,28 +934,28 @@
     (effects
       (font (size 1.27 1.27))
       (justify left))
-    (uuid "c4d9c40a-794f-4a24-97e2-76895df96920"))
+    (uuid "d918bacc-0c2a-4c56-aba3-0bcdeb0ad1b4"))
   (label "LED_RES6"
     (at 40.64 124.46 90)
     (fields_autoplaced)
     (effects
       (font (size 1.27 1.27))
       (justify left))
-    (uuid "e9bd3041-c0da-41e2-8d87-55773d5259ba"))
+    (uuid "641a317d-b152-4a5c-8e8c-6a3a88b59359"))
   (label "LED_RES5"
     (at 38.1 124.46 90)
     (fields_autoplaced)
     (effects
       (font (size 1.27 1.27))
       (justify left))
-    (uuid "d283b617-bd12-40ef-8d27-5d641d1802d0"))
+    (uuid "c116fc94-f1b9-4ea5-b7ca-07742da0f3b8"))
   (label "LED_RES4"
     (at 35.56 124.46 90)
     (fields_autoplaced)
     (effects
       (font (size 1.27 1.27))
       (justify left))
-    (uuid "80fb56d3-788d-4b44-b8c2-449ad657f237"))
+    (uuid "3dea15b8-9253-4b6b-be62-14c9c04c0d26"))
   (symbol
     (lib_id "Device:LED")
     (at 40.64 147.32 0)
@@ -953,7 +963,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "ff19d2d4-4ec6-4037-a93a-c255294393e5")
+    (uuid "e47a8d7d-9478-439d-8aed-707a4fd0c1b6")
     (property "Reference" "D5"
       (at 40.64 145.32 0)
       (effects
@@ -987,11 +997,11 @@
       (at 40.64 142.82 0)
       (effects
         (font (size 1.8 1.8) bold)))
-    (pin "1" (uuid "1ae09e5c-98d5-488e-bf57-f038ce6e5ea1"))
-    (pin "2" (uuid "086b8d26-ade1-426f-9901-4668f0fb9d9f"))
+    (pin "1" (uuid "aff77b51-08df-42e7-9a1d-f31a15e53b32"))
+    (pin "2" (uuid "916c61dd-8e25-4e91-8e8a-382c3bcce35e"))
     (instances
       (project "alu"
-        (path "/6d567b0d-9575-4ecc-8b6a-07982e4a6477/080a0904-6b91-4096-ab8f-4cbc984d8191"
+        (path "/d701cd11-5b1a-4038-b153-85f70086a311/26c70977-96e9-4db8-8bef-7b7a47e692f2"
           (reference "D5")
           (unit 1)))))
   (symbol
@@ -1001,7 +1011,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "015c3c13-e452-4858-ae2e-b69a6867bbd8")
+    (uuid "57c77d14-4815-4c5e-9467-37bb9e04ee64")
     (property "Reference" "#PWR348"
       (at 36.83 145.32 0)
       (effects
@@ -1012,10 +1022,10 @@
       (effects
         (font (size 1.27 1.27))
         hide))
-    (pin "1" (uuid "5cece65c-fa9c-4b0e-8ca8-ea60c03ce654"))
+    (pin "1" (uuid "d9014802-45be-4526-b947-93fb4b908256"))
     (instances
       (project "alu"
-        (path "/6d567b0d-9575-4ecc-8b6a-07982e4a6477/080a0904-6b91-4096-ab8f-4cbc984d8191"
+        (path "/d701cd11-5b1a-4038-b153-85f70086a311/26c70977-96e9-4db8-8bef-7b7a47e692f2"
           (reference "#PWR348")
           (unit 1)))))
   (label "LED_RES4"
@@ -1024,7 +1034,7 @@
     (effects
       (font (size 1.27 1.27))
       (justify left))
-    (uuid "04abe152-2c51-43ec-9fa5-1a1b22ae08ca"))
+    (uuid "ffdbb344-867d-4591-a1eb-040960fedff3"))
   (symbol
     (lib_id "Device:LED")
     (at 40.64 165.1 0)
@@ -1032,7 +1042,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "1f1ec110-0a9a-4af8-b03d-72afb123f528")
+    (uuid "fdb8675e-e4fe-4fa3-814d-b0b3bf679b47")
     (property "Reference" "D6"
       (at 40.64 163.1 0)
       (effects
@@ -1066,11 +1076,11 @@
       (at 40.64 160.6 0)
       (effects
         (font (size 1.8 1.8) bold)))
-    (pin "1" (uuid "1467cf93-fb35-4a9a-a301-e4351c0cad84"))
-    (pin "2" (uuid "cbd59d29-fdf6-4810-b94f-8c0325eb6196"))
+    (pin "1" (uuid "5b99a9ae-cb8d-4492-aa8e-76918ddf71e0"))
+    (pin "2" (uuid "c2a0a90b-97cc-4294-8c56-17a66ed1e275"))
     (instances
       (project "alu"
-        (path "/6d567b0d-9575-4ecc-8b6a-07982e4a6477/080a0904-6b91-4096-ab8f-4cbc984d8191"
+        (path "/d701cd11-5b1a-4038-b153-85f70086a311/26c70977-96e9-4db8-8bef-7b7a47e692f2"
           (reference "D6")
           (unit 1)))))
   (symbol
@@ -1080,7 +1090,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "008be688-c227-47af-a05a-d8b01c731614")
+    (uuid "d68964e3-cd8b-44ea-8be8-aa05b874b448")
     (property "Reference" "#PWR349"
       (at 36.83 163.1 0)
       (effects
@@ -1091,10 +1101,10 @@
       (effects
         (font (size 1.27 1.27))
         hide))
-    (pin "1" (uuid "b00177c3-b3f6-40a6-b4a8-0beeda4a099e"))
+    (pin "1" (uuid "122b395b-951b-4a46-bcb1-edc7616f97ab"))
     (instances
       (project "alu"
-        (path "/6d567b0d-9575-4ecc-8b6a-07982e4a6477/080a0904-6b91-4096-ab8f-4cbc984d8191"
+        (path "/d701cd11-5b1a-4038-b153-85f70086a311/26c70977-96e9-4db8-8bef-7b7a47e692f2"
           (reference "#PWR349")
           (unit 1)))))
   (label "LED_RES5"
@@ -1103,7 +1113,7 @@
     (effects
       (font (size 1.27 1.27))
       (justify left))
-    (uuid "aa0652d6-07b4-49b4-8cbd-44886e8e9b80"))
+    (uuid "cf6dac57-abdc-4b7f-b7d3-9d28df74686c"))
   (symbol
     (lib_id "Device:LED")
     (at 40.64 182.88 0)
@@ -1111,7 +1121,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "b71b5707-f4c0-4d64-b2a2-540867fe1435")
+    (uuid "7aa262d6-656d-466e-8361-2ac24b9948da")
     (property "Reference" "D7"
       (at 40.64 180.88 0)
       (effects
@@ -1145,11 +1155,11 @@
       (at 40.64 178.38 0)
       (effects
         (font (size 1.8 1.8) bold)))
-    (pin "1" (uuid "03fa6b70-7aae-40eb-a65e-262798bef047"))
-    (pin "2" (uuid "aa168a29-0b8b-4372-8d68-f3ebda46897e"))
+    (pin "1" (uuid "0f043d8a-1383-4b11-b798-1d6ef0feb0a1"))
+    (pin "2" (uuid "c06fbc00-8db7-43c4-9258-1d2e8a15b59d"))
     (instances
       (project "alu"
-        (path "/6d567b0d-9575-4ecc-8b6a-07982e4a6477/080a0904-6b91-4096-ab8f-4cbc984d8191"
+        (path "/d701cd11-5b1a-4038-b153-85f70086a311/26c70977-96e9-4db8-8bef-7b7a47e692f2"
           (reference "D7")
           (unit 1)))))
   (symbol
@@ -1159,7 +1169,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "6dda900f-9213-4e9b-89ef-ffed4c5ed2b3")
+    (uuid "18d7dcc6-3e13-4a79-a043-219ef4418b00")
     (property "Reference" "#PWR350"
       (at 36.83 180.88 0)
       (effects
@@ -1170,10 +1180,10 @@
       (effects
         (font (size 1.27 1.27))
         hide))
-    (pin "1" (uuid "948983c3-7b23-40ca-b071-6606a8af4640"))
+    (pin "1" (uuid "81daf1ae-9e07-4c54-aa6c-c21cb43f4007"))
     (instances
       (project "alu"
-        (path "/6d567b0d-9575-4ecc-8b6a-07982e4a6477/080a0904-6b91-4096-ab8f-4cbc984d8191"
+        (path "/d701cd11-5b1a-4038-b153-85f70086a311/26c70977-96e9-4db8-8bef-7b7a47e692f2"
           (reference "#PWR350")
           (unit 1)))))
   (label "LED_RES6"
@@ -1182,7 +1192,7 @@
     (effects
       (font (size 1.27 1.27))
       (justify left))
-    (uuid "ade687b0-b22e-4d5e-bd81-39064ec7aea1"))
+    (uuid "9b709f08-c609-4056-b983-098373bb97bd"))
   (symbol
     (lib_id "Device:LED")
     (at 40.64 200.66 0)
@@ -1190,7 +1200,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "c9c45094-0593-46cf-87b9-73da71ff3352")
+    (uuid "63955ac6-c4be-4a54-90fc-e795ef6df870")
     (property "Reference" "D8"
       (at 40.64 198.66 0)
       (effects
@@ -1224,11 +1234,11 @@
       (at 40.64 196.16 0)
       (effects
         (font (size 1.8 1.8) bold)))
-    (pin "1" (uuid "e12ea398-8f01-41bd-816f-84b806538382"))
-    (pin "2" (uuid "a7faa9c6-d6e7-4f06-bdc2-51514c02b5da"))
+    (pin "1" (uuid "6dfffc31-2c46-40d4-98c1-3a0db1fca5b8"))
+    (pin "2" (uuid "c68f6efd-e350-4af8-92e9-ed7411ef8576"))
     (instances
       (project "alu"
-        (path "/6d567b0d-9575-4ecc-8b6a-07982e4a6477/080a0904-6b91-4096-ab8f-4cbc984d8191"
+        (path "/d701cd11-5b1a-4038-b153-85f70086a311/26c70977-96e9-4db8-8bef-7b7a47e692f2"
           (reference "D8")
           (unit 1)))))
   (symbol
@@ -1238,7 +1248,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "ca332424-85aa-494a-8436-239b1a65069f")
+    (uuid "7ee33377-af8d-4a3e-90ae-de948479c029")
     (property "Reference" "#PWR351"
       (at 36.83 198.66 0)
       (effects
@@ -1249,10 +1259,10 @@
       (effects
         (font (size 1.27 1.27))
         hide))
-    (pin "1" (uuid "3b445219-06cb-493b-98a1-3569adffdc98"))
+    (pin "1" (uuid "464942a7-d5f8-43a3-8c10-42dedd3fa9aa"))
     (instances
       (project "alu"
-        (path "/6d567b0d-9575-4ecc-8b6a-07982e4a6477/080a0904-6b91-4096-ab8f-4cbc984d8191"
+        (path "/d701cd11-5b1a-4038-b153-85f70086a311/26c70977-96e9-4db8-8bef-7b7a47e692f2"
           (reference "#PWR351")
           (unit 1)))))
   (label "LED_RES7"
@@ -1261,7 +1271,7 @@
     (effects
       (font (size 1.27 1.27))
       (justify left))
-    (uuid "ead7405d-a6c6-46c9-a66d-f4e38e31a0be"))
+    (uuid "89a7678d-9117-4653-8712-d0620a8240bb"))
   (symbol
     (lib_id "Device:R_Pack04")
     (at 40.64 218.44 0)
@@ -1269,7 +1279,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "3966e48c-ab31-4f82-9404-c930c8a788bb")
+    (uuid "ae6c361b-ef82-4249-9c81-81c37a2f91ee")
     (property "Reference" "RN3"
       (at 40.64 216.44 0)
       (effects
@@ -1288,22 +1298,27 @@
       (effects
         (font (size 1.27 1.27))
         hide))
-    (property "Fabricante" "Uniroyal 4D03WGJ0222T5E"
+    (property "LCSC" "C1734175"
       (at 40.64 218.44 0)
       (effects
         (font (size 1.27 1.27))
         hide))
-    (pin "1" (uuid "e8150b01-31ce-4315-90d8-5c7d5bb8bb11"))
-    (pin "2" (uuid "2544aacd-3272-498f-96b7-1965b0661218"))
-    (pin "3" (uuid "725728cf-2c34-4404-8060-3cd496dd940a"))
-    (pin "4" (uuid "66d8347e-73f5-46e9-81cf-fe62dfe1ac76"))
-    (pin "5" (uuid "b41adde8-7987-4bb4-9772-837bcf328c84"))
-    (pin "6" (uuid "86fb8989-95c8-4bf8-a4e0-0c329541d619"))
-    (pin "7" (uuid "1e70bcdb-b89a-4cca-941d-0065e5897555"))
-    (pin "8" (uuid "83eca7ee-1f37-4f3a-a62f-a56ebaa0b24e"))
+    (property "Fabricante" "Bourns CAY16-2201F4LF"
+      (at 40.64 218.44 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (pin "1" (uuid "07e6da58-faf7-411a-a051-afda0cfe9647"))
+    (pin "2" (uuid "5cdd15cd-b2db-4a5a-bc5f-c05d9e52fe41"))
+    (pin "3" (uuid "6d825327-7b5b-40e7-bdc2-627709a5ef85"))
+    (pin "4" (uuid "4309dcc9-52a5-4d1b-8817-8c4e7f33f11a"))
+    (pin "5" (uuid "30691ea5-dea9-4813-b11c-b6a7c19a55b6"))
+    (pin "6" (uuid "8dd75834-7ce4-4dbc-b158-268f557fc354"))
+    (pin "7" (uuid "f3cd498c-a42a-489f-a548-92d3bee31a73"))
+    (pin "8" (uuid "069970e5-1845-48e1-a0cf-8e191021a785"))
     (instances
       (project "alu"
-        (path "/6d567b0d-9575-4ecc-8b6a-07982e4a6477/080a0904-6b91-4096-ab8f-4cbc984d8191"
+        (path "/d701cd11-5b1a-4038-b153-85f70086a311/26c70977-96e9-4db8-8bef-7b7a47e692f2"
           (reference "RN3")
           (unit 1)))))
   (global_label "RES8"
@@ -1313,7 +1328,7 @@
     (effects
       (font (size 1.27 1.27))
       (justify right))
-    (uuid "9eb96762-d7e2-448d-a74e-5337ed74f92e")
+    (uuid "470a72f5-f3b7-4eba-9bcd-0044718794fc")
     (property "Intersheetrefs" "${INTERSHEET_REFS}"
       (at 35.56 223.52 0)
       (effects
@@ -1326,7 +1341,7 @@
     (effects
       (font (size 1.27 1.27))
       (justify right))
-    (uuid "bc04d872-180b-45ab-a7d7-499a3606f891")
+    (uuid "32611d36-36b6-4626-b74a-e14f75ffb590")
     (property "Intersheetrefs" "${INTERSHEET_REFS}"
       (at 38.1 223.52 0)
       (effects
@@ -1339,7 +1354,7 @@
     (effects
       (font (size 1.27 1.27))
       (justify right))
-    (uuid "d732a44f-8a97-46ed-b46d-a54839891cc1")
+    (uuid "a9e46b2a-1508-4f9c-aa8a-c2bfb3d9cfb5")
     (property "Intersheetrefs" "${INTERSHEET_REFS}"
       (at 40.64 223.52 0)
       (effects
@@ -1352,7 +1367,7 @@
     (effects
       (font (size 1.27 1.27))
       (justify right))
-    (uuid "132fad6f-2bd7-48f3-9845-4b148e463e75")
+    (uuid "237ae406-4182-465f-9d9f-b0fdab333d68")
     (property "Intersheetrefs" "${INTERSHEET_REFS}"
       (at 43.18 223.52 0)
       (effects
@@ -1364,28 +1379,28 @@
     (effects
       (font (size 1.27 1.27))
       (justify left))
-    (uuid "de41c1f0-697e-4c39-8b9a-e39a76201ed0"))
+    (uuid "35831724-0909-4a48-bc05-64774d503578"))
   (label "LED_RES10"
     (at 40.64 213.36 90)
     (fields_autoplaced)
     (effects
       (font (size 1.27 1.27))
       (justify left))
-    (uuid "c6a1773d-d35c-45a9-bf0e-8a297adb5aa1"))
+    (uuid "1e61ae50-deef-4dcf-ad41-7a3f44b7cc22"))
   (label "LED_RES9"
     (at 38.1 213.36 90)
     (fields_autoplaced)
     (effects
       (font (size 1.27 1.27))
       (justify left))
-    (uuid "35afdd87-7708-4b45-bea6-925bb5aa13e7"))
+    (uuid "b0aad04b-64d7-41cd-90db-5637a7c41fe6"))
   (label "LED_RES8"
     (at 35.56 213.36 90)
     (fields_autoplaced)
     (effects
       (font (size 1.27 1.27))
       (justify left))
-    (uuid "0ecf49dc-ccac-4d62-89e0-b5bfa783244b"))
+    (uuid "f0fca3a2-f1a9-40f1-860e-84deaad58c17"))
   (symbol
     (lib_id "Device:LED")
     (at 40.64 236.22 0)
@@ -1393,7 +1408,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "9c2146f0-a2f4-4ef3-8b0f-736a3ae2a91e")
+    (uuid "9799d795-4514-4f02-94b3-d7791162d595")
     (property "Reference" "D9"
       (at 40.64 234.22 0)
       (effects
@@ -1427,11 +1442,11 @@
       (at 40.64 231.72 0)
       (effects
         (font (size 1.8 1.8) bold)))
-    (pin "1" (uuid "cc6d96e0-bc40-4c44-b940-4d0fa9c49684"))
-    (pin "2" (uuid "03432959-8e1d-43de-85c7-bd5dbb5ed917"))
+    (pin "1" (uuid "02bf9731-15b9-4720-836c-b68677d91970"))
+    (pin "2" (uuid "a69e7fc1-2ad7-4edf-9578-38c2bce4b35d"))
     (instances
       (project "alu"
-        (path "/6d567b0d-9575-4ecc-8b6a-07982e4a6477/080a0904-6b91-4096-ab8f-4cbc984d8191"
+        (path "/d701cd11-5b1a-4038-b153-85f70086a311/26c70977-96e9-4db8-8bef-7b7a47e692f2"
           (reference "D9")
           (unit 1)))))
   (symbol
@@ -1441,7 +1456,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "b73ff72b-4f3d-4d41-b710-6d972eab45fc")
+    (uuid "a469a5e0-1bff-4329-962e-ba62cc162705")
     (property "Reference" "#PWR352"
       (at 36.83 234.22 0)
       (effects
@@ -1452,10 +1467,10 @@
       (effects
         (font (size 1.27 1.27))
         hide))
-    (pin "1" (uuid "b2171e74-8578-43aa-bd84-8f6a6774518d"))
+    (pin "1" (uuid "d7f66d59-343d-4b2d-bfca-5712fdb7c519"))
     (instances
       (project "alu"
-        (path "/6d567b0d-9575-4ecc-8b6a-07982e4a6477/080a0904-6b91-4096-ab8f-4cbc984d8191"
+        (path "/d701cd11-5b1a-4038-b153-85f70086a311/26c70977-96e9-4db8-8bef-7b7a47e692f2"
           (reference "#PWR352")
           (unit 1)))))
   (label "LED_RES8"
@@ -1464,7 +1479,7 @@
     (effects
       (font (size 1.27 1.27))
       (justify left))
-    (uuid "b83eaa55-708e-4f1c-855f-0dde18c8c76a"))
+    (uuid "a9150c67-8796-490a-aa3e-d13df52080b3"))
   (symbol
     (lib_id "Device:LED")
     (at 40.64 254 0)
@@ -1472,7 +1487,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "efb6b79a-b256-4372-9556-54228e6e7026")
+    (uuid "e34d24ab-8d6a-4e9f-a5f3-56b986bd70ad")
     (property "Reference" "D10"
       (at 40.64 252 0)
       (effects
@@ -1506,11 +1521,11 @@
       (at 40.64 249.5 0)
       (effects
         (font (size 1.8 1.8) bold)))
-    (pin "1" (uuid "efb62d57-b50b-4586-bf0d-796c8e709d5d"))
-    (pin "2" (uuid "b33a6789-0141-4e9c-aaf6-73c99a6356d8"))
+    (pin "1" (uuid "d7649f40-df86-41c4-bdfd-d7553ece40d4"))
+    (pin "2" (uuid "b5ca2031-27ca-4f32-9159-6b334f3da076"))
     (instances
       (project "alu"
-        (path "/6d567b0d-9575-4ecc-8b6a-07982e4a6477/080a0904-6b91-4096-ab8f-4cbc984d8191"
+        (path "/d701cd11-5b1a-4038-b153-85f70086a311/26c70977-96e9-4db8-8bef-7b7a47e692f2"
           (reference "D10")
           (unit 1)))))
   (symbol
@@ -1520,7 +1535,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "5458f1e4-dace-4257-b579-02c11380314f")
+    (uuid "7d24fa8c-ef32-4377-b01f-0d35b9dd322a")
     (property "Reference" "#PWR353"
       (at 36.83 252 0)
       (effects
@@ -1531,10 +1546,10 @@
       (effects
         (font (size 1.27 1.27))
         hide))
-    (pin "1" (uuid "f3f34af3-2e4f-4d47-9446-40b905cd7a82"))
+    (pin "1" (uuid "89e2a76e-3739-471a-91ac-afce71a759ba"))
     (instances
       (project "alu"
-        (path "/6d567b0d-9575-4ecc-8b6a-07982e4a6477/080a0904-6b91-4096-ab8f-4cbc984d8191"
+        (path "/d701cd11-5b1a-4038-b153-85f70086a311/26c70977-96e9-4db8-8bef-7b7a47e692f2"
           (reference "#PWR353")
           (unit 1)))))
   (label "LED_RES9"
@@ -1543,7 +1558,7 @@
     (effects
       (font (size 1.27 1.27))
       (justify left))
-    (uuid "0ce05501-4537-404e-a995-d4a766013d2a"))
+    (uuid "4d358567-6c73-45d3-819e-9903d8b6b362"))
   (symbol
     (lib_id "Device:LED")
     (at 40.64 271.78 0)
@@ -1551,7 +1566,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "5a192f13-6968-4b5b-854a-ba9d94fe294b")
+    (uuid "8ca667a9-7455-4f70-ad51-e2f79b9ab0ec")
     (property "Reference" "D11"
       (at 40.64 269.78 0)
       (effects
@@ -1585,11 +1600,11 @@
       (at 40.64 267.28 0)
       (effects
         (font (size 1.8 1.8) bold)))
-    (pin "1" (uuid "d035ba71-f4bf-46e8-84cb-79c2fb7cd53a"))
-    (pin "2" (uuid "0fd7b924-a1b3-44ae-92a0-528d034cfcd0"))
+    (pin "1" (uuid "3c5a499b-b286-4db4-bcd4-dc3a4ef0e49b"))
+    (pin "2" (uuid "b1faa704-967a-4caa-8a16-47f86100f495"))
     (instances
       (project "alu"
-        (path "/6d567b0d-9575-4ecc-8b6a-07982e4a6477/080a0904-6b91-4096-ab8f-4cbc984d8191"
+        (path "/d701cd11-5b1a-4038-b153-85f70086a311/26c70977-96e9-4db8-8bef-7b7a47e692f2"
           (reference "D11")
           (unit 1)))))
   (symbol
@@ -1599,7 +1614,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "44b61c12-575c-440b-adfb-5d83402b1b9e")
+    (uuid "432260a2-5c12-4715-ab14-3c4460cc2f3f")
     (property "Reference" "#PWR354"
       (at 36.83 269.78 0)
       (effects
@@ -1610,10 +1625,10 @@
       (effects
         (font (size 1.27 1.27))
         hide))
-    (pin "1" (uuid "d10b1255-f030-49f3-b481-2efa29ccaf0f"))
+    (pin "1" (uuid "dd932ae6-cac3-435b-82b0-d6e7e651580e"))
     (instances
       (project "alu"
-        (path "/6d567b0d-9575-4ecc-8b6a-07982e4a6477/080a0904-6b91-4096-ab8f-4cbc984d8191"
+        (path "/d701cd11-5b1a-4038-b153-85f70086a311/26c70977-96e9-4db8-8bef-7b7a47e692f2"
           (reference "#PWR354")
           (unit 1)))))
   (label "LED_RES10"
@@ -1622,7 +1637,7 @@
     (effects
       (font (size 1.27 1.27))
       (justify left))
-    (uuid "4c1ab719-5409-4bb1-827e-510f90598f27"))
+    (uuid "c84a8c31-8a43-432a-963e-2c8670a7d253"))
   (symbol
     (lib_id "Device:LED")
     (at 40.64 289.56 0)
@@ -1630,7 +1645,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "532dc14a-62e1-46ac-96d2-d2d4e46941b3")
+    (uuid "e99c681c-a2f6-4d63-84dd-a98b8088d91e")
     (property "Reference" "D12"
       (at 40.64 287.56 0)
       (effects
@@ -1664,11 +1679,11 @@
       (at 40.64 285.06 0)
       (effects
         (font (size 1.8 1.8) bold)))
-    (pin "1" (uuid "ecd796ca-8d2d-4336-b72e-9c9ff9dae11b"))
-    (pin "2" (uuid "1adb5ea5-63a8-447f-9b04-48572e5fa3a8"))
+    (pin "1" (uuid "ee39548e-54ae-4fe8-9066-89ccf978797e"))
+    (pin "2" (uuid "c0f42b27-9761-4560-8431-430a872421a0"))
     (instances
       (project "alu"
-        (path "/6d567b0d-9575-4ecc-8b6a-07982e4a6477/080a0904-6b91-4096-ab8f-4cbc984d8191"
+        (path "/d701cd11-5b1a-4038-b153-85f70086a311/26c70977-96e9-4db8-8bef-7b7a47e692f2"
           (reference "D12")
           (unit 1)))))
   (symbol
@@ -1678,7 +1693,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "985a20cb-c6b3-4f1f-8c68-5112e781cea4")
+    (uuid "d46776f7-ec67-4735-8952-aecdfd87b5da")
     (property "Reference" "#PWR355"
       (at 36.83 287.56 0)
       (effects
@@ -1689,10 +1704,10 @@
       (effects
         (font (size 1.27 1.27))
         hide))
-    (pin "1" (uuid "e628665e-8c36-4696-9a72-94d7232599a3"))
+    (pin "1" (uuid "0293a964-ee0c-4d14-b4de-21cb4860c3f6"))
     (instances
       (project "alu"
-        (path "/6d567b0d-9575-4ecc-8b6a-07982e4a6477/080a0904-6b91-4096-ab8f-4cbc984d8191"
+        (path "/d701cd11-5b1a-4038-b153-85f70086a311/26c70977-96e9-4db8-8bef-7b7a47e692f2"
           (reference "#PWR355")
           (unit 1)))))
   (label "LED_RES11"
@@ -1701,7 +1716,7 @@
     (effects
       (font (size 1.27 1.27))
       (justify left))
-    (uuid "d12a9f67-3300-46f7-be6c-f1e98d166bf0"))
+    (uuid "41de2c58-8bde-4f9f-b318-3bd544544931"))
   (symbol
     (lib_id "Device:R_Pack04")
     (at 40.64 307.34 0)
@@ -1709,7 +1724,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "6fcd6971-5169-4721-b0ad-375f6814926f")
+    (uuid "b64fb7d2-607a-444b-b797-e67f45f12de2")
     (property "Reference" "RN4"
       (at 40.64 305.34 0)
       (effects
@@ -1728,22 +1743,27 @@
       (effects
         (font (size 1.27 1.27))
         hide))
-    (property "Fabricante" "Uniroyal 4D03WGJ0222T5E"
+    (property "LCSC" "C1734175"
       (at 40.64 307.34 0)
       (effects
         (font (size 1.27 1.27))
         hide))
-    (pin "1" (uuid "f79603e5-215d-414b-9ec2-0d11b210adf2"))
-    (pin "2" (uuid "29dac275-e603-4c6f-89ab-740aff019629"))
-    (pin "3" (uuid "ea095abc-54e2-45a6-97c1-51486349eab8"))
-    (pin "4" (uuid "acb22c71-9d45-46ee-b495-0529d6e6e90b"))
-    (pin "5" (uuid "c72dc581-0e88-4520-8a0f-4f22fe445aef"))
-    (pin "6" (uuid "7357107a-959b-4e14-8bcf-775b7d423a0d"))
-    (pin "7" (uuid "ef43db51-7133-4078-bc57-e69eb298c1cd"))
-    (pin "8" (uuid "47d87ae0-b20a-4021-a50a-3ad308399aaa"))
+    (property "Fabricante" "Bourns CAY16-2201F4LF"
+      (at 40.64 307.34 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (pin "1" (uuid "1567ff7c-a9e1-4a8d-9104-559d8faa16be"))
+    (pin "2" (uuid "54fcb17e-0fb7-4190-aba1-33f3be4b6be3"))
+    (pin "3" (uuid "80190e06-a442-4a4d-8d0f-d0615a283254"))
+    (pin "4" (uuid "c50b825e-fd93-4ba3-af7f-3ec34bafc9f4"))
+    (pin "5" (uuid "361c8f0d-401a-4d09-9dd1-f80f7486366a"))
+    (pin "6" (uuid "8b51a1a5-db9e-48d9-bc0f-04ba25a4a496"))
+    (pin "7" (uuid "d3d0bb92-37ee-4e66-ac12-75175b0bd6a9"))
+    (pin "8" (uuid "71ef5970-25c2-4726-821f-08c3fa713834"))
     (instances
       (project "alu"
-        (path "/6d567b0d-9575-4ecc-8b6a-07982e4a6477/080a0904-6b91-4096-ab8f-4cbc984d8191"
+        (path "/d701cd11-5b1a-4038-b153-85f70086a311/26c70977-96e9-4db8-8bef-7b7a47e692f2"
           (reference "RN4")
           (unit 1)))))
   (global_label "RES12"
@@ -1753,7 +1773,7 @@
     (effects
       (font (size 1.27 1.27))
       (justify right))
-    (uuid "421e7666-04a5-4e79-ad38-ff4d5a69eec1")
+    (uuid "63b240f8-0be4-4b63-b91a-faa582fb64bc")
     (property "Intersheetrefs" "${INTERSHEET_REFS}"
       (at 35.56 312.42 0)
       (effects
@@ -1766,7 +1786,7 @@
     (effects
       (font (size 1.27 1.27))
       (justify right))
-    (uuid "bbb447dc-8802-419a-ae74-075e71cad91b")
+    (uuid "074fc64d-d114-4606-b4c8-c981519c6c01")
     (property "Intersheetrefs" "${INTERSHEET_REFS}"
       (at 38.1 312.42 0)
       (effects
@@ -1779,7 +1799,7 @@
     (effects
       (font (size 1.27 1.27))
       (justify right))
-    (uuid "c70b9f92-293e-4b4c-8ab5-e292ab444799")
+    (uuid "76525ebd-683d-475c-9538-a8a47cb3864f")
     (property "Intersheetrefs" "${INTERSHEET_REFS}"
       (at 40.64 312.42 0)
       (effects
@@ -1792,7 +1812,7 @@
     (effects
       (font (size 1.27 1.27))
       (justify right))
-    (uuid "b656aab0-3afa-4d33-a6cc-078bacacd1db")
+    (uuid "bb41c6bb-ee22-49c7-b773-6dfc7c11cee8")
     (property "Intersheetrefs" "${INTERSHEET_REFS}"
       (at 43.18 312.42 0)
       (effects
@@ -1804,28 +1824,28 @@
     (effects
       (font (size 1.27 1.27))
       (justify left))
-    (uuid "79011b24-6c14-41f3-9ceb-2ab794e3996a"))
+    (uuid "95955c5d-b0bf-4ea2-ba5f-a7934efc7cbb"))
   (label "LED_RES14"
     (at 40.64 302.26 90)
     (fields_autoplaced)
     (effects
       (font (size 1.27 1.27))
       (justify left))
-    (uuid "e19b5016-95b0-4a0d-a027-9d5ec1f65c5a"))
+    (uuid "20dbb1ce-e9bc-4f79-8555-6efa3c52eab2"))
   (label "LED_RES13"
     (at 38.1 302.26 90)
     (fields_autoplaced)
     (effects
       (font (size 1.27 1.27))
       (justify left))
-    (uuid "d644e09d-47f8-48d0-8450-bddb849f1109"))
+    (uuid "9146ba09-6853-4ea8-9ed8-058c6a8ce0c5"))
   (label "LED_RES12"
     (at 35.56 302.26 90)
     (fields_autoplaced)
     (effects
       (font (size 1.27 1.27))
       (justify left))
-    (uuid "b744e3b4-dfe2-4b54-bf5d-ac0c579a0fdc"))
+    (uuid "f5b372ef-006d-4440-a619-fd4983b54eb5"))
   (symbol
     (lib_id "Device:LED")
     (at 81.28 40.64 0)
@@ -1833,7 +1853,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "24049030-1ba1-4cd9-8721-e7255907178c")
+    (uuid "26eb1bc6-1c46-44b1-8d91-62e7a7c6eaf5")
     (property "Reference" "D13"
       (at 81.28 38.64 0)
       (effects
@@ -1867,11 +1887,11 @@
       (at 81.28 36.14 0)
       (effects
         (font (size 1.8 1.8) bold)))
-    (pin "1" (uuid "925975a1-d9ba-41fd-8565-782e8ec5b4ce"))
-    (pin "2" (uuid "86f0bc47-8fac-45d7-95f9-3bc9f7caf7e7"))
+    (pin "1" (uuid "d9e1c1ac-c7ec-44e7-bbdd-7d1650598ec9"))
+    (pin "2" (uuid "7d077759-4d14-46c6-80d5-b74478f4affe"))
     (instances
       (project "alu"
-        (path "/6d567b0d-9575-4ecc-8b6a-07982e4a6477/080a0904-6b91-4096-ab8f-4cbc984d8191"
+        (path "/d701cd11-5b1a-4038-b153-85f70086a311/26c70977-96e9-4db8-8bef-7b7a47e692f2"
           (reference "D13")
           (unit 1)))))
   (symbol
@@ -1881,7 +1901,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "4aeb29e1-697a-4f2a-9aca-76804667ff2e")
+    (uuid "137845b2-7462-4a74-bf68-3df2db12fb3b")
     (property "Reference" "#PWR356"
       (at 77.47 38.64 0)
       (effects
@@ -1892,10 +1912,10 @@
       (effects
         (font (size 1.27 1.27))
         hide))
-    (pin "1" (uuid "0a46d741-6fec-4196-a03d-c69101268c9d"))
+    (pin "1" (uuid "c80d8110-6fec-49a1-8abd-26cb69fa687b"))
     (instances
       (project "alu"
-        (path "/6d567b0d-9575-4ecc-8b6a-07982e4a6477/080a0904-6b91-4096-ab8f-4cbc984d8191"
+        (path "/d701cd11-5b1a-4038-b153-85f70086a311/26c70977-96e9-4db8-8bef-7b7a47e692f2"
           (reference "#PWR356")
           (unit 1)))))
   (label "LED_RES12"
@@ -1904,7 +1924,7 @@
     (effects
       (font (size 1.27 1.27))
       (justify left))
-    (uuid "c5160fe1-760d-400a-8d31-64327c3ee52e"))
+    (uuid "5c2338d9-c6bb-4785-b82f-28825ac1ac27"))
   (symbol
     (lib_id "Device:LED")
     (at 81.28 58.42 0)
@@ -1912,7 +1932,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "2f873d1f-f92e-457d-a06b-54bf21dec346")
+    (uuid "13fb9b15-86e6-4372-b0dd-9fc982b38ef8")
     (property "Reference" "D14"
       (at 81.28 56.42 0)
       (effects
@@ -1946,11 +1966,11 @@
       (at 81.28 53.92 0)
       (effects
         (font (size 1.8 1.8) bold)))
-    (pin "1" (uuid "70ee51fa-a7aa-41ed-88af-74b2bb436b2e"))
-    (pin "2" (uuid "8ed2c4dc-b041-4aa9-a137-db085410081a"))
+    (pin "1" (uuid "28d2b608-6ab2-44c1-8e4e-ae8c3bc544f9"))
+    (pin "2" (uuid "20726b7c-a053-45ee-b8c2-b48cf4731f11"))
     (instances
       (project "alu"
-        (path "/6d567b0d-9575-4ecc-8b6a-07982e4a6477/080a0904-6b91-4096-ab8f-4cbc984d8191"
+        (path "/d701cd11-5b1a-4038-b153-85f70086a311/26c70977-96e9-4db8-8bef-7b7a47e692f2"
           (reference "D14")
           (unit 1)))))
   (symbol
@@ -1960,7 +1980,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "61b9047d-99e7-4bc7-bb03-b777228f947e")
+    (uuid "f1766dff-6957-493d-ab5d-457cbdd2adb4")
     (property "Reference" "#PWR357"
       (at 77.47 56.42 0)
       (effects
@@ -1971,10 +1991,10 @@
       (effects
         (font (size 1.27 1.27))
         hide))
-    (pin "1" (uuid "e870d580-986a-43cb-91fd-7523a8635aea"))
+    (pin "1" (uuid "87c12c82-9a5f-4d54-918a-749b0c5ad2d7"))
     (instances
       (project "alu"
-        (path "/6d567b0d-9575-4ecc-8b6a-07982e4a6477/080a0904-6b91-4096-ab8f-4cbc984d8191"
+        (path "/d701cd11-5b1a-4038-b153-85f70086a311/26c70977-96e9-4db8-8bef-7b7a47e692f2"
           (reference "#PWR357")
           (unit 1)))))
   (label "LED_RES13"
@@ -1983,7 +2003,7 @@
     (effects
       (font (size 1.27 1.27))
       (justify left))
-    (uuid "e0e31259-47c3-473f-876f-361c14619a91"))
+    (uuid "75ca117f-1fca-40a2-88c0-96ef85461a32"))
   (symbol
     (lib_id "Device:LED")
     (at 81.28 76.2 0)
@@ -1991,7 +2011,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "a85ec007-56cb-4f5e-8a8a-54ed13bf1d36")
+    (uuid "f9be5b72-b0f9-494f-be94-04e434fd3147")
     (property "Reference" "D15"
       (at 81.28 74.2 0)
       (effects
@@ -2025,11 +2045,11 @@
       (at 81.28 71.7 0)
       (effects
         (font (size 1.8 1.8) bold)))
-    (pin "1" (uuid "ef68532c-886b-45fd-a26e-56720c687b22"))
-    (pin "2" (uuid "463ba9ce-f67b-40df-afc4-9319985fc23c"))
+    (pin "1" (uuid "f164c3c9-2581-4eea-abd7-a1b8cb6483d6"))
+    (pin "2" (uuid "9d26b970-cab8-4b10-87d0-ecf76ddc3b53"))
     (instances
       (project "alu"
-        (path "/6d567b0d-9575-4ecc-8b6a-07982e4a6477/080a0904-6b91-4096-ab8f-4cbc984d8191"
+        (path "/d701cd11-5b1a-4038-b153-85f70086a311/26c70977-96e9-4db8-8bef-7b7a47e692f2"
           (reference "D15")
           (unit 1)))))
   (symbol
@@ -2039,7 +2059,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "78827c1d-1065-4bbd-aa3e-f2691eb3591e")
+    (uuid "9237c672-4ca5-4d1b-a612-bb4e6bb6c0ee")
     (property "Reference" "#PWR358"
       (at 77.47 74.2 0)
       (effects
@@ -2050,10 +2070,10 @@
       (effects
         (font (size 1.27 1.27))
         hide))
-    (pin "1" (uuid "7e6ad94c-67aa-4e8f-9413-f8b33e2f3160"))
+    (pin "1" (uuid "437b1142-8f2b-4db5-bb7d-b25eaf65ec92"))
     (instances
       (project "alu"
-        (path "/6d567b0d-9575-4ecc-8b6a-07982e4a6477/080a0904-6b91-4096-ab8f-4cbc984d8191"
+        (path "/d701cd11-5b1a-4038-b153-85f70086a311/26c70977-96e9-4db8-8bef-7b7a47e692f2"
           (reference "#PWR358")
           (unit 1)))))
   (label "LED_RES14"
@@ -2062,7 +2082,7 @@
     (effects
       (font (size 1.27 1.27))
       (justify left))
-    (uuid "687009c3-c7ac-4247-842c-38383ae1a910"))
+    (uuid "d8289aad-c10b-4de2-96f8-3738864cb5cc"))
   (symbol
     (lib_id "Device:LED")
     (at 81.28 93.98 0)
@@ -2070,7 +2090,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "d3af43f8-c91e-4d4b-83ab-32a3bdb373e1")
+    (uuid "ba7431e0-9855-46c8-9a9a-b6fef4de1901")
     (property "Reference" "D16"
       (at 81.28 91.98 0)
       (effects
@@ -2104,11 +2124,11 @@
       (at 81.28 89.48 0)
       (effects
         (font (size 1.8 1.8) bold)))
-    (pin "1" (uuid "a60dd6b1-59d0-4f13-b2e1-bc944236ef08"))
-    (pin "2" (uuid "8e662227-7441-44c8-a462-121db7c7c6bf"))
+    (pin "1" (uuid "eaa9ffbf-8bc2-4459-a5f7-861f2cd4c4f0"))
+    (pin "2" (uuid "da65cc10-4db9-445b-ac93-f397d8a31184"))
     (instances
       (project "alu"
-        (path "/6d567b0d-9575-4ecc-8b6a-07982e4a6477/080a0904-6b91-4096-ab8f-4cbc984d8191"
+        (path "/d701cd11-5b1a-4038-b153-85f70086a311/26c70977-96e9-4db8-8bef-7b7a47e692f2"
           (reference "D16")
           (unit 1)))))
   (symbol
@@ -2118,7 +2138,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "e9eca0ac-9144-4319-9ef5-961f717f55eb")
+    (uuid "d66fb834-6c7c-4079-9341-3a04fd10df46")
     (property "Reference" "#PWR359"
       (at 77.47 91.98 0)
       (effects
@@ -2129,10 +2149,10 @@
       (effects
         (font (size 1.27 1.27))
         hide))
-    (pin "1" (uuid "8f4728ce-e3ee-4ba4-a56e-ae521bf84a76"))
+    (pin "1" (uuid "642f3f2c-8d71-4984-aa07-5c8d7b8a2269"))
     (instances
       (project "alu"
-        (path "/6d567b0d-9575-4ecc-8b6a-07982e4a6477/080a0904-6b91-4096-ab8f-4cbc984d8191"
+        (path "/d701cd11-5b1a-4038-b153-85f70086a311/26c70977-96e9-4db8-8bef-7b7a47e692f2"
           (reference "#PWR359")
           (unit 1)))))
   (label "LED_RES15"
@@ -2141,7 +2161,7 @@
     (effects
       (font (size 1.27 1.27))
       (justify left))
-    (uuid "33d8f4ae-822e-47e4-a027-e4eae4f79771"))
+    (uuid "f4a0cd66-85f7-481f-80bf-0b55e13ff81f"))
   (symbol
     (lib_id "Device:R_Pack04")
     (at 81.28 111.76 0)
@@ -2149,7 +2169,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "6b63202f-4899-4179-8b2a-5f797487294e")
+    (uuid "cb00a244-4d0d-492b-8bd5-0ad5fb9966ea")
     (property "Reference" "RN5"
       (at 81.28 109.76 0)
       (effects
@@ -2168,22 +2188,27 @@
       (effects
         (font (size 1.27 1.27))
         hide))
-    (property "Fabricante" "Uniroyal 4D03WGJ0222T5E"
+    (property "LCSC" "C1734175"
       (at 81.28 111.76 0)
       (effects
         (font (size 1.27 1.27))
         hide))
-    (pin "1" (uuid "ec4c696f-dbca-4c79-bc18-65e953813e43"))
-    (pin "2" (uuid "465a389b-cd61-4e41-a687-d52650099d59"))
-    (pin "3" (uuid "bdf3b817-e63f-4fc4-b291-f50ddc8d2bb5"))
-    (pin "4" (uuid "40b26d64-93d2-4537-bbec-7d275d40afd9"))
-    (pin "5" (uuid "4019bf63-0f85-4b63-8537-16f2dfe5e563"))
-    (pin "6" (uuid "93754a51-a574-414a-847e-317dc368c1a5"))
-    (pin "7" (uuid "a6e81538-72c1-4e5b-a645-310a8e3c527d"))
-    (pin "8" (uuid "464de57e-3a45-400d-86de-ccc87ed8f46e"))
+    (property "Fabricante" "Bourns CAY16-2201F4LF"
+      (at 81.28 111.76 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (pin "1" (uuid "c80d523a-4a44-4c1a-926b-16ff25b8d718"))
+    (pin "2" (uuid "102c5fc5-977e-472d-9d2c-332e7752ad8c"))
+    (pin "3" (uuid "fa500aa6-f716-4bc5-b8c0-31487aa85906"))
+    (pin "4" (uuid "d956bd01-86e7-419f-86dc-3093cefe2317"))
+    (pin "5" (uuid "1308c292-365b-4609-99dc-56b74a87a884"))
+    (pin "6" (uuid "4fe7d5ef-0940-46ec-858e-d08820497698"))
+    (pin "7" (uuid "9220bf82-9d19-41d6-b700-52b6f9c6d0ea"))
+    (pin "8" (uuid "aeddd40e-4df6-4771-b453-49614dbe02d7"))
     (instances
       (project "alu"
-        (path "/6d567b0d-9575-4ecc-8b6a-07982e4a6477/080a0904-6b91-4096-ab8f-4cbc984d8191"
+        (path "/d701cd11-5b1a-4038-b153-85f70086a311/26c70977-96e9-4db8-8bef-7b7a47e692f2"
           (reference "RN5")
           (unit 1)))))
   (symbol
@@ -2193,7 +2218,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "f43b8a64-33e4-410b-a568-29ec544897d4")
+    (uuid "ed12f915-bff3-4d1e-acc5-d34a44f00f01")
     (property "Reference" "#PWR360"
       (at 76.2 114.84 0)
       (effects
@@ -2204,10 +2229,10 @@
       (effects
         (font (size 1.27 1.27))
         hide))
-    (pin "1" (uuid "d495141d-630e-4412-a747-fd399a4258c9"))
+    (pin "1" (uuid "7c016e0a-23de-40bb-80b0-e7a52c1275da"))
     (instances
       (project "alu"
-        (path "/6d567b0d-9575-4ecc-8b6a-07982e4a6477/080a0904-6b91-4096-ab8f-4cbc984d8191"
+        (path "/d701cd11-5b1a-4038-b153-85f70086a311/26c70977-96e9-4db8-8bef-7b7a47e692f2"
           (reference "#PWR360")
           (unit 1)))))
   (global_label "RES15"
@@ -2217,7 +2242,7 @@
     (effects
       (font (size 1.27 1.27))
       (justify right))
-    (uuid "ee6bc121-c198-4459-8994-7a1cba690011")
+    (uuid "db58bd6e-206c-47e2-856e-5828441e67fe")
     (property "Intersheetrefs" "${INTERSHEET_REFS}"
       (at 78.74 116.84 0)
       (effects
@@ -2230,7 +2255,7 @@
     (effects
       (font (size 1.27 1.27))
       (justify right))
-    (uuid "0dd0ec81-4f02-45be-bc64-53378f17cc8a")
+    (uuid "3471d5a2-6686-4525-8c16-f5b1d974fb56")
     (property "Intersheetrefs" "${INTERSHEET_REFS}"
       (at 81.28 116.84 0)
       (effects
@@ -2243,7 +2268,7 @@
     (effects
       (font (size 1.27 1.27))
       (justify right))
-    (uuid "254b64ae-2787-4b04-91a8-16b46e35f703")
+    (uuid "6f416a98-15d0-430b-9a48-c1582312f4d6")
     (property "Intersheetrefs" "${INTERSHEET_REFS}"
       (at 83.82 116.84 0)
       (effects
@@ -2255,28 +2280,28 @@
     (effects
       (font (size 1.27 1.27))
       (justify left))
-    (uuid "5ef0a3a3-17f5-4845-ac96-8cfe69e5419f"))
+    (uuid "6eecc9a8-2997-447a-ad19-3b813b83ccbc"))
   (label "LED_P"
     (at 81.28 106.68 90)
     (fields_autoplaced)
     (effects
       (font (size 1.27 1.27))
       (justify left))
-    (uuid "8980fdaa-f2c2-457e-88b0-f09b879d672b"))
+    (uuid "52bb1031-185c-4a12-9785-63145a261299"))
   (label "LED_N"
     (at 78.74 106.68 90)
     (fields_autoplaced)
     (effects
       (font (size 1.27 1.27))
       (justify left))
-    (uuid "135056d0-8a54-4be6-97c4-740faff2252f"))
+    (uuid "a5f39b8e-3743-4c2d-99a9-eaafc40c01cb"))
   (label "LED_Z"
     (at 76.2 106.68 90)
     (fields_autoplaced)
     (effects
       (font (size 1.27 1.27))
       (justify left))
-    (uuid "00247136-b7c1-48cc-bd63-d9b37de5799c"))
+    (uuid "05744aa9-0c84-47b8-8525-b298d94c682f"))
   (symbol
     (lib_id "Device:LED")
     (at 81.28 129.54 0)
@@ -2284,7 +2309,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "abc6bb0d-d8ba-4484-a2f6-4a62961d16c9")
+    (uuid "5779ca6d-4594-4499-b29e-d9bfd953a91e")
     (property "Reference" "D17"
       (at 81.28 127.54 0)
       (effects
@@ -2318,11 +2343,11 @@
       (at 81.28 125.04 0)
       (effects
         (font (size 1.8 1.8) bold)))
-    (pin "1" (uuid "796bcb83-f67d-433a-8e74-afddaf7fce50"))
-    (pin "2" (uuid "deca46be-38e7-4a99-a25a-19671657689e"))
+    (pin "1" (uuid "daf2e10e-8148-4949-895f-9c1c22df954e"))
+    (pin "2" (uuid "ef3603c8-4452-4789-9ca8-68d2770d8443"))
     (instances
       (project "alu"
-        (path "/6d567b0d-9575-4ecc-8b6a-07982e4a6477/080a0904-6b91-4096-ab8f-4cbc984d8191"
+        (path "/d701cd11-5b1a-4038-b153-85f70086a311/26c70977-96e9-4db8-8bef-7b7a47e692f2"
           (reference "D17")
           (unit 1)))))
   (global_label "nZ"
@@ -2332,7 +2357,7 @@
     (effects
       (font (size 1.27 1.27))
       (justify right))
-    (uuid "d4687e38-ad3a-48c1-806d-a6735e79d00b")
+    (uuid "20b66b37-47d9-4402-97c3-34d5ddeb9caf")
     (property "Intersheetrefs" "${INTERSHEET_REFS}"
       (at 77.47 129.54 0)
       (effects
@@ -2344,7 +2369,7 @@
     (effects
       (font (size 1.27 1.27))
       (justify left))
-    (uuid "fb3cbdba-7c3c-4c97-a074-454ba6ddc77b"))
+    (uuid "c7a58538-840b-49c1-a71d-277803e3015d"))
   (symbol
     (lib_id "Device:LED")
     (at 81.28 147.32 0)
@@ -2352,7 +2377,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "76ba9777-d28f-4497-b9af-cbf747f88a62")
+    (uuid "40b23e00-1c26-48f5-8bb0-115043a86c80")
     (property "Reference" "D18"
       (at 81.28 145.32 0)
       (effects
@@ -2386,11 +2411,11 @@
       (at 81.28 142.82 0)
       (effects
         (font (size 1.8 1.8) bold)))
-    (pin "1" (uuid "11cb73fe-19b7-459e-af8b-93e2c2e4e859"))
-    (pin "2" (uuid "13735770-8909-4e7b-8ea2-54fc5ef23ac7"))
+    (pin "1" (uuid "7b637f7f-7fd4-42cb-b0ad-94ad85340dc2"))
+    (pin "2" (uuid "af71665a-5f9b-4d82-9a6b-f1adeb3274be"))
     (instances
       (project "alu"
-        (path "/6d567b0d-9575-4ecc-8b6a-07982e4a6477/080a0904-6b91-4096-ab8f-4cbc984d8191"
+        (path "/d701cd11-5b1a-4038-b153-85f70086a311/26c70977-96e9-4db8-8bef-7b7a47e692f2"
           (reference "D18")
           (unit 1)))))
   (symbol
@@ -2400,7 +2425,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "4f2602ce-a9bc-4b1e-af5d-c79fbf8876ec")
+    (uuid "be891e0c-dec5-40c6-87a2-42abf0ad2e2c")
     (property "Reference" "#PWR361"
       (at 77.47 145.32 0)
       (effects
@@ -2411,10 +2436,10 @@
       (effects
         (font (size 1.27 1.27))
         hide))
-    (pin "1" (uuid "ad4c7cb3-a980-4689-9b46-a013aa78d34d"))
+    (pin "1" (uuid "ae73034e-0290-45ea-8087-899a19a49317"))
     (instances
       (project "alu"
-        (path "/6d567b0d-9575-4ecc-8b6a-07982e4a6477/080a0904-6b91-4096-ab8f-4cbc984d8191"
+        (path "/d701cd11-5b1a-4038-b153-85f70086a311/26c70977-96e9-4db8-8bef-7b7a47e692f2"
           (reference "#PWR361")
           (unit 1)))))
   (label "LED_N"
@@ -2423,7 +2448,7 @@
     (effects
       (font (size 1.27 1.27))
       (justify left))
-    (uuid "a8bc9681-825f-4220-932d-33f77705be7e"))
+    (uuid "c8f4ec40-3079-4590-959b-edeb16011690"))
   (symbol
     (lib_id "Device:LED")
     (at 81.28 165.1 0)
@@ -2431,7 +2456,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "456fe05d-ad6f-44e7-87de-7f23b345a45b")
+    (uuid "1664c1ab-2491-44af-b551-96c1bc9cddb6")
     (property "Reference" "D19"
       (at 81.28 163.1 0)
       (effects
@@ -2465,11 +2490,11 @@
       (at 81.28 160.6 0)
       (effects
         (font (size 1.8 1.8) bold)))
-    (pin "1" (uuid "68fc1ffb-35d6-493c-9a43-c3f5bbb60e1d"))
-    (pin "2" (uuid "eca589a8-1ea4-4fa6-9584-112c066866a2"))
+    (pin "1" (uuid "eb68d252-b20c-4fa4-a912-12ee558188d4"))
+    (pin "2" (uuid "d54d3bb0-765c-466c-a8bd-5ba323317383"))
     (instances
       (project "alu"
-        (path "/6d567b0d-9575-4ecc-8b6a-07982e4a6477/080a0904-6b91-4096-ab8f-4cbc984d8191"
+        (path "/d701cd11-5b1a-4038-b153-85f70086a311/26c70977-96e9-4db8-8bef-7b7a47e692f2"
           (reference "D19")
           (unit 1)))))
   (global_label "RES15"
@@ -2479,7 +2504,7 @@
     (effects
       (font (size 1.27 1.27))
       (justify right))
-    (uuid "dfb5fc6f-7605-4031-9277-6cdbfec642d9")
+    (uuid "32eb519c-baf0-4634-ac1b-3f2043da3cb5")
     (property "Intersheetrefs" "${INTERSHEET_REFS}"
       (at 77.47 165.1 0)
       (effects
@@ -2491,7 +2516,7 @@
     (effects
       (font (size 1.27 1.27))
       (justify left))
-    (uuid "5645bc33-5c62-4fe1-84ec-f5f7dbf9b3bf"))
+    (uuid "5328cb8c-b15b-4a3e-a40d-e6712c822b12"))
   (symbol
     (lib_id "Device:LED")
     (at 81.28 182.88 0)
@@ -2499,7 +2524,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "692677e7-eec4-4c31-a878-d2f5585f2cc8")
+    (uuid "9efe10fa-a969-422c-aa3c-cccce4b2f579")
     (property "Reference" "D20"
       (at 81.28 180.88 0)
       (effects
@@ -2533,11 +2558,11 @@
       (at 81.28 178.38 0)
       (effects
         (font (size 1.8 1.8) bold)))
-    (pin "1" (uuid "a43b1799-c136-4f34-a144-ba8a567d90b4"))
-    (pin "2" (uuid "7d79fa53-aabf-4cfb-935f-66181193237c"))
+    (pin "1" (uuid "81c68cfd-2a57-4cfe-a0fd-c1924d265944"))
+    (pin "2" (uuid "9d36c32e-3e50-45cf-9ec5-762879562c41"))
     (instances
       (project "alu"
-        (path "/6d567b0d-9575-4ecc-8b6a-07982e4a6477/080a0904-6b91-4096-ab8f-4cbc984d8191"
+        (path "/d701cd11-5b1a-4038-b153-85f70086a311/26c70977-96e9-4db8-8bef-7b7a47e692f2"
           (reference "D20")
           (unit 1)))))
   (symbol
@@ -2547,7 +2572,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "69a24b82-d1ad-4c7d-8319-328faa3f0a8a")
+    (uuid "eb5b613b-c371-4a29-b645-8a4d49164b4e")
     (property "Reference" "#PWR362"
       (at 77.47 180.88 0)
       (effects
@@ -2558,10 +2583,10 @@
       (effects
         (font (size 1.27 1.27))
         hide))
-    (pin "1" (uuid "21b5a7c8-70c3-4e5c-8108-2f40ca056c33"))
+    (pin "1" (uuid "54f880ab-4a2e-408e-9395-48f65e3fbef0"))
     (instances
       (project "alu"
-        (path "/6d567b0d-9575-4ecc-8b6a-07982e4a6477/080a0904-6b91-4096-ab8f-4cbc984d8191"
+        (path "/d701cd11-5b1a-4038-b153-85f70086a311/26c70977-96e9-4db8-8bef-7b7a47e692f2"
           (reference "#PWR362")
           (unit 1)))))
   (label "LED_sx"
@@ -2570,7 +2595,7 @@
     (effects
       (font (size 1.27 1.27))
       (justify left))
-    (uuid "691611b8-ef89-4547-8f7a-0468d7a4e23a"))
+    (uuid "8c73c2b0-6d53-4efd-a379-f872ead40ce6"))
   (symbol
     (lib_id "Device:R_Pack04")
     (at 81.28 200.66 0)
@@ -2578,7 +2603,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "9f0ec410-6c3f-4b0b-9dd0-ecfdd44dbb6a")
+    (uuid "db4400f2-2ff4-4580-abcb-8b8daced739b")
     (property "Reference" "RN6"
       (at 81.28 198.66 0)
       (effects
@@ -2597,22 +2622,27 @@
       (effects
         (font (size 1.27 1.27))
         hide))
-    (property "Fabricante" "Uniroyal 4D03WGJ0222T5E"
+    (property "LCSC" "C1734175"
       (at 81.28 200.66 0)
       (effects
         (font (size 1.27 1.27))
         hide))
-    (pin "1" (uuid "e6b6228f-e7be-44ef-b906-e1f45f5870c6"))
-    (pin "2" (uuid "f5396113-9147-42f8-adb0-ed2bd27736d8"))
-    (pin "3" (uuid "f8d16254-b9df-4db8-b78d-bc7cc5823451"))
-    (pin "4" (uuid "b5e43480-4ed7-4883-b161-67759ad8baa4"))
-    (pin "5" (uuid "d786034a-3ae4-40cb-91c1-85a13037a36b"))
-    (pin "6" (uuid "81e267aa-bc54-473b-a4d9-a9dc67ce445e"))
-    (pin "7" (uuid "aefd0a2f-e6ba-4eb0-a583-455e4448ce4c"))
-    (pin "8" (uuid "456de171-de36-4865-b2ff-0923dac22028"))
+    (property "Fabricante" "Bourns CAY16-2201F4LF"
+      (at 81.28 200.66 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (pin "1" (uuid "7e14ea94-2fc1-4dc8-971d-9cf9252bebd3"))
+    (pin "2" (uuid "35fdcd98-be98-4ad8-8479-00b9a1207f8f"))
+    (pin "3" (uuid "413ef934-d3a1-47df-a747-183b8372456b"))
+    (pin "4" (uuid "04ed6f81-99c7-44e2-88f1-92a8001116ac"))
+    (pin "5" (uuid "94288336-8f43-4deb-af36-6c09036ff068"))
+    (pin "6" (uuid "0b614beb-e7fd-4561-b263-c8b5eedc19f3"))
+    (pin "7" (uuid "5282ca01-d183-4a12-8845-ff6b6a5d3711"))
+    (pin "8" (uuid "524a7f80-1228-43dc-ac2a-91d3d31a57ff"))
     (instances
       (project "alu"
-        (path "/6d567b0d-9575-4ecc-8b6a-07982e4a6477/080a0904-6b91-4096-ab8f-4cbc984d8191"
+        (path "/d701cd11-5b1a-4038-b153-85f70086a311/26c70977-96e9-4db8-8bef-7b7a47e692f2"
           (reference "RN6")
           (unit 1)))))
   (global_label "zx"
@@ -2622,7 +2652,7 @@
     (effects
       (font (size 1.27 1.27))
       (justify right))
-    (uuid "bf41721c-64c6-495c-afa2-ddb965b44f39")
+    (uuid "de096bf9-b1d6-4b16-a7cb-9f9d99159722")
     (property "Intersheetrefs" "${INTERSHEET_REFS}"
       (at 76.2 205.74 0)
       (effects
@@ -2635,7 +2665,7 @@
     (effects
       (font (size 1.27 1.27))
       (justify right))
-    (uuid "b4f84723-2682-4449-82d2-bb1e01580f6a")
+    (uuid "08baf9ce-bc2d-4aee-9afe-87b244e9d4bc")
     (property "Intersheetrefs" "${INTERSHEET_REFS}"
       (at 78.74 205.74 0)
       (effects
@@ -2648,7 +2678,7 @@
     (effects
       (font (size 1.27 1.27))
       (justify right))
-    (uuid "22a33de8-bc1f-45ab-9242-00581686e3fb")
+    (uuid "3553a44d-0155-430c-b795-59a5ed1c79fc")
     (property "Intersheetrefs" "${INTERSHEET_REFS}"
       (at 81.28 205.74 0)
       (effects
@@ -2661,7 +2691,7 @@
     (effects
       (font (size 1.27 1.27))
       (justify right))
-    (uuid "c581a6b4-753d-4ec1-93b2-cf0519fbcad6")
+    (uuid "4da3dc9e-ff00-47c3-bcf8-aa1befecc78a")
     (property "Intersheetrefs" "${INTERSHEET_REFS}"
       (at 83.82 205.74 0)
       (effects
@@ -2673,28 +2703,28 @@
     (effects
       (font (size 1.27 1.27))
       (justify left))
-    (uuid "52ea931a-bdc9-492d-90ff-e9e3a9ac87b0"))
+    (uuid "87e8f81f-8448-4770-a6db-62f656e2a2d9"))
   (label "LED_sy"
     (at 81.28 195.58 90)
     (fields_autoplaced)
     (effects
       (font (size 1.27 1.27))
       (justify left))
-    (uuid "f436472f-406b-4622-a3c4-65841f351cb4"))
+    (uuid "8eba1423-b6c4-4697-ae1c-44a55fe9a0d2"))
   (label "LED_nx"
     (at 78.74 195.58 90)
     (fields_autoplaced)
     (effects
       (font (size 1.27 1.27))
       (justify left))
-    (uuid "7eb02875-2262-4afe-a95a-60c7467d1de3"))
+    (uuid "a8024b35-1d45-47d7-b234-16cc5ae4d6f7"))
   (label "LED_zx"
     (at 76.2 195.58 90)
     (fields_autoplaced)
     (effects
       (font (size 1.27 1.27))
       (justify left))
-    (uuid "79116b9e-7e51-4861-9a3c-ffa84af268ba"))
+    (uuid "91cd489d-fdb0-413c-ac84-261afc3e61b9"))
   (symbol
     (lib_id "Device:LED")
     (at 81.28 218.44 0)
@@ -2702,7 +2732,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "67249a90-6181-400a-a5db-f9d6fa4f053c")
+    (uuid "946e33da-077e-49a4-a815-63e3164df112")
     (property "Reference" "D21"
       (at 81.28 216.44 0)
       (effects
@@ -2736,11 +2766,11 @@
       (at 81.28 213.94 0)
       (effects
         (font (size 1.8 1.8) bold)))
-    (pin "1" (uuid "920d047c-debd-4413-b252-45318316fa3b"))
-    (pin "2" (uuid "55871044-8597-4d05-b700-42c952bb1eb6"))
+    (pin "1" (uuid "70bbaedb-03ba-4cf7-8d1d-e1026862b4a0"))
+    (pin "2" (uuid "0095aed5-63ae-4dce-a9c5-20e53334d29b"))
     (instances
       (project "alu"
-        (path "/6d567b0d-9575-4ecc-8b6a-07982e4a6477/080a0904-6b91-4096-ab8f-4cbc984d8191"
+        (path "/d701cd11-5b1a-4038-b153-85f70086a311/26c70977-96e9-4db8-8bef-7b7a47e692f2"
           (reference "D21")
           (unit 1)))))
   (symbol
@@ -2750,7 +2780,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "1e4d8ac9-48d2-477f-bd01-1c46d324dd70")
+    (uuid "03c13574-0459-4134-9e1e-f0c179d7bf97")
     (property "Reference" "#PWR363"
       (at 77.47 216.44 0)
       (effects
@@ -2761,10 +2791,10 @@
       (effects
         (font (size 1.27 1.27))
         hide))
-    (pin "1" (uuid "6ee4cfc7-ac69-476b-8509-1ff099e558ee"))
+    (pin "1" (uuid "b250c128-0374-479e-a327-03b2fd1593fe"))
     (instances
       (project "alu"
-        (path "/6d567b0d-9575-4ecc-8b6a-07982e4a6477/080a0904-6b91-4096-ab8f-4cbc984d8191"
+        (path "/d701cd11-5b1a-4038-b153-85f70086a311/26c70977-96e9-4db8-8bef-7b7a47e692f2"
           (reference "#PWR363")
           (unit 1)))))
   (label "LED_zx"
@@ -2773,7 +2803,7 @@
     (effects
       (font (size 1.27 1.27))
       (justify left))
-    (uuid "14c87138-5cdd-4ff1-9233-61ee782331dc"))
+    (uuid "ad0ee2d1-f99c-4259-9710-d87283af4584"))
   (symbol
     (lib_id "Device:LED")
     (at 81.28 236.22 0)
@@ -2781,7 +2811,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "65a74ee4-430c-4690-865b-770d0b11ef23")
+    (uuid "f7eaa740-8c78-493e-9408-62da8d29c595")
     (property "Reference" "D22"
       (at 81.28 234.22 0)
       (effects
@@ -2815,11 +2845,11 @@
       (at 81.28 231.72 0)
       (effects
         (font (size 1.8 1.8) bold)))
-    (pin "1" (uuid "34ecb1da-f8eb-4480-b9dc-76d6ec06541c"))
-    (pin "2" (uuid "f35f4758-f1c2-44cd-a7c8-1104a0820730"))
+    (pin "1" (uuid "79595e64-e5f8-4c79-8431-68f41ee02edb"))
+    (pin "2" (uuid "bf494a58-b507-43e9-a6fe-528a7233bd77"))
     (instances
       (project "alu"
-        (path "/6d567b0d-9575-4ecc-8b6a-07982e4a6477/080a0904-6b91-4096-ab8f-4cbc984d8191"
+        (path "/d701cd11-5b1a-4038-b153-85f70086a311/26c70977-96e9-4db8-8bef-7b7a47e692f2"
           (reference "D22")
           (unit 1)))))
   (symbol
@@ -2829,7 +2859,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "5536c4bc-3f59-400b-9dab-702daed3c396")
+    (uuid "43a9a3f8-ddaf-492c-9450-f82996b8d4e4")
     (property "Reference" "#PWR364"
       (at 77.47 234.22 0)
       (effects
@@ -2840,10 +2870,10 @@
       (effects
         (font (size 1.27 1.27))
         hide))
-    (pin "1" (uuid "a4f78055-c127-4831-b742-d8da6edb9605"))
+    (pin "1" (uuid "c76dbfff-0d82-4803-ab7b-dfd7daff2bd5"))
     (instances
       (project "alu"
-        (path "/6d567b0d-9575-4ecc-8b6a-07982e4a6477/080a0904-6b91-4096-ab8f-4cbc984d8191"
+        (path "/d701cd11-5b1a-4038-b153-85f70086a311/26c70977-96e9-4db8-8bef-7b7a47e692f2"
           (reference "#PWR364")
           (unit 1)))))
   (label "LED_nx"
@@ -2852,7 +2882,7 @@
     (effects
       (font (size 1.27 1.27))
       (justify left))
-    (uuid "d58beb31-b3ad-425c-a633-9b93d7ad4981"))
+    (uuid "461bf198-eb1d-4f1a-8ec1-ff29d611674e"))
   (symbol
     (lib_id "Device:LED")
     (at 81.28 254 0)
@@ -2860,7 +2890,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "e7280f02-3191-40d6-b4ee-ddc48bee3fef")
+    (uuid "0ff06197-b46e-4865-b793-defb44f55ccb")
     (property "Reference" "D23"
       (at 81.28 252 0)
       (effects
@@ -2894,11 +2924,11 @@
       (at 81.28 249.5 0)
       (effects
         (font (size 1.8 1.8) bold)))
-    (pin "1" (uuid "5c4e5797-ca58-4875-85a5-987e47ee8055"))
-    (pin "2" (uuid "11aca627-be7c-4a07-a70f-41c19bb3c575"))
+    (pin "1" (uuid "fde4c3f1-7975-4504-a2af-a63ea9eef915"))
+    (pin "2" (uuid "4889464a-892a-4303-bc7b-b5fd4bfa1bb7"))
     (instances
       (project "alu"
-        (path "/6d567b0d-9575-4ecc-8b6a-07982e4a6477/080a0904-6b91-4096-ab8f-4cbc984d8191"
+        (path "/d701cd11-5b1a-4038-b153-85f70086a311/26c70977-96e9-4db8-8bef-7b7a47e692f2"
           (reference "D23")
           (unit 1)))))
   (symbol
@@ -2908,7 +2938,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "317b3851-5e60-43a4-a978-6fba72902524")
+    (uuid "2d08e781-5f28-48dd-a021-c2d37a0ee098")
     (property "Reference" "#PWR365"
       (at 77.47 252 0)
       (effects
@@ -2919,10 +2949,10 @@
       (effects
         (font (size 1.27 1.27))
         hide))
-    (pin "1" (uuid "5f62a3a9-e3ee-4c27-a134-9af3d1c53563"))
+    (pin "1" (uuid "16fd1bf8-905d-49cf-9dfa-7ae80361a17f"))
     (instances
       (project "alu"
-        (path "/6d567b0d-9575-4ecc-8b6a-07982e4a6477/080a0904-6b91-4096-ab8f-4cbc984d8191"
+        (path "/d701cd11-5b1a-4038-b153-85f70086a311/26c70977-96e9-4db8-8bef-7b7a47e692f2"
           (reference "#PWR365")
           (unit 1)))))
   (label "LED_sy"
@@ -2931,7 +2961,7 @@
     (effects
       (font (size 1.27 1.27))
       (justify left))
-    (uuid "2ce9cc84-61df-4f05-b97a-b8197fac2cbf"))
+    (uuid "7df02d99-4c05-4267-9d69-651216593012"))
   (symbol
     (lib_id "Device:LED")
     (at 81.28 271.78 0)
@@ -2939,7 +2969,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "765dd75c-8f91-46a6-8c54-72e58a4d71ed")
+    (uuid "f8c6e839-c531-4f5f-a9d9-1e34e5d7d37c")
     (property "Reference" "D24"
       (at 81.28 269.78 0)
       (effects
@@ -2973,11 +3003,11 @@
       (at 81.28 267.28 0)
       (effects
         (font (size 1.8 1.8) bold)))
-    (pin "1" (uuid "8064e6f7-e8cb-40bb-b60a-2f4db44be5c0"))
-    (pin "2" (uuid "254ff78e-3c9c-4409-8937-8b8768f1fbec"))
+    (pin "1" (uuid "a5273eb5-c5e7-4e4e-9c80-1e4c872162f5"))
+    (pin "2" (uuid "1e74b1fd-ad3b-43c6-a134-1b851533f46a"))
     (instances
       (project "alu"
-        (path "/6d567b0d-9575-4ecc-8b6a-07982e4a6477/080a0904-6b91-4096-ab8f-4cbc984d8191"
+        (path "/d701cd11-5b1a-4038-b153-85f70086a311/26c70977-96e9-4db8-8bef-7b7a47e692f2"
           (reference "D24")
           (unit 1)))))
   (symbol
@@ -2987,7 +3017,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "b9fbe487-5fa4-4add-b24f-59ced16f6afe")
+    (uuid "5e2628d8-c5fb-4f09-84de-4d53b58f0e44")
     (property "Reference" "#PWR366"
       (at 77.47 269.78 0)
       (effects
@@ -2998,10 +3028,10 @@
       (effects
         (font (size 1.27 1.27))
         hide))
-    (pin "1" (uuid "8a13180d-780d-40bf-948c-38cb8da3e5a4"))
+    (pin "1" (uuid "18c42102-ff0b-43f5-92cf-6cf19a2a7e6d"))
     (instances
       (project "alu"
-        (path "/6d567b0d-9575-4ecc-8b6a-07982e4a6477/080a0904-6b91-4096-ab8f-4cbc984d8191"
+        (path "/d701cd11-5b1a-4038-b153-85f70086a311/26c70977-96e9-4db8-8bef-7b7a47e692f2"
           (reference "#PWR366")
           (unit 1)))))
   (label "LED_zy"
@@ -3010,7 +3040,7 @@
     (effects
       (font (size 1.27 1.27))
       (justify left))
-    (uuid "a2811995-db4d-455c-8bd6-66b68d7db282"))
+    (uuid "a4db09f2-2a97-4470-a61a-ed8e86bfe084"))
   (symbol
     (lib_id "Device:R_Pack04")
     (at 81.28 289.56 0)
@@ -3018,7 +3048,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "3bc06a53-1d7f-458b-80a2-a94926e1e4ca")
+    (uuid "cb418c03-edde-4aaf-8314-c64f8f558745")
     (property "Reference" "RN7"
       (at 81.28 287.56 0)
       (effects
@@ -3037,22 +3067,27 @@
       (effects
         (font (size 1.27 1.27))
         hide))
-    (property "Fabricante" "Uniroyal 4D03WGJ0222T5E"
+    (property "LCSC" "C1734175"
       (at 81.28 289.56 0)
       (effects
         (font (size 1.27 1.27))
         hide))
-    (pin "1" (uuid "c7a42417-6aec-4d66-9dbf-8d00b6b54c0d"))
-    (pin "2" (uuid "aa433ca9-e143-432f-a3f8-c11c642e3c38"))
-    (pin "3" (uuid "769b8142-6206-466c-bb7e-cc6815e750bb"))
-    (pin "4" (uuid "6ba12e47-fb0b-409e-8ea4-86a3ff9802e5"))
-    (pin "5" (uuid "933ce593-f98e-477d-87e3-79db3da22d35"))
-    (pin "6" (uuid "e705e7e7-607b-4e2a-b5b2-3712698fb940"))
-    (pin "7" (uuid "887c6f9e-2b1a-4a03-9a4b-7c7a577774f7"))
-    (pin "8" (uuid "4de7978a-a16d-4771-be93-50b1d7b7321b"))
+    (property "Fabricante" "Bourns CAY16-2201F4LF"
+      (at 81.28 289.56 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (pin "1" (uuid "6326e980-9574-4206-ba88-e613db9be1a7"))
+    (pin "2" (uuid "3905f272-395f-40c2-88a8-5a10a0bdc39e"))
+    (pin "3" (uuid "a29a2dc0-a996-46fd-a65f-357d86979633"))
+    (pin "4" (uuid "9f04bf97-34b2-4fb6-9434-934bdfafd42d"))
+    (pin "5" (uuid "dc966248-4428-499b-b428-963ac9850a66"))
+    (pin "6" (uuid "d1865a36-d476-4eea-96a6-73529816cbc2"))
+    (pin "7" (uuid "f246c63c-b144-4c4e-bf67-c51f6c16ee74"))
+    (pin "8" (uuid "07f3f912-14ef-482b-af0f-1f6468043e1a"))
     (instances
       (project "alu"
-        (path "/6d567b0d-9575-4ecc-8b6a-07982e4a6477/080a0904-6b91-4096-ab8f-4cbc984d8191"
+        (path "/d701cd11-5b1a-4038-b153-85f70086a311/26c70977-96e9-4db8-8bef-7b7a47e692f2"
           (reference "RN7")
           (unit 1)))))
   (global_label "ny"
@@ -3062,7 +3097,7 @@
     (effects
       (font (size 1.27 1.27))
       (justify right))
-    (uuid "752e96a9-079f-4b0a-ab3f-db5bc1921857")
+    (uuid "e486e1a2-121e-4e4b-979d-3f977bb0fc2b")
     (property "Intersheetrefs" "${INTERSHEET_REFS}"
       (at 76.2 294.64 0)
       (effects
@@ -3075,7 +3110,7 @@
     (effects
       (font (size 1.27 1.27))
       (justify right))
-    (uuid "495371a2-3c82-491d-8034-cc8b462a34ac")
+    (uuid "230e9ed0-dd6c-4092-830b-8a4176e44bd2")
     (property "Intersheetrefs" "${INTERSHEET_REFS}"
       (at 78.74 294.64 0)
       (effects
@@ -3088,7 +3123,7 @@
     (effects
       (font (size 1.27 1.27))
       (justify right))
-    (uuid "98d94805-ebd0-46e8-a631-48d6c14aa868")
+    (uuid "c7153d36-9f65-4259-bcdf-80c29d791c7e")
     (property "Intersheetrefs" "${INTERSHEET_REFS}"
       (at 81.28 294.64 0)
       (effects
@@ -3101,7 +3136,7 @@
     (effects
       (font (size 1.27 1.27))
       (justify right))
-    (uuid "b14caba8-7de5-450a-b061-1eb8404f41fb")
+    (uuid "febc40f9-87e6-4b7a-a6a7-5e1ce6fb923a")
     (property "Intersheetrefs" "${INTERSHEET_REFS}"
       (at 83.82 294.64 0)
       (effects
@@ -3113,28 +3148,28 @@
     (effects
       (font (size 1.27 1.27))
       (justify left))
-    (uuid "899c9a29-95c1-4f42-a790-3ef4358bfe02"))
+    (uuid "acad0a48-1a02-4745-a8e6-d587c6268115"))
   (label "LED_no"
     (at 81.28 284.48 90)
     (fields_autoplaced)
     (effects
       (font (size 1.27 1.27))
       (justify left))
-    (uuid "239a631f-c965-479a-91d3-3bf114553dfa"))
+    (uuid "ef6aa376-966f-441a-bb7f-75f95480630c"))
   (label "LED_f"
     (at 78.74 284.48 90)
     (fields_autoplaced)
     (effects
       (font (size 1.27 1.27))
       (justify left))
-    (uuid "b76e98fb-0738-43ed-a2b1-af05c35401e0"))
+    (uuid "89a07e1a-1cba-46c2-9e48-73f3bf2fa348"))
   (label "LED_ny"
     (at 76.2 284.48 90)
     (fields_autoplaced)
     (effects
       (font (size 1.27 1.27))
       (justify left))
-    (uuid "77e18051-2641-458a-82ed-0c31fd5452a1"))
+    (uuid "337f9245-f75a-4096-915a-9f98ec91d8fd"))
   (symbol
     (lib_id "Device:LED")
     (at 81.28 307.34 0)
@@ -3142,7 +3177,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "0d7b3627-7dc4-4eb4-9656-19f265885eb1")
+    (uuid "51e003c5-fb51-4247-a31a-d99258ef3943")
     (property "Reference" "D25"
       (at 81.28 305.34 0)
       (effects
@@ -3176,11 +3211,11 @@
       (at 81.28 302.84 0)
       (effects
         (font (size 1.8 1.8) bold)))
-    (pin "1" (uuid "b0cb058e-f549-42d9-b44f-cf0acabdd798"))
-    (pin "2" (uuid "7ff0a370-953c-4b4c-b62f-7eb275ccab65"))
+    (pin "1" (uuid "7fc115dc-53e5-4724-9dc8-e0f8499130c8"))
+    (pin "2" (uuid "14108fc9-85e4-456e-9a84-b562b2bd8bc9"))
     (instances
       (project "alu"
-        (path "/6d567b0d-9575-4ecc-8b6a-07982e4a6477/080a0904-6b91-4096-ab8f-4cbc984d8191"
+        (path "/d701cd11-5b1a-4038-b153-85f70086a311/26c70977-96e9-4db8-8bef-7b7a47e692f2"
           (reference "D25")
           (unit 1)))))
   (symbol
@@ -3190,7 +3225,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "55387b1c-354c-482d-b306-5e73e487b5ca")
+    (uuid "2a77dee5-e6c7-4751-b516-a12a6a0cf7bb")
     (property "Reference" "#PWR367"
       (at 77.47 305.34 0)
       (effects
@@ -3201,10 +3236,10 @@
       (effects
         (font (size 1.27 1.27))
         hide))
-    (pin "1" (uuid "db1c18d4-07ff-4a3b-9a10-5d754591bb91"))
+    (pin "1" (uuid "ce257328-bc33-4561-a42d-f28ef7714bbc"))
     (instances
       (project "alu"
-        (path "/6d567b0d-9575-4ecc-8b6a-07982e4a6477/080a0904-6b91-4096-ab8f-4cbc984d8191"
+        (path "/d701cd11-5b1a-4038-b153-85f70086a311/26c70977-96e9-4db8-8bef-7b7a47e692f2"
           (reference "#PWR367")
           (unit 1)))))
   (label "LED_ny"
@@ -3213,7 +3248,7 @@
     (effects
       (font (size 1.27 1.27))
       (justify left))
-    (uuid "c301938e-b30e-481b-af3b-b55a5d188eef"))
+    (uuid "224cba89-b489-46c5-8487-ae4136766c6e"))
   (symbol
     (lib_id "Device:LED")
     (at 121.92 40.64 0)
@@ -3221,7 +3256,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "abb6cec8-8b1f-454c-99e3-ae3cf9b0446d")
+    (uuid "73d62fd5-eb28-4393-9fc3-f83794a6a828")
     (property "Reference" "D26"
       (at 121.92 38.64 0)
       (effects
@@ -3255,11 +3290,11 @@
       (at 121.92 36.14 0)
       (effects
         (font (size 1.8 1.8) bold)))
-    (pin "1" (uuid "b3d29a24-41f1-45b5-b2d9-c156a850b7c2"))
-    (pin "2" (uuid "35a41386-6e88-4016-9d0a-363302807a95"))
+    (pin "1" (uuid "90bfa379-1869-4164-b4d3-93ce147badd4"))
+    (pin "2" (uuid "3874184a-0fe9-43ee-a093-4e186e66d14c"))
     (instances
       (project "alu"
-        (path "/6d567b0d-9575-4ecc-8b6a-07982e4a6477/080a0904-6b91-4096-ab8f-4cbc984d8191"
+        (path "/d701cd11-5b1a-4038-b153-85f70086a311/26c70977-96e9-4db8-8bef-7b7a47e692f2"
           (reference "D26")
           (unit 1)))))
   (symbol
@@ -3269,7 +3304,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "45a062b9-e578-4c22-8226-05cbbe18a259")
+    (uuid "eb335ec1-c4a4-4a0e-9a4a-b4c4d7684276")
     (property "Reference" "#PWR368"
       (at 118.11 38.64 0)
       (effects
@@ -3280,10 +3315,10 @@
       (effects
         (font (size 1.27 1.27))
         hide))
-    (pin "1" (uuid "b8489189-d95c-48d9-9234-7814e65dc8cf"))
+    (pin "1" (uuid "dc4da143-00ad-46eb-9e70-de1c154108ef"))
     (instances
       (project "alu"
-        (path "/6d567b0d-9575-4ecc-8b6a-07982e4a6477/080a0904-6b91-4096-ab8f-4cbc984d8191"
+        (path "/d701cd11-5b1a-4038-b153-85f70086a311/26c70977-96e9-4db8-8bef-7b7a47e692f2"
           (reference "#PWR368")
           (unit 1)))))
   (label "LED_f"
@@ -3292,7 +3327,7 @@
     (effects
       (font (size 1.27 1.27))
       (justify left))
-    (uuid "3b54d58d-1a08-4a59-8f84-def2171436b6"))
+    (uuid "b5db7b35-7afd-436d-a6f7-5996e84ef226"))
   (symbol
     (lib_id "Device:LED")
     (at 121.92 58.42 0)
@@ -3300,7 +3335,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "52634afa-765f-4485-a9bf-30d2a685997b")
+    (uuid "73ed4d3f-faf9-42d7-9a70-b3ffc66dd8ab")
     (property "Reference" "D27"
       (at 121.92 56.42 0)
       (effects
@@ -3334,11 +3369,11 @@
       (at 121.92 53.92 0)
       (effects
         (font (size 1.8 1.8) bold)))
-    (pin "1" (uuid "b9706964-44f4-4ce6-9a6a-c91a44973e7d"))
-    (pin "2" (uuid "4de74d3d-e0f4-4da0-923c-0dfc79b9d9ee"))
+    (pin "1" (uuid "78783985-0fec-42bf-84da-700e390f51e2"))
+    (pin "2" (uuid "3bcdd7ef-9ae6-4c55-adac-550783938579"))
     (instances
       (project "alu"
-        (path "/6d567b0d-9575-4ecc-8b6a-07982e4a6477/080a0904-6b91-4096-ab8f-4cbc984d8191"
+        (path "/d701cd11-5b1a-4038-b153-85f70086a311/26c70977-96e9-4db8-8bef-7b7a47e692f2"
           (reference "D27")
           (unit 1)))))
   (symbol
@@ -3348,7 +3383,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "10ff0097-596b-4cd9-909f-e77f615fcb02")
+    (uuid "8a533953-9e62-4c82-a6e5-3f992c2d59f5")
     (property "Reference" "#PWR369"
       (at 118.11 56.42 0)
       (effects
@@ -3359,10 +3394,10 @@
       (effects
         (font (size 1.27 1.27))
         hide))
-    (pin "1" (uuid "efd85e63-0106-41a7-9a67-e5d7aac5fdc0"))
+    (pin "1" (uuid "5cb4100e-59f9-4e9f-923f-862bb5fb4c96"))
     (instances
       (project "alu"
-        (path "/6d567b0d-9575-4ecc-8b6a-07982e4a6477/080a0904-6b91-4096-ab8f-4cbc984d8191"
+        (path "/d701cd11-5b1a-4038-b153-85f70086a311/26c70977-96e9-4db8-8bef-7b7a47e692f2"
           (reference "#PWR369")
           (unit 1)))))
   (label "LED_no"
@@ -3371,7 +3406,7 @@
     (effects
       (font (size 1.27 1.27))
       (justify left))
-    (uuid "adb7758e-1f11-433a-9194-acb6dd498674"))
+    (uuid "d558a015-bcf1-48e9-b227-f2376b3d7daf"))
   (symbol
     (lib_id "Device:LED")
     (at 121.92 76.2 0)
@@ -3379,7 +3414,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "dc5fa7cb-4e5a-4ff4-a235-1689acb12704")
+    (uuid "05063203-b3c5-4ed2-b192-afdc4c1993d0")
     (property "Reference" "D28"
       (at 121.92 74.2 0)
       (effects
@@ -3413,11 +3448,11 @@
       (at 121.92 71.7 0)
       (effects
         (font (size 1.8 1.8) bold)))
-    (pin "1" (uuid "1c4750ba-23d9-4299-8f72-6205c4fa4e32"))
-    (pin "2" (uuid "b893eb27-f85e-4d63-b16c-4c22cfcbe68b"))
+    (pin "1" (uuid "b5b200e9-e904-4b39-a223-b6476af330fa"))
+    (pin "2" (uuid "1456b42e-9668-4d73-89a5-14e0779efaa0"))
     (instances
       (project "alu"
-        (path "/6d567b0d-9575-4ecc-8b6a-07982e4a6477/080a0904-6b91-4096-ab8f-4cbc984d8191"
+        (path "/d701cd11-5b1a-4038-b153-85f70086a311/26c70977-96e9-4db8-8bef-7b7a47e692f2"
           (reference "D28")
           (unit 1)))))
   (symbol
@@ -3427,7 +3462,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "116db26b-fd7a-44ba-b1f8-b8d5ba159bf4")
+    (uuid "ab77f761-e834-44af-a46e-e2fda44b7ef6")
     (property "Reference" "#PWR370"
       (at 118.11 74.2 0)
       (effects
@@ -3438,10 +3473,10 @@
       (effects
         (font (size 1.27 1.27))
         hide))
-    (pin "1" (uuid "4a933359-da8b-427c-8308-e7afa9ae6289"))
+    (pin "1" (uuid "d6b28d13-20f8-427c-9e0f-384f171ea1f9"))
     (instances
       (project "alu"
-        (path "/6d567b0d-9575-4ecc-8b6a-07982e4a6477/080a0904-6b91-4096-ab8f-4cbc984d8191"
+        (path "/d701cd11-5b1a-4038-b153-85f70086a311/26c70977-96e9-4db8-8bef-7b7a47e692f2"
           (reference "#PWR370")
           (unit 1)))))
   (label "LED_mitad"
@@ -3450,7 +3485,7 @@
     (effects
       (font (size 1.27 1.27))
       (justify left))
-    (uuid "99b90e2d-594b-473f-9385-9c1db26e47ee"))
+    (uuid "c48d1936-46a3-4c23-9e30-44ed5ec45cb6"))
   (symbol
     (lib_id "Device:R_Pack04")
     (at 121.92 93.98 0)
@@ -3458,7 +3493,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "e9958d58-bb0f-4679-a37d-cef7ad18fea4")
+    (uuid "a0876e9c-ff35-48a0-9a66-6259cdf5a8d3")
     (property "Reference" "RN8"
       (at 121.92 91.98 0)
       (effects
@@ -3477,22 +3512,27 @@
       (effects
         (font (size 1.27 1.27))
         hide))
-    (property "Fabricante" "Uniroyal 4D03WGJ0222T5E"
+    (property "LCSC" "C1734175"
       (at 121.92 93.98 0)
       (effects
         (font (size 1.27 1.27))
         hide))
-    (pin "1" (uuid "6abda9d8-7de4-46d1-a893-f74daa539239"))
-    (pin "2" (uuid "11fc79bb-ad15-4c81-9a32-c39c37178fb2"))
-    (pin "3" (uuid "e4b9b357-7798-4730-81fe-ff32bba786ce"))
-    (pin "4" (uuid "6db2ba43-5dfa-40be-8a44-87694605d27a"))
-    (pin "5" (uuid "122d105c-893b-4e97-b64c-7c58a050d0f8"))
-    (pin "6" (uuid "538adc68-c58d-430b-8610-55c3ff0e6345"))
-    (pin "7" (uuid "53b6d9f2-e59f-4ef1-85fa-ccbb69293e28"))
-    (pin "8" (uuid "de9f042d-a239-46c4-9f15-b790220e5403"))
+    (property "Fabricante" "Bourns CAY16-2201F4LF"
+      (at 121.92 93.98 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (pin "1" (uuid "6a287443-86f5-4fea-828f-e5d11b7f5dda"))
+    (pin "2" (uuid "6d6b67ce-bd1b-44f0-ac11-7e4b593fd142"))
+    (pin "3" (uuid "d4cbce8a-5339-4e5d-8e67-edcf119a4ddf"))
+    (pin "4" (uuid "ebd7c1e7-3ae8-4c23-b391-79a90acd97c2"))
+    (pin "5" (uuid "f85f68a9-c7f8-45ed-9aec-69bda75881bd"))
+    (pin "6" (uuid "e48e0e63-07b6-416b-bd28-681d31715262"))
+    (pin "7" (uuid "8f3139ae-a6db-49da-b74a-00e595700f31"))
+    (pin "8" (uuid "f6fc38cc-027b-41e0-9cf5-affa40fd787a"))
     (instances
       (project "alu"
-        (path "/6d567b0d-9575-4ecc-8b6a-07982e4a6477/080a0904-6b91-4096-ab8f-4cbc984d8191"
+        (path "/d701cd11-5b1a-4038-b153-85f70086a311/26c70977-96e9-4db8-8bef-7b7a47e692f2"
           (reference "RN8")
           (unit 1)))))
   (global_label "cin"
@@ -3502,7 +3542,7 @@
     (effects
       (font (size 1.27 1.27))
       (justify right))
-    (uuid "e8c3faf9-da68-4fd6-ac5f-5b031f992789")
+    (uuid "69b50b56-a263-4223-9d73-978c95bf5f99")
     (property "Intersheetrefs" "${INTERSHEET_REFS}"
       (at 116.84 99.06 0)
       (effects
@@ -3515,7 +3555,7 @@
     (effects
       (font (size 1.27 1.27))
       (justify right))
-    (uuid "6140e160-e7d3-4d39-81bd-6bc156b27343")
+    (uuid "131b346c-4f16-4d93-90a0-31daf6284156")
     (property "Intersheetrefs" "${INTERSHEET_REFS}"
       (at 119.38 99.06 0)
       (effects
@@ -3528,7 +3568,7 @@
     (effects
       (font (size 1.27 1.27))
       (justify right))
-    (uuid "14079b22-8538-4f9c-9e83-461f2396f655")
+    (uuid "80164bc3-e94e-4837-99c1-3f30556f2b03")
     (property "Intersheetrefs" "${INTERSHEET_REFS}"
       (at 121.92 99.06 0)
       (effects
@@ -3541,7 +3581,7 @@
     (effects
       (font (size 1.27 1.27))
       (justify right))
-    (uuid "6d32eb6b-15b2-4631-b221-5fdd97af74a5")
+    (uuid "fefe493e-b4ec-4ced-9dba-95576ec4d415")
     (property "Intersheetrefs" "${INTERSHEET_REFS}"
       (at 124.46 99.06 0)
       (effects
@@ -3553,28 +3593,28 @@
     (effects
       (font (size 1.27 1.27))
       (justify left))
-    (uuid "36e07434-905c-4262-a6bd-ee6996b71a8a"))
+    (uuid "09972191-63d6-4bc6-abea-77e7382b912b"))
   (label "LED_rotar"
     (at 121.92 88.9 90)
     (fields_autoplaced)
     (effects
       (font (size 1.27 1.27))
       (justify left))
-    (uuid "1e5c48f1-5bff-409a-b70e-70ab6f1b6f98"))
+    (uuid "317064d4-e908-4db3-90d1-2d1e1f40fa00"))
   (label "LED_carry"
     (at 119.38 88.9 90)
     (fields_autoplaced)
     (effects
       (font (size 1.27 1.27))
       (justify left))
-    (uuid "5aa81671-96bf-4f40-be74-a45f7bbe9172"))
+    (uuid "20511aa6-efb0-40ae-8166-e86bbe833051"))
   (label "LED_cin"
     (at 116.84 88.9 90)
     (fields_autoplaced)
     (effects
       (font (size 1.27 1.27))
       (justify left))
-    (uuid "dd24c5b5-c377-4719-a81f-466b246c8826"))
+    (uuid "3becd33b-2547-4083-9c15-5b3ea013bbc8"))
   (symbol
     (lib_id "Device:LED")
     (at 121.92 111.76 0)
@@ -3582,7 +3622,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "3b2af03d-9c9c-4a6a-a0ad-5d7a018a539a")
+    (uuid "e540c351-43d7-4990-b243-cc2ae1abd8dd")
     (property "Reference" "D29"
       (at 121.92 109.76 0)
       (effects
@@ -3616,11 +3656,11 @@
       (at 121.92 107.26 0)
       (effects
         (font (size 1.8 1.8) bold)))
-    (pin "1" (uuid "9828c5c8-6d53-46f9-a469-44d0ad99e456"))
-    (pin "2" (uuid "32e04189-a979-4e7d-81d2-139f8bef7abd"))
+    (pin "1" (uuid "aceb0ab6-7215-43fc-8def-634f5b9b7c00"))
+    (pin "2" (uuid "1b9ca0dd-b1a1-4187-887a-ccae585fa579"))
     (instances
       (project "alu"
-        (path "/6d567b0d-9575-4ecc-8b6a-07982e4a6477/080a0904-6b91-4096-ab8f-4cbc984d8191"
+        (path "/d701cd11-5b1a-4038-b153-85f70086a311/26c70977-96e9-4db8-8bef-7b7a47e692f2"
           (reference "D29")
           (unit 1)))))
   (symbol
@@ -3630,7 +3670,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "0a4d26fd-8282-481e-ad0a-f05505dfb6e8")
+    (uuid "5b6023e9-21be-405c-bef3-cc5adf2d802a")
     (property "Reference" "#PWR371"
       (at 118.11 109.76 0)
       (effects
@@ -3641,10 +3681,10 @@
       (effects
         (font (size 1.27 1.27))
         hide))
-    (pin "1" (uuid "fca6253c-9ca7-4022-bbc1-762e50f14a94"))
+    (pin "1" (uuid "5dc1bc37-00dc-4235-9ae0-29d0f21cc684"))
     (instances
       (project "alu"
-        (path "/6d567b0d-9575-4ecc-8b6a-07982e4a6477/080a0904-6b91-4096-ab8f-4cbc984d8191"
+        (path "/d701cd11-5b1a-4038-b153-85f70086a311/26c70977-96e9-4db8-8bef-7b7a47e692f2"
           (reference "#PWR371")
           (unit 1)))))
   (label "LED_cin"
@@ -3653,7 +3693,7 @@
     (effects
       (font (size 1.27 1.27))
       (justify left))
-    (uuid "da1da909-7c23-43b3-9e35-21e168a165e9"))
+    (uuid "b712f81a-4ad1-4406-9148-eab9b4058778"))
   (symbol
     (lib_id "Device:LED")
     (at 121.92 129.54 0)
@@ -3661,7 +3701,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "16d7e2a3-65e6-4f27-b36c-1a28d33150b1")
+    (uuid "8a633e8a-d3fc-4c57-b09d-d348bd85aefc")
     (property "Reference" "D30"
       (at 121.92 127.54 0)
       (effects
@@ -3695,11 +3735,11 @@
       (at 121.92 125.04 0)
       (effects
         (font (size 1.8 1.8) bold)))
-    (pin "1" (uuid "f0900275-c9df-489d-b7f9-768ff81ba03a"))
-    (pin "2" (uuid "524961b2-b7f8-4a2c-919c-3a25f7d8ae7d"))
+    (pin "1" (uuid "b9f91fbf-84fa-49c4-b9f2-8fd33133c433"))
+    (pin "2" (uuid "27ccf8f8-7110-4f66-958a-a31d43cae642"))
     (instances
       (project "alu"
-        (path "/6d567b0d-9575-4ecc-8b6a-07982e4a6477/080a0904-6b91-4096-ab8f-4cbc984d8191"
+        (path "/d701cd11-5b1a-4038-b153-85f70086a311/26c70977-96e9-4db8-8bef-7b7a47e692f2"
           (reference "D30")
           (unit 1)))))
   (symbol
@@ -3709,7 +3749,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "584e9341-22a1-498c-9ddc-332499111c8e")
+    (uuid "d3ab2a7c-659c-4456-a462-98c656f95f24")
     (property "Reference" "#PWR372"
       (at 118.11 127.54 0)
       (effects
@@ -3720,10 +3760,10 @@
       (effects
         (font (size 1.27 1.27))
         hide))
-    (pin "1" (uuid "00d83fb0-d2d4-4a6b-9c75-f1d898ec183c"))
+    (pin "1" (uuid "1f47fccf-09f1-4c66-8a13-5a22e422181e"))
     (instances
       (project "alu"
-        (path "/6d567b0d-9575-4ecc-8b6a-07982e4a6477/080a0904-6b91-4096-ab8f-4cbc984d8191"
+        (path "/d701cd11-5b1a-4038-b153-85f70086a311/26c70977-96e9-4db8-8bef-7b7a47e692f2"
           (reference "#PWR372")
           (unit 1)))))
   (label "LED_carry"
@@ -3732,7 +3772,7 @@
     (effects
       (font (size 1.27 1.27))
       (justify left))
-    (uuid "a95af10a-87ed-4d99-9580-756d762c597d"))
+    (uuid "d3817d4d-225a-4a0e-b6b2-cde75d6f07e4"))
   (symbol
     (lib_id "Device:LED")
     (at 121.92 147.32 0)
@@ -3740,7 +3780,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "da2d0eb8-9c2a-421e-a1ef-5d31a4be63d3")
+    (uuid "27be9ee1-9642-44ce-91d0-ec443b63c6ca")
     (property "Reference" "D31"
       (at 121.92 145.32 0)
       (effects
@@ -3774,11 +3814,11 @@
       (at 121.92 142.82 0)
       (effects
         (font (size 1.8 1.8) bold)))
-    (pin "1" (uuid "eb3f4d15-7c77-4f29-a516-d771e47535a0"))
-    (pin "2" (uuid "d96fef4b-2b7c-4405-bb8d-d2b504a2d227"))
+    (pin "1" (uuid "956d3574-1373-4239-8c2c-48d8d3e2c118"))
+    (pin "2" (uuid "1167dee7-43c4-4d41-b7c0-4f2cc6f990de"))
     (instances
       (project "alu"
-        (path "/6d567b0d-9575-4ecc-8b6a-07982e4a6477/080a0904-6b91-4096-ab8f-4cbc984d8191"
+        (path "/d701cd11-5b1a-4038-b153-85f70086a311/26c70977-96e9-4db8-8bef-7b7a47e692f2"
           (reference "D31")
           (unit 1)))))
   (symbol
@@ -3788,7 +3828,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "26ff4171-30ba-4358-80d2-c44edf8b7b9b")
+    (uuid "63a71c0c-c76b-42cf-a979-3b175d2d7eb4")
     (property "Reference" "#PWR373"
       (at 118.11 145.32 0)
       (effects
@@ -3799,10 +3839,10 @@
       (effects
         (font (size 1.27 1.27))
         hide))
-    (pin "1" (uuid "607fdd87-52f4-4972-8830-8907abd7fb58"))
+    (pin "1" (uuid "7c531335-0828-429b-a01f-5d5d31bcd031"))
     (instances
       (project "alu"
-        (path "/6d567b0d-9575-4ecc-8b6a-07982e4a6477/080a0904-6b91-4096-ab8f-4cbc984d8191"
+        (path "/d701cd11-5b1a-4038-b153-85f70086a311/26c70977-96e9-4db8-8bef-7b7a47e692f2"
           (reference "#PWR373")
           (unit 1)))))
   (label "LED_rotar"
@@ -3811,7 +3851,7 @@
     (effects
       (font (size 1.27 1.27))
       (justify left))
-    (uuid "eda68870-75d5-42bf-bbca-8b7c3c4b8161"))
+    (uuid "a7c0eabc-9099-4991-97e0-b2fcda1d0cf4"))
   (symbol
     (lib_id "Device:LED")
     (at 121.92 165.1 0)
@@ -3819,7 +3859,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "d3eedddc-3ce1-42f8-9163-f80e5571a684")
+    (uuid "b2af9de6-343c-4994-a997-56fb4bc78734")
     (property "Reference" "D32"
       (at 121.92 163.1 0)
       (effects
@@ -3853,11 +3893,11 @@
       (at 121.92 160.6 0)
       (effects
         (font (size 1.8 1.8) bold)))
-    (pin "1" (uuid "7994c01f-8694-4a5e-ad43-250552a46076"))
-    (pin "2" (uuid "58b5ad96-c37c-41b5-961e-eeb0edb35984"))
+    (pin "1" (uuid "97ae8c68-cd07-45f3-a1a4-60827ea2478f"))
+    (pin "2" (uuid "b38fd0a7-a05b-4b23-b80f-195aded61a99"))
     (instances
       (project "alu"
-        (path "/6d567b0d-9575-4ecc-8b6a-07982e4a6477/080a0904-6b91-4096-ab8f-4cbc984d8191"
+        (path "/d701cd11-5b1a-4038-b153-85f70086a311/26c70977-96e9-4db8-8bef-7b7a47e692f2"
           (reference "D32")
           (unit 1)))))
   (symbol
@@ -3867,7 +3907,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "0bfd6d65-528e-4c73-8265-4977cd4ca3ef")
+    (uuid "9980cb4c-abb4-43d4-a1b6-83105bcb9f09")
     (property "Reference" "#PWR374"
       (at 118.11 163.1 0)
       (effects
@@ -3878,10 +3918,10 @@
       (effects
         (font (size 1.27 1.27))
         hide))
-    (pin "1" (uuid "0cd7c82b-b590-48f0-b414-7e5f4dd4665f"))
+    (pin "1" (uuid "59ecf310-3dc0-4801-879b-e24df719c62a"))
     (instances
       (project "alu"
-        (path "/6d567b0d-9575-4ecc-8b6a-07982e4a6477/080a0904-6b91-4096-ab8f-4cbc984d8191"
+        (path "/d701cd11-5b1a-4038-b153-85f70086a311/26c70977-96e9-4db8-8bef-7b7a47e692f2"
           (reference "#PWR374")
           (unit 1)))))
   (label "LED_encadenar"
@@ -3890,7 +3930,7 @@
     (effects
       (font (size 1.27 1.27))
       (justify left))
-    (uuid "c52f7c1f-9c76-43a6-8259-b8b08028abce"))
+    (uuid "1fa3a689-7b91-4e30-89c5-d07c75470cb3"))
   (symbol
     (lib_id "Device:R_Pack04")
     (at 121.92 182.88 0)
@@ -3898,7 +3938,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "63bb5163-ed49-4368-8601-dfc7c75a0e42")
+    (uuid "d040315e-bf1f-4d13-8cc8-51cfbc0e4426")
     (property "Reference" "RN9"
       (at 121.92 180.88 0)
       (effects
@@ -3917,22 +3957,27 @@
       (effects
         (font (size 1.27 1.27))
         hide))
-    (property "Fabricante" "Uniroyal 4D03WGJ0222T5E"
+    (property "LCSC" "C1734175"
       (at 121.92 182.88 0)
       (effects
         (font (size 1.27 1.27))
         hide))
-    (pin "1" (uuid "90ca29ce-ae90-4757-b7c6-835ae3c97cb5"))
-    (pin "2" (uuid "e123338d-1e3a-4749-94a5-4067b013dbfb"))
-    (pin "3" (uuid "b933c2eb-3d26-4475-a81e-0df98d8a76f3"))
-    (pin "4" (uuid "011d1111-f9c2-437c-ae00-80b53cf557ba"))
-    (pin "5" (uuid "a8d948f9-4fc6-403c-ad9a-538eff255d47"))
-    (pin "6" (uuid "1bfc3671-6d21-47b3-8a05-78022d0dad68"))
-    (pin "7" (uuid "063c1746-1264-49ab-a877-a3da36465009"))
-    (pin "8" (uuid "73fe8bfc-aebd-4504-a819-286295c1a3f5"))
+    (property "Fabricante" "Bourns CAY16-2201F4LF"
+      (at 121.92 182.88 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (pin "1" (uuid "e86274c9-f8c9-489e-b922-f2e4d1a006e3"))
+    (pin "2" (uuid "3baf1cab-e348-40a7-9814-c55c26a61fb2"))
+    (pin "3" (uuid "53ba2d37-9c17-467a-8290-e49864bf1c79"))
+    (pin "4" (uuid "f83e9c81-5e6e-4d21-9ae7-9476e7ec6b90"))
+    (pin "5" (uuid "7918ec6f-d415-4bbd-9a23-157921471700"))
+    (pin "6" (uuid "8e6d66be-512f-4ef7-b829-bf71a715886e"))
+    (pin "7" (uuid "9db7d066-25c6-45e3-a2f7-0ad3f8289b1c"))
+    (pin "8" (uuid "b116b713-7295-4138-ad96-6fdb610940dd"))
     (instances
       (project "alu"
-        (path "/6d567b0d-9575-4ecc-8b6a-07982e4a6477/080a0904-6b91-4096-ab8f-4cbc984d8191"
+        (path "/d701cd11-5b1a-4038-b153-85f70086a311/26c70977-96e9-4db8-8bef-7b7a47e692f2"
           (reference "RN9")
           (unit 1)))))
   (global_label "X0"
@@ -3942,7 +3987,7 @@
     (effects
       (font (size 1.27 1.27))
       (justify right))
-    (uuid "dd1f10bc-7832-402e-8b1b-f5dd2a765d6f")
+    (uuid "24838200-d24b-4485-88d6-6e95c7c6c100")
     (property "Intersheetrefs" "${INTERSHEET_REFS}"
       (at 116.84 187.96 0)
       (effects
@@ -3955,7 +4000,7 @@
     (effects
       (font (size 1.27 1.27))
       (justify right))
-    (uuid "ff4f8023-3da0-4f79-9e60-e31d0226ca81")
+    (uuid "ac49bd22-144b-47f4-9d6a-609c9977e660")
     (property "Intersheetrefs" "${INTERSHEET_REFS}"
       (at 119.38 187.96 0)
       (effects
@@ -3968,7 +4013,7 @@
     (effects
       (font (size 1.27 1.27))
       (justify right))
-    (uuid "b48b8039-2a67-41ad-9831-7a66756c9d69")
+    (uuid "b2387595-d1f4-485c-afcb-e1590d68f930")
     (property "Intersheetrefs" "${INTERSHEET_REFS}"
       (at 121.92 187.96 0)
       (effects
@@ -3981,7 +4026,7 @@
     (effects
       (font (size 1.27 1.27))
       (justify right))
-    (uuid "5996fcf9-a242-43b4-802d-9727799c4363")
+    (uuid "87df96b2-47a4-42ab-a360-8787ad14a495")
     (property "Intersheetrefs" "${INTERSHEET_REFS}"
       (at 124.46 187.96 0)
       (effects
@@ -3993,28 +4038,28 @@
     (effects
       (font (size 1.27 1.27))
       (justify left))
-    (uuid "bd7db603-5983-44d8-aeb1-f8cb6c0972c2"))
+    (uuid "512b7a0e-e3b0-4c5d-8096-0710a43136fc"))
   (label "LED_X2"
     (at 121.92 177.8 90)
     (fields_autoplaced)
     (effects
       (font (size 1.27 1.27))
       (justify left))
-    (uuid "d8060227-8217-4e13-acd4-e09b9f00e300"))
+    (uuid "9e8abe75-18a7-45fb-8d81-474524c1be64"))
   (label "LED_X1"
     (at 119.38 177.8 90)
     (fields_autoplaced)
     (effects
       (font (size 1.27 1.27))
       (justify left))
-    (uuid "17a4436b-161f-4729-a9fe-8cdb650d923a"))
+    (uuid "2aca09b4-7ef1-4851-9f47-b7153ced45d0"))
   (label "LED_X0"
     (at 116.84 177.8 90)
     (fields_autoplaced)
     (effects
       (font (size 1.27 1.27))
       (justify left))
-    (uuid "22781bfa-2e08-4929-acc7-686adbbf8456"))
+    (uuid "1408d4aa-98f4-4e5f-a52f-22659520f081"))
   (symbol
     (lib_id "Device:LED")
     (at 121.92 200.66 0)
@@ -4022,7 +4067,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "a5664d5f-0d4b-4ed2-aff1-cd2ca0706371")
+    (uuid "2fede4a8-fa3b-486f-abd6-222eb9e3edcc")
     (property "Reference" "D33"
       (at 121.92 198.66 0)
       (effects
@@ -4056,11 +4101,11 @@
       (at 121.92 196.16 0)
       (effects
         (font (size 1.8 1.8) bold)))
-    (pin "1" (uuid "eaccd23f-ab6c-4303-9223-15b610410978"))
-    (pin "2" (uuid "61f6d57e-f219-440b-b642-f87d9897be73"))
+    (pin "1" (uuid "163cae72-6c28-4b2a-8160-521253b7d178"))
+    (pin "2" (uuid "6661d63f-04e7-4e31-811a-9bb2bd6f31f0"))
     (instances
       (project "alu"
-        (path "/6d567b0d-9575-4ecc-8b6a-07982e4a6477/080a0904-6b91-4096-ab8f-4cbc984d8191"
+        (path "/d701cd11-5b1a-4038-b153-85f70086a311/26c70977-96e9-4db8-8bef-7b7a47e692f2"
           (reference "D33")
           (unit 1)))))
   (symbol
@@ -4070,7 +4115,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "e39cea10-da1d-490e-959c-b5b95b8bb638")
+    (uuid "4992edaa-1655-480c-a8ed-2a28f9f73f52")
     (property "Reference" "#PWR375"
       (at 118.11 198.66 0)
       (effects
@@ -4081,10 +4126,10 @@
       (effects
         (font (size 1.27 1.27))
         hide))
-    (pin "1" (uuid "81c316cf-dd1a-45ee-9cb8-caf984c73ad8"))
+    (pin "1" (uuid "e504d2eb-7126-4efc-b63f-a3cfbb565009"))
     (instances
       (project "alu"
-        (path "/6d567b0d-9575-4ecc-8b6a-07982e4a6477/080a0904-6b91-4096-ab8f-4cbc984d8191"
+        (path "/d701cd11-5b1a-4038-b153-85f70086a311/26c70977-96e9-4db8-8bef-7b7a47e692f2"
           (reference "#PWR375")
           (unit 1)))))
   (label "LED_X0"
@@ -4093,7 +4138,7 @@
     (effects
       (font (size 1.27 1.27))
       (justify left))
-    (uuid "7d929893-e555-4a42-ae3e-a5bdabac838f"))
+    (uuid "30cf8260-cc33-46c0-909c-8c313bee0718"))
   (symbol
     (lib_id "Device:LED")
     (at 121.92 218.44 0)
@@ -4101,7 +4146,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "d3bfc9d6-fd70-4c19-b133-1467aade121a")
+    (uuid "4cf6710b-505c-4ce7-88ec-3ba052d6f8e5")
     (property "Reference" "D34"
       (at 121.92 216.44 0)
       (effects
@@ -4135,11 +4180,11 @@
       (at 121.92 213.94 0)
       (effects
         (font (size 1.8 1.8) bold)))
-    (pin "1" (uuid "3d528b36-902e-473d-ba91-067533ec7f7c"))
-    (pin "2" (uuid "7cfb17ae-1c74-48d9-83cc-a39a8bcc50be"))
+    (pin "1" (uuid "6135ec37-1c9b-4745-a71a-d16511898696"))
+    (pin "2" (uuid "fe063005-3072-43d2-b955-6c019215e6a5"))
     (instances
       (project "alu"
-        (path "/6d567b0d-9575-4ecc-8b6a-07982e4a6477/080a0904-6b91-4096-ab8f-4cbc984d8191"
+        (path "/d701cd11-5b1a-4038-b153-85f70086a311/26c70977-96e9-4db8-8bef-7b7a47e692f2"
           (reference "D34")
           (unit 1)))))
   (symbol
@@ -4149,7 +4194,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "3584a533-3207-415c-ac2f-6d1770c425fd")
+    (uuid "4e50ed5a-4d41-4046-98ca-634ffb617476")
     (property "Reference" "#PWR376"
       (at 118.11 216.44 0)
       (effects
@@ -4160,10 +4205,10 @@
       (effects
         (font (size 1.27 1.27))
         hide))
-    (pin "1" (uuid "0dc99395-725b-4d88-9303-ae6f47e5346e"))
+    (pin "1" (uuid "f1f391ee-9862-4e7d-a9c2-7eb1de47741c"))
     (instances
       (project "alu"
-        (path "/6d567b0d-9575-4ecc-8b6a-07982e4a6477/080a0904-6b91-4096-ab8f-4cbc984d8191"
+        (path "/d701cd11-5b1a-4038-b153-85f70086a311/26c70977-96e9-4db8-8bef-7b7a47e692f2"
           (reference "#PWR376")
           (unit 1)))))
   (label "LED_X1"
@@ -4172,7 +4217,7 @@
     (effects
       (font (size 1.27 1.27))
       (justify left))
-    (uuid "5c120dab-b31b-4c05-a247-77df182b4291"))
+    (uuid "5c3f6854-b884-47e6-a2cd-a6e4e72b3a59"))
   (symbol
     (lib_id "Device:LED")
     (at 121.92 236.22 0)
@@ -4180,7 +4225,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "c381817a-2777-41a5-8335-03d11dd4dec7")
+    (uuid "04de1960-b1df-4a09-9130-5676f6c8f1fb")
     (property "Reference" "D35"
       (at 121.92 234.22 0)
       (effects
@@ -4214,11 +4259,11 @@
       (at 121.92 231.72 0)
       (effects
         (font (size 1.8 1.8) bold)))
-    (pin "1" (uuid "1c300ffd-82c8-4664-8f7c-852739b1680c"))
-    (pin "2" (uuid "94b0486f-7ebe-4acb-856b-08230d8287d1"))
+    (pin "1" (uuid "db04240e-2a4d-4e06-aa1b-c5488ed03a30"))
+    (pin "2" (uuid "c6fba382-ca11-49ff-9199-0b62d2c40211"))
     (instances
       (project "alu"
-        (path "/6d567b0d-9575-4ecc-8b6a-07982e4a6477/080a0904-6b91-4096-ab8f-4cbc984d8191"
+        (path "/d701cd11-5b1a-4038-b153-85f70086a311/26c70977-96e9-4db8-8bef-7b7a47e692f2"
           (reference "D35")
           (unit 1)))))
   (symbol
@@ -4228,7 +4273,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "019ff6ad-4e4a-4f8f-8b5e-536288937db5")
+    (uuid "7741d34a-2630-4d26-aaea-a96d269b375f")
     (property "Reference" "#PWR377"
       (at 118.11 234.22 0)
       (effects
@@ -4239,10 +4284,10 @@
       (effects
         (font (size 1.27 1.27))
         hide))
-    (pin "1" (uuid "0c5305c8-4f64-4ee5-83c2-c11c55bc1461"))
+    (pin "1" (uuid "5cb59972-9cd6-4f0b-a588-12a17db92fd3"))
     (instances
       (project "alu"
-        (path "/6d567b0d-9575-4ecc-8b6a-07982e4a6477/080a0904-6b91-4096-ab8f-4cbc984d8191"
+        (path "/d701cd11-5b1a-4038-b153-85f70086a311/26c70977-96e9-4db8-8bef-7b7a47e692f2"
           (reference "#PWR377")
           (unit 1)))))
   (label "LED_X2"
@@ -4251,7 +4296,7 @@
     (effects
       (font (size 1.27 1.27))
       (justify left))
-    (uuid "41328508-ec91-47d0-89fd-9bcbfa347638"))
+    (uuid "0cb778b0-d330-4ff6-913d-98cf17f865a8"))
   (symbol
     (lib_id "Device:LED")
     (at 121.92 254 0)
@@ -4259,7 +4304,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "b91526f3-ddb7-47f9-8873-eef0c12b0d37")
+    (uuid "785ae28d-74f0-4302-9463-f31b41594103")
     (property "Reference" "D36"
       (at 121.92 252 0)
       (effects
@@ -4293,11 +4338,11 @@
       (at 121.92 249.5 0)
       (effects
         (font (size 1.8 1.8) bold)))
-    (pin "1" (uuid "5db6feca-4938-49a9-bd9e-c9dad71d8434"))
-    (pin "2" (uuid "449f7c9b-0906-4fdb-a9e4-1e2a2b6de13e"))
+    (pin "1" (uuid "3b97daad-60ee-4c54-bb8b-8e804bb12e73"))
+    (pin "2" (uuid "6c12166a-050b-4403-b829-3f6f748411c8"))
     (instances
       (project "alu"
-        (path "/6d567b0d-9575-4ecc-8b6a-07982e4a6477/080a0904-6b91-4096-ab8f-4cbc984d8191"
+        (path "/d701cd11-5b1a-4038-b153-85f70086a311/26c70977-96e9-4db8-8bef-7b7a47e692f2"
           (reference "D36")
           (unit 1)))))
   (symbol
@@ -4307,7 +4352,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "719295a0-8623-436f-a1b7-ede49a4dc889")
+    (uuid "52920a71-89e7-481a-9903-b6290f0a81fe")
     (property "Reference" "#PWR378"
       (at 118.11 252 0)
       (effects
@@ -4318,10 +4363,10 @@
       (effects
         (font (size 1.27 1.27))
         hide))
-    (pin "1" (uuid "466d00df-2cc9-4e51-8909-b5ca8290f041"))
+    (pin "1" (uuid "a55fa2a4-a886-41e3-acba-4d0e5e260d50"))
     (instances
       (project "alu"
-        (path "/6d567b0d-9575-4ecc-8b6a-07982e4a6477/080a0904-6b91-4096-ab8f-4cbc984d8191"
+        (path "/d701cd11-5b1a-4038-b153-85f70086a311/26c70977-96e9-4db8-8bef-7b7a47e692f2"
           (reference "#PWR378")
           (unit 1)))))
   (label "LED_X3"
@@ -4330,7 +4375,7 @@
     (effects
       (font (size 1.27 1.27))
       (justify left))
-    (uuid "c1ad2420-20c0-42fa-b86a-37f0afed086e"))
+    (uuid "d49bf435-0fe2-415f-b88f-7d1f5f3753a2"))
   (symbol
     (lib_id "Device:R_Pack04")
     (at 121.92 271.78 0)
@@ -4338,7 +4383,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "64015f54-9b3b-41b0-98a1-1a4fbf77d32c")
+    (uuid "4fb448ba-73d3-48ce-a5b4-02bcd09b7c64")
     (property "Reference" "RN10"
       (at 121.92 269.78 0)
       (effects
@@ -4357,22 +4402,27 @@
       (effects
         (font (size 1.27 1.27))
         hide))
-    (property "Fabricante" "Uniroyal 4D03WGJ0222T5E"
+    (property "LCSC" "C1734175"
       (at 121.92 271.78 0)
       (effects
         (font (size 1.27 1.27))
         hide))
-    (pin "1" (uuid "f766bddf-5e6c-42dc-a9cf-d4bbbc8fe42d"))
-    (pin "2" (uuid "94dbaa3c-a3b4-44d3-9624-2aeb59640e0b"))
-    (pin "3" (uuid "04ba9e8c-dc36-48e7-818d-401e9dbcebad"))
-    (pin "4" (uuid "570fc214-888d-4979-b00e-c3e4a0f2f26f"))
-    (pin "5" (uuid "a9643b31-9f14-4a43-bdd8-7e985dfc1690"))
-    (pin "6" (uuid "05ff4c4c-54b5-4f62-86ad-5e7fdbed8400"))
-    (pin "7" (uuid "31d60df3-db27-4875-9bb4-03b4e2a7304e"))
-    (pin "8" (uuid "02b48089-1ade-49e7-8f5f-93705af30652"))
+    (property "Fabricante" "Bourns CAY16-2201F4LF"
+      (at 121.92 271.78 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (pin "1" (uuid "bd411218-0092-44e2-9fed-8375c7576e16"))
+    (pin "2" (uuid "02d5aa87-d539-4558-a6bd-b63cff43b864"))
+    (pin "3" (uuid "171aff29-b360-419c-ad5a-3c3a2976b0f1"))
+    (pin "4" (uuid "2da0a4a9-dba9-4a76-addb-b7d8b47c2b36"))
+    (pin "5" (uuid "a3832d6c-57a8-4e9c-85b1-24dfb20fc082"))
+    (pin "6" (uuid "8517236e-5319-47da-953f-e72bf3ec66fa"))
+    (pin "7" (uuid "9ecdcfc1-baa5-48d2-9247-d125a8f06fee"))
+    (pin "8" (uuid "0adfba21-3510-40a3-99c5-298a39375471"))
     (instances
       (project "alu"
-        (path "/6d567b0d-9575-4ecc-8b6a-07982e4a6477/080a0904-6b91-4096-ab8f-4cbc984d8191"
+        (path "/d701cd11-5b1a-4038-b153-85f70086a311/26c70977-96e9-4db8-8bef-7b7a47e692f2"
           (reference "RN10")
           (unit 1)))))
   (global_label "X4"
@@ -4382,7 +4432,7 @@
     (effects
       (font (size 1.27 1.27))
       (justify right))
-    (uuid "79d550a7-10d9-4075-ac0a-430a3407a9d4")
+    (uuid "c6fb10d0-fa6a-4338-af9d-f81c67a57803")
     (property "Intersheetrefs" "${INTERSHEET_REFS}"
       (at 116.84 276.86 0)
       (effects
@@ -4395,7 +4445,7 @@
     (effects
       (font (size 1.27 1.27))
       (justify right))
-    (uuid "737634c3-037e-4f3a-84bb-603b98a85584")
+    (uuid "1070506e-350e-4d2e-925e-f1a4cefb0cf3")
     (property "Intersheetrefs" "${INTERSHEET_REFS}"
       (at 119.38 276.86 0)
       (effects
@@ -4408,7 +4458,7 @@
     (effects
       (font (size 1.27 1.27))
       (justify right))
-    (uuid "59a6d82b-1c74-48b5-b67d-59667a844a27")
+    (uuid "6cfa609c-739c-4c38-aaa3-8ce22a1ffaa8")
     (property "Intersheetrefs" "${INTERSHEET_REFS}"
       (at 121.92 276.86 0)
       (effects
@@ -4421,7 +4471,7 @@
     (effects
       (font (size 1.27 1.27))
       (justify right))
-    (uuid "5bb9b18c-54e7-44b2-8391-1f5f803f1b52")
+    (uuid "5487b72d-d821-4155-a626-e96cbbc35f39")
     (property "Intersheetrefs" "${INTERSHEET_REFS}"
       (at 124.46 276.86 0)
       (effects
@@ -4433,28 +4483,28 @@
     (effects
       (font (size 1.27 1.27))
       (justify left))
-    (uuid "c1c7ac11-a603-4a4d-a3ce-33ea276376cb"))
+    (uuid "00a42e80-9c92-40ad-852c-e55be2613ea8"))
   (label "LED_X6"
     (at 121.92 266.7 90)
     (fields_autoplaced)
     (effects
       (font (size 1.27 1.27))
       (justify left))
-    (uuid "2d245477-4373-4e9f-b350-f4aa99c8913d"))
+    (uuid "6472c1c0-3442-4bf7-962e-ae3b12796a55"))
   (label "LED_X5"
     (at 119.38 266.7 90)
     (fields_autoplaced)
     (effects
       (font (size 1.27 1.27))
       (justify left))
-    (uuid "c6a0d70e-6b06-4e25-b81d-f21c0c669dc0"))
+    (uuid "921614fc-2b5a-461c-a947-a4dea59f806d"))
   (label "LED_X4"
     (at 116.84 266.7 90)
     (fields_autoplaced)
     (effects
       (font (size 1.27 1.27))
       (justify left))
-    (uuid "0b314283-f7db-441f-95cb-7bbe316e05df"))
+    (uuid "e9510691-f5ee-42ae-b8fd-4f4978c8d72f"))
   (symbol
     (lib_id "Device:LED")
     (at 121.92 289.56 0)
@@ -4462,7 +4512,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "1866ecc2-0f63-4e1c-af54-c40977525c43")
+    (uuid "4a5a9cd0-e036-4240-9367-0292eca14f7b")
     (property "Reference" "D37"
       (at 121.92 287.56 0)
       (effects
@@ -4496,11 +4546,11 @@
       (at 121.92 285.06 0)
       (effects
         (font (size 1.8 1.8) bold)))
-    (pin "1" (uuid "07d5028b-4c8a-42af-b10b-92dbf4456dba"))
-    (pin "2" (uuid "fba1e190-f64d-4cd3-b1d0-458adba84744"))
+    (pin "1" (uuid "d062cdab-b5ed-4e31-88f5-0add6544464c"))
+    (pin "2" (uuid "b958606c-cc18-464b-b9b4-b08b785b1bb0"))
     (instances
       (project "alu"
-        (path "/6d567b0d-9575-4ecc-8b6a-07982e4a6477/080a0904-6b91-4096-ab8f-4cbc984d8191"
+        (path "/d701cd11-5b1a-4038-b153-85f70086a311/26c70977-96e9-4db8-8bef-7b7a47e692f2"
           (reference "D37")
           (unit 1)))))
   (symbol
@@ -4510,7 +4560,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "2db7cd95-de74-43cf-8985-6e086ffd50b7")
+    (uuid "4b9781ab-c63b-4611-a500-9565863d7207")
     (property "Reference" "#PWR379"
       (at 118.11 287.56 0)
       (effects
@@ -4521,10 +4571,10 @@
       (effects
         (font (size 1.27 1.27))
         hide))
-    (pin "1" (uuid "664ca514-ff1c-4e9a-b2e8-76a6d988397d"))
+    (pin "1" (uuid "c229195c-07fd-4454-a883-756533e9ed0b"))
     (instances
       (project "alu"
-        (path "/6d567b0d-9575-4ecc-8b6a-07982e4a6477/080a0904-6b91-4096-ab8f-4cbc984d8191"
+        (path "/d701cd11-5b1a-4038-b153-85f70086a311/26c70977-96e9-4db8-8bef-7b7a47e692f2"
           (reference "#PWR379")
           (unit 1)))))
   (label "LED_X4"
@@ -4533,7 +4583,7 @@
     (effects
       (font (size 1.27 1.27))
       (justify left))
-    (uuid "f99bf469-38c5-48e8-95c0-1ec4e3d80078"))
+    (uuid "ba46e78d-d9fe-43fc-9f49-6d66a5cc2ffc"))
   (symbol
     (lib_id "Device:LED")
     (at 121.92 307.34 0)
@@ -4541,7 +4591,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "236fbedf-acf0-4a03-8d81-7561215bb749")
+    (uuid "4553ec57-21fb-40da-883b-f3f7ddbb809a")
     (property "Reference" "D38"
       (at 121.92 305.34 0)
       (effects
@@ -4575,11 +4625,11 @@
       (at 121.92 302.84 0)
       (effects
         (font (size 1.8 1.8) bold)))
-    (pin "1" (uuid "9fd8b906-7578-49de-9f78-9fa9b5986eb1"))
-    (pin "2" (uuid "01b8148c-f6ad-46d9-959c-05b43fc58ae3"))
+    (pin "1" (uuid "419b61bc-570e-4014-9b51-5d4b8ddaf616"))
+    (pin "2" (uuid "e1950a55-87b8-4fad-a6fd-c9414abdffd7"))
     (instances
       (project "alu"
-        (path "/6d567b0d-9575-4ecc-8b6a-07982e4a6477/080a0904-6b91-4096-ab8f-4cbc984d8191"
+        (path "/d701cd11-5b1a-4038-b153-85f70086a311/26c70977-96e9-4db8-8bef-7b7a47e692f2"
           (reference "D38")
           (unit 1)))))
   (symbol
@@ -4589,7 +4639,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "fafc1fc2-88ca-4670-acc8-c81b7d818a22")
+    (uuid "615fb7c0-6973-4431-96de-6ba70e56d32d")
     (property "Reference" "#PWR380"
       (at 118.11 305.34 0)
       (effects
@@ -4600,10 +4650,10 @@
       (effects
         (font (size 1.27 1.27))
         hide))
-    (pin "1" (uuid "13af185e-e678-4fd1-b08f-dbf4d2544c94"))
+    (pin "1" (uuid "576fe0de-4d72-4fa2-87b9-06338491fa3f"))
     (instances
       (project "alu"
-        (path "/6d567b0d-9575-4ecc-8b6a-07982e4a6477/080a0904-6b91-4096-ab8f-4cbc984d8191"
+        (path "/d701cd11-5b1a-4038-b153-85f70086a311/26c70977-96e9-4db8-8bef-7b7a47e692f2"
           (reference "#PWR380")
           (unit 1)))))
   (label "LED_X5"
@@ -4612,7 +4662,7 @@
     (effects
       (font (size 1.27 1.27))
       (justify left))
-    (uuid "ce4473ac-1ee8-4418-ac02-5a886d78201a"))
+    (uuid "40523443-63c1-45f5-9b52-516f828011be"))
   (symbol
     (lib_id "Device:LED")
     (at 162.56 40.64 0)
@@ -4620,7 +4670,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "83a59276-4335-4350-9b3a-b77545e4dfad")
+    (uuid "799e6728-3e88-44a1-9a91-34bd8effd565")
     (property "Reference" "D39"
       (at 162.56 38.64 0)
       (effects
@@ -4654,11 +4704,11 @@
       (at 162.56 36.14 0)
       (effects
         (font (size 1.8 1.8) bold)))
-    (pin "1" (uuid "3a551a12-72bf-411e-b606-f23b2b9617fc"))
-    (pin "2" (uuid "4b6bba94-2a37-4f89-af6e-c55747a65199"))
+    (pin "1" (uuid "eda07b08-6f9b-4e88-8ca2-d487afa4d5d6"))
+    (pin "2" (uuid "9d858900-0bad-40e5-913c-007c557fe575"))
     (instances
       (project "alu"
-        (path "/6d567b0d-9575-4ecc-8b6a-07982e4a6477/080a0904-6b91-4096-ab8f-4cbc984d8191"
+        (path "/d701cd11-5b1a-4038-b153-85f70086a311/26c70977-96e9-4db8-8bef-7b7a47e692f2"
           (reference "D39")
           (unit 1)))))
   (symbol
@@ -4668,7 +4718,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "dcb047e6-a943-4164-b8b5-2866ba99b810")
+    (uuid "5377a6b7-f1b5-4d39-b34c-2c1b7916437f")
     (property "Reference" "#PWR381"
       (at 158.75 38.64 0)
       (effects
@@ -4679,10 +4729,10 @@
       (effects
         (font (size 1.27 1.27))
         hide))
-    (pin "1" (uuid "436882e4-cf7b-4f6f-b297-3527dfada7a4"))
+    (pin "1" (uuid "bf9ed3de-db4a-4b62-a569-e6cc25dac376"))
     (instances
       (project "alu"
-        (path "/6d567b0d-9575-4ecc-8b6a-07982e4a6477/080a0904-6b91-4096-ab8f-4cbc984d8191"
+        (path "/d701cd11-5b1a-4038-b153-85f70086a311/26c70977-96e9-4db8-8bef-7b7a47e692f2"
           (reference "#PWR381")
           (unit 1)))))
   (label "LED_X6"
@@ -4691,7 +4741,7 @@
     (effects
       (font (size 1.27 1.27))
       (justify left))
-    (uuid "118642b9-4694-4270-9da2-74980a7224f8"))
+    (uuid "09ed221c-6d20-4232-a065-785cb77efc9d"))
   (symbol
     (lib_id "Device:LED")
     (at 162.56 58.42 0)
@@ -4699,7 +4749,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "5aef3ba2-3113-4b7e-a61a-56f1c508eb40")
+    (uuid "ea80c198-7d68-4c37-bbc5-99885e23356d")
     (property "Reference" "D40"
       (at 162.56 56.42 0)
       (effects
@@ -4733,11 +4783,11 @@
       (at 162.56 53.92 0)
       (effects
         (font (size 1.8 1.8) bold)))
-    (pin "1" (uuid "4efa1582-0ccc-4f29-b415-508e01c690da"))
-    (pin "2" (uuid "1be491e7-2085-40ff-b35d-b06037ff09ec"))
+    (pin "1" (uuid "b5a70b93-c0a5-4e8b-90a4-010aad781958"))
+    (pin "2" (uuid "7f591adb-2e55-4b1e-adc6-19515340a6c6"))
     (instances
       (project "alu"
-        (path "/6d567b0d-9575-4ecc-8b6a-07982e4a6477/080a0904-6b91-4096-ab8f-4cbc984d8191"
+        (path "/d701cd11-5b1a-4038-b153-85f70086a311/26c70977-96e9-4db8-8bef-7b7a47e692f2"
           (reference "D40")
           (unit 1)))))
   (symbol
@@ -4747,7 +4797,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "8ae22112-a40d-4c62-a585-a282f2196b91")
+    (uuid "1b063c85-e45a-4e9d-ac75-2a30e674244e")
     (property "Reference" "#PWR382"
       (at 158.75 56.42 0)
       (effects
@@ -4758,10 +4808,10 @@
       (effects
         (font (size 1.27 1.27))
         hide))
-    (pin "1" (uuid "748947d9-ca36-46ef-bea6-dd4e94bbbbc4"))
+    (pin "1" (uuid "b5d2d2d0-217d-41d3-8d87-7aba6846f139"))
     (instances
       (project "alu"
-        (path "/6d567b0d-9575-4ecc-8b6a-07982e4a6477/080a0904-6b91-4096-ab8f-4cbc984d8191"
+        (path "/d701cd11-5b1a-4038-b153-85f70086a311/26c70977-96e9-4db8-8bef-7b7a47e692f2"
           (reference "#PWR382")
           (unit 1)))))
   (label "LED_X7"
@@ -4770,7 +4820,7 @@
     (effects
       (font (size 1.27 1.27))
       (justify left))
-    (uuid "59935e9a-4bcf-42ca-a524-c37736d51944"))
+    (uuid "598c189d-51c3-43a2-9372-b31ffc4fe9f1"))
   (symbol
     (lib_id "Device:R_Pack04")
     (at 162.56 76.2 0)
@@ -4778,7 +4828,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "83c373f1-4baf-45a8-af95-4ff407e8877e")
+    (uuid "fa97108b-2bb1-4f58-ab75-7a08bd7bb88a")
     (property "Reference" "RN11"
       (at 162.56 74.2 0)
       (effects
@@ -4797,22 +4847,27 @@
       (effects
         (font (size 1.27 1.27))
         hide))
-    (property "Fabricante" "Uniroyal 4D03WGJ0222T5E"
+    (property "LCSC" "C1734175"
       (at 162.56 76.2 0)
       (effects
         (font (size 1.27 1.27))
         hide))
-    (pin "1" (uuid "84d89a09-d246-4440-8caf-fac240b4b9c8"))
-    (pin "2" (uuid "88f81026-f76d-43bc-8cd9-90b02c9e6a22"))
-    (pin "3" (uuid "8d4f21c8-2127-48a7-8a6b-d97d9d93ddb9"))
-    (pin "4" (uuid "b3550975-6534-470a-ba82-0f35d62b6dd9"))
-    (pin "5" (uuid "136c8e56-c3c1-40fd-9b41-743f77db21da"))
-    (pin "6" (uuid "5d682269-b8f6-4622-a8e1-ea88a2aa7f79"))
-    (pin "7" (uuid "6293a1a1-4929-46fc-8a9f-82f033352ff7"))
-    (pin "8" (uuid "704ad975-8194-423e-b8f7-2d45bde72e7d"))
+    (property "Fabricante" "Bourns CAY16-2201F4LF"
+      (at 162.56 76.2 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (pin "1" (uuid "11772cf3-6599-4704-8792-6e655fb4cae6"))
+    (pin "2" (uuid "e67e8022-f375-46c3-898e-9011d4257a31"))
+    (pin "3" (uuid "d84cc32e-725c-409c-b1f9-08b2b0c44dda"))
+    (pin "4" (uuid "c4cfdf78-c9f4-4517-b706-84116b7214cf"))
+    (pin "5" (uuid "1b8c27d5-96c6-483d-be6e-17b41e7de413"))
+    (pin "6" (uuid "756a393d-1839-4e1f-b45c-70ad462795bd"))
+    (pin "7" (uuid "80c27a5b-eb4f-482e-8dbd-9213b05d10ef"))
+    (pin "8" (uuid "73cd220e-9278-4719-91c9-fa3de3f56e1c"))
     (instances
       (project "alu"
-        (path "/6d567b0d-9575-4ecc-8b6a-07982e4a6477/080a0904-6b91-4096-ab8f-4cbc984d8191"
+        (path "/d701cd11-5b1a-4038-b153-85f70086a311/26c70977-96e9-4db8-8bef-7b7a47e692f2"
           (reference "RN11")
           (unit 1)))))
   (global_label "X8"
@@ -4822,7 +4877,7 @@
     (effects
       (font (size 1.27 1.27))
       (justify right))
-    (uuid "8b35b020-9dda-4a0e-a970-fdbc80608707")
+    (uuid "c02ac764-b9ba-4852-8917-2c05256c1acb")
     (property "Intersheetrefs" "${INTERSHEET_REFS}"
       (at 157.48 81.28 0)
       (effects
@@ -4835,7 +4890,7 @@
     (effects
       (font (size 1.27 1.27))
       (justify right))
-    (uuid "ad04be51-d943-4071-a3b9-64d0539a16d2")
+    (uuid "0d89ee90-0207-4f84-80c0-3e45421919ec")
     (property "Intersheetrefs" "${INTERSHEET_REFS}"
       (at 160.02 81.28 0)
       (effects
@@ -4848,7 +4903,7 @@
     (effects
       (font (size 1.27 1.27))
       (justify right))
-    (uuid "578bcb77-9cc6-44fe-8616-17d80e4d451b")
+    (uuid "4c214f12-4749-4024-8e60-ec2176431bea")
     (property "Intersheetrefs" "${INTERSHEET_REFS}"
       (at 162.56 81.28 0)
       (effects
@@ -4861,7 +4916,7 @@
     (effects
       (font (size 1.27 1.27))
       (justify right))
-    (uuid "ce6f1bb1-c766-46b4-a71b-fcd6760bb4d2")
+    (uuid "23bc3ff0-2cde-4510-801f-762ef6718cf9")
     (property "Intersheetrefs" "${INTERSHEET_REFS}"
       (at 165.1 81.28 0)
       (effects
@@ -4873,28 +4928,28 @@
     (effects
       (font (size 1.27 1.27))
       (justify left))
-    (uuid "d54228b1-c25b-4ebb-8133-270ab9888122"))
+    (uuid "8111ae50-1166-415e-ac8a-382c573ff790"))
   (label "LED_X10"
     (at 162.56 71.12 90)
     (fields_autoplaced)
     (effects
       (font (size 1.27 1.27))
       (justify left))
-    (uuid "e9d3dc46-3d87-49aa-892b-a9edb4ade36b"))
+    (uuid "4c3c2610-38c1-4b3a-b17e-007709fac2a8"))
   (label "LED_X9"
     (at 160.02 71.12 90)
     (fields_autoplaced)
     (effects
       (font (size 1.27 1.27))
       (justify left))
-    (uuid "3a370e06-4dc5-4055-b247-839ff74cd1b8"))
+    (uuid "12d8c934-1138-49ff-ad50-790d95670af8"))
   (label "LED_X8"
     (at 157.48 71.12 90)
     (fields_autoplaced)
     (effects
       (font (size 1.27 1.27))
       (justify left))
-    (uuid "5b8fb9f4-e08f-46a3-a98b-789e4c47c661"))
+    (uuid "9bff950d-a33b-4783-a735-3c751ebdba32"))
   (symbol
     (lib_id "Device:LED")
     (at 162.56 93.98 0)
@@ -4902,7 +4957,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "87cb922f-4d2b-454f-a146-c04b9552d247")
+    (uuid "7e350eb8-5134-46d4-90d1-7bdf4568779d")
     (property "Reference" "D41"
       (at 162.56 91.98 0)
       (effects
@@ -4936,11 +4991,11 @@
       (at 162.56 89.48 0)
       (effects
         (font (size 1.8 1.8) bold)))
-    (pin "1" (uuid "83a104cf-95c5-4076-9eaf-ee48a3c23c55"))
-    (pin "2" (uuid "4b675860-647b-4f6a-bac9-8d9853430758"))
+    (pin "1" (uuid "33f15d0d-a9cf-41e2-b122-fcb1d790642e"))
+    (pin "2" (uuid "8584c3ab-5fbd-4b97-895a-9dad15be92d6"))
     (instances
       (project "alu"
-        (path "/6d567b0d-9575-4ecc-8b6a-07982e4a6477/080a0904-6b91-4096-ab8f-4cbc984d8191"
+        (path "/d701cd11-5b1a-4038-b153-85f70086a311/26c70977-96e9-4db8-8bef-7b7a47e692f2"
           (reference "D41")
           (unit 1)))))
   (symbol
@@ -4950,7 +5005,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "1a365d70-61e9-4171-ba96-6286f9a00813")
+    (uuid "408b3f30-6ec3-4c50-a479-59a3bc30321f")
     (property "Reference" "#PWR383"
       (at 158.75 91.98 0)
       (effects
@@ -4961,10 +5016,10 @@
       (effects
         (font (size 1.27 1.27))
         hide))
-    (pin "1" (uuid "94872673-9d45-490a-b151-63dd9b2a1688"))
+    (pin "1" (uuid "5912e3b7-a2ca-4ef8-82dd-e365ff0ec9d6"))
     (instances
       (project "alu"
-        (path "/6d567b0d-9575-4ecc-8b6a-07982e4a6477/080a0904-6b91-4096-ab8f-4cbc984d8191"
+        (path "/d701cd11-5b1a-4038-b153-85f70086a311/26c70977-96e9-4db8-8bef-7b7a47e692f2"
           (reference "#PWR383")
           (unit 1)))))
   (label "LED_X8"
@@ -4973,7 +5028,7 @@
     (effects
       (font (size 1.27 1.27))
       (justify left))
-    (uuid "cf4f0f4d-b4b6-4165-b5fc-e10469b9f26c"))
+    (uuid "fcc4fbfd-73b8-4f05-8238-45c0449cabdd"))
   (symbol
     (lib_id "Device:LED")
     (at 162.56 111.76 0)
@@ -4981,7 +5036,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "a293e869-b4aa-4b75-a6e8-d3c69972ab48")
+    (uuid "2cc273ff-03fd-4864-b278-b302f3274342")
     (property "Reference" "D42"
       (at 162.56 109.76 0)
       (effects
@@ -5015,11 +5070,11 @@
       (at 162.56 107.26 0)
       (effects
         (font (size 1.8 1.8) bold)))
-    (pin "1" (uuid "d8257ea6-6c1f-4388-af98-a7ba949c63fc"))
-    (pin "2" (uuid "fde521a5-2b83-4ab3-b8bf-c53263049d30"))
+    (pin "1" (uuid "b88f056a-abb3-4ab9-aec0-82428026df3d"))
+    (pin "2" (uuid "65ac7285-4f26-411b-81ff-6f40a90b97de"))
     (instances
       (project "alu"
-        (path "/6d567b0d-9575-4ecc-8b6a-07982e4a6477/080a0904-6b91-4096-ab8f-4cbc984d8191"
+        (path "/d701cd11-5b1a-4038-b153-85f70086a311/26c70977-96e9-4db8-8bef-7b7a47e692f2"
           (reference "D42")
           (unit 1)))))
   (symbol
@@ -5029,7 +5084,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "736a5dc3-b6e0-4332-b6b7-c7758a82374b")
+    (uuid "2e314f72-cc00-4ac5-8b62-11ddfa9001a0")
     (property "Reference" "#PWR384"
       (at 158.75 109.76 0)
       (effects
@@ -5040,10 +5095,10 @@
       (effects
         (font (size 1.27 1.27))
         hide))
-    (pin "1" (uuid "ffd32672-f2ad-465a-85af-97a974486407"))
+    (pin "1" (uuid "c36fc90c-b441-4344-987c-d660590cdb79"))
     (instances
       (project "alu"
-        (path "/6d567b0d-9575-4ecc-8b6a-07982e4a6477/080a0904-6b91-4096-ab8f-4cbc984d8191"
+        (path "/d701cd11-5b1a-4038-b153-85f70086a311/26c70977-96e9-4db8-8bef-7b7a47e692f2"
           (reference "#PWR384")
           (unit 1)))))
   (label "LED_X9"
@@ -5052,7 +5107,7 @@
     (effects
       (font (size 1.27 1.27))
       (justify left))
-    (uuid "d90f4958-90b3-4132-808a-3dd92bf94d95"))
+    (uuid "4de3fff2-2ede-4082-bb87-2fe47634315b"))
   (symbol
     (lib_id "Device:LED")
     (at 162.56 129.54 0)
@@ -5060,7 +5115,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "3446dae8-5125-419f-ab7b-5c5517e1bdd9")
+    (uuid "27982ac3-ce57-4afc-9b0e-cb77383c23d3")
     (property "Reference" "D43"
       (at 162.56 127.54 0)
       (effects
@@ -5094,11 +5149,11 @@
       (at 162.56 125.04 0)
       (effects
         (font (size 1.8 1.8) bold)))
-    (pin "1" (uuid "71dc1de1-16ad-4355-8991-81e316f925c6"))
-    (pin "2" (uuid "21580b25-f40e-45e0-8107-5bc83a4a2871"))
+    (pin "1" (uuid "e779dfb4-2645-4175-bfa8-380810f9d54c"))
+    (pin "2" (uuid "94ba0351-7184-4598-a7a8-f6a75e02db40"))
     (instances
       (project "alu"
-        (path "/6d567b0d-9575-4ecc-8b6a-07982e4a6477/080a0904-6b91-4096-ab8f-4cbc984d8191"
+        (path "/d701cd11-5b1a-4038-b153-85f70086a311/26c70977-96e9-4db8-8bef-7b7a47e692f2"
           (reference "D43")
           (unit 1)))))
   (symbol
@@ -5108,7 +5163,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "e39e67e1-7ca4-4136-8b6c-afc7abe00b0c")
+    (uuid "7c4b33a3-82c6-4541-a44f-f54a73958a89")
     (property "Reference" "#PWR385"
       (at 158.75 127.54 0)
       (effects
@@ -5119,10 +5174,10 @@
       (effects
         (font (size 1.27 1.27))
         hide))
-    (pin "1" (uuid "0e0dc4f5-7745-4560-9e6a-18dad671c5d4"))
+    (pin "1" (uuid "22323a11-e3aa-4848-a201-f794fe97337d"))
     (instances
       (project "alu"
-        (path "/6d567b0d-9575-4ecc-8b6a-07982e4a6477/080a0904-6b91-4096-ab8f-4cbc984d8191"
+        (path "/d701cd11-5b1a-4038-b153-85f70086a311/26c70977-96e9-4db8-8bef-7b7a47e692f2"
           (reference "#PWR385")
           (unit 1)))))
   (label "LED_X10"
@@ -5131,7 +5186,7 @@
     (effects
       (font (size 1.27 1.27))
       (justify left))
-    (uuid "43f95f52-6ebf-4d79-82b6-f68e961b5951"))
+    (uuid "eaa99adc-2a07-4dfb-8ab9-c42f7f13cca6"))
   (symbol
     (lib_id "Device:LED")
     (at 162.56 147.32 0)
@@ -5139,7 +5194,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "3935fb0e-5220-4712-847f-5e22f4e2ac99")
+    (uuid "3299d44e-e8ee-4968-aa87-d3299e5d5e85")
     (property "Reference" "D44"
       (at 162.56 145.32 0)
       (effects
@@ -5173,11 +5228,11 @@
       (at 162.56 142.82 0)
       (effects
         (font (size 1.8 1.8) bold)))
-    (pin "1" (uuid "29a23ebd-5604-44c3-a97f-b25b8db1fe5f"))
-    (pin "2" (uuid "f4d3a8be-4a45-47cc-9d6f-8c03dfd590e9"))
+    (pin "1" (uuid "1f8bc431-ca85-45c7-ba90-e257a58b5c0c"))
+    (pin "2" (uuid "6c5dcc89-2a4a-4b98-af73-c05be48f85c6"))
     (instances
       (project "alu"
-        (path "/6d567b0d-9575-4ecc-8b6a-07982e4a6477/080a0904-6b91-4096-ab8f-4cbc984d8191"
+        (path "/d701cd11-5b1a-4038-b153-85f70086a311/26c70977-96e9-4db8-8bef-7b7a47e692f2"
           (reference "D44")
           (unit 1)))))
   (symbol
@@ -5187,7 +5242,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "f76515ce-fd0d-4dfc-880d-5230286d0b40")
+    (uuid "1c31277b-6301-472b-8b14-25f7d015ad94")
     (property "Reference" "#PWR386"
       (at 158.75 145.32 0)
       (effects
@@ -5198,10 +5253,10 @@
       (effects
         (font (size 1.27 1.27))
         hide))
-    (pin "1" (uuid "091689ef-cd4b-4bf6-9b3e-ec0cbc95bdf2"))
+    (pin "1" (uuid "eff96dcc-c831-41a9-81a6-95d3f4bddc97"))
     (instances
       (project "alu"
-        (path "/6d567b0d-9575-4ecc-8b6a-07982e4a6477/080a0904-6b91-4096-ab8f-4cbc984d8191"
+        (path "/d701cd11-5b1a-4038-b153-85f70086a311/26c70977-96e9-4db8-8bef-7b7a47e692f2"
           (reference "#PWR386")
           (unit 1)))))
   (label "LED_X11"
@@ -5210,7 +5265,7 @@
     (effects
       (font (size 1.27 1.27))
       (justify left))
-    (uuid "eab4d573-c849-4430-b091-5676cba83f65"))
+    (uuid "38cd029b-8f99-4c98-a73b-389210e9deac"))
   (symbol
     (lib_id "Device:R_Pack04")
     (at 162.56 165.1 0)
@@ -5218,7 +5273,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "3be4f910-cab6-46d6-8c5e-6e2f2d4eb55a")
+    (uuid "c7ded32c-f836-4a28-a3da-a11e45634579")
     (property "Reference" "RN12"
       (at 162.56 163.1 0)
       (effects
@@ -5237,22 +5292,27 @@
       (effects
         (font (size 1.27 1.27))
         hide))
-    (property "Fabricante" "Uniroyal 4D03WGJ0222T5E"
+    (property "LCSC" "C1734175"
       (at 162.56 165.1 0)
       (effects
         (font (size 1.27 1.27))
         hide))
-    (pin "1" (uuid "8c6bc01c-3a8c-47a8-90ee-4930bc59aae2"))
-    (pin "2" (uuid "cbab5a78-14bf-41eb-8479-ad70586b4b16"))
-    (pin "3" (uuid "bd71174e-dd20-490a-8f6d-adef996b29ff"))
-    (pin "4" (uuid "9c19365e-83fc-45d4-9314-0de1c81b637b"))
-    (pin "5" (uuid "59b87b28-76c2-464a-a909-228bfa4a9e35"))
-    (pin "6" (uuid "1977c931-96dc-46b9-9e41-14f85435bc42"))
-    (pin "7" (uuid "422d5733-71c3-4d25-b6ae-fd18232a94c6"))
-    (pin "8" (uuid "ac55fae0-148b-4dd7-bc13-82b6b9603832"))
+    (property "Fabricante" "Bourns CAY16-2201F4LF"
+      (at 162.56 165.1 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (pin "1" (uuid "5a8df65c-266f-497e-a5d5-1659d1db630f"))
+    (pin "2" (uuid "344f5ea9-ede6-440e-b641-e98ed061d848"))
+    (pin "3" (uuid "8dbf508f-6503-475e-b3e2-39c5de057915"))
+    (pin "4" (uuid "4d0fdfb1-d0c9-482b-9de6-4208b7b2dc1d"))
+    (pin "5" (uuid "e246b796-e535-47e2-b51e-3867ac306ff1"))
+    (pin "6" (uuid "5b96b823-a52c-4a7f-a6f9-dc155f7f263c"))
+    (pin "7" (uuid "d2c8b6e8-705f-49aa-bcae-3b671c4a3acc"))
+    (pin "8" (uuid "c05fec82-289d-498a-8155-075fe9d7d71b"))
     (instances
       (project "alu"
-        (path "/6d567b0d-9575-4ecc-8b6a-07982e4a6477/080a0904-6b91-4096-ab8f-4cbc984d8191"
+        (path "/d701cd11-5b1a-4038-b153-85f70086a311/26c70977-96e9-4db8-8bef-7b7a47e692f2"
           (reference "RN12")
           (unit 1)))))
   (global_label "X12"
@@ -5262,7 +5322,7 @@
     (effects
       (font (size 1.27 1.27))
       (justify right))
-    (uuid "e550240a-10e2-4505-a338-73eca01fe0f6")
+    (uuid "556109b1-d12f-4d18-a7d5-605e4858f6d2")
     (property "Intersheetrefs" "${INTERSHEET_REFS}"
       (at 157.48 170.18 0)
       (effects
@@ -5275,7 +5335,7 @@
     (effects
       (font (size 1.27 1.27))
       (justify right))
-    (uuid "18488f5e-c8d7-4d59-8a2d-7160013073a1")
+    (uuid "fa878529-560d-40a1-b8a3-93d621f54d8f")
     (property "Intersheetrefs" "${INTERSHEET_REFS}"
       (at 160.02 170.18 0)
       (effects
@@ -5288,7 +5348,7 @@
     (effects
       (font (size 1.27 1.27))
       (justify right))
-    (uuid "487af072-072e-4008-b15c-9eec3ae9f665")
+    (uuid "f5827d97-1d01-4485-b42a-90338ff080d2")
     (property "Intersheetrefs" "${INTERSHEET_REFS}"
       (at 162.56 170.18 0)
       (effects
@@ -5301,7 +5361,7 @@
     (effects
       (font (size 1.27 1.27))
       (justify right))
-    (uuid "cfef3084-b6ea-4e2b-8287-10119560f6ed")
+    (uuid "872e5796-7430-4d3d-95a4-c1b739274b05")
     (property "Intersheetrefs" "${INTERSHEET_REFS}"
       (at 165.1 170.18 0)
       (effects
@@ -5313,28 +5373,28 @@
     (effects
       (font (size 1.27 1.27))
       (justify left))
-    (uuid "960b531b-be06-45d0-b5ca-77e7f40056fb"))
+    (uuid "e626290c-d580-4ad9-add2-8c57d9ac0fce"))
   (label "LED_X14"
     (at 162.56 160.02 90)
     (fields_autoplaced)
     (effects
       (font (size 1.27 1.27))
       (justify left))
-    (uuid "33763415-1775-4b11-8258-daf18ae1e03d"))
+    (uuid "7990c95a-78eb-4008-8cc7-eceb152824ec"))
   (label "LED_X13"
     (at 160.02 160.02 90)
     (fields_autoplaced)
     (effects
       (font (size 1.27 1.27))
       (justify left))
-    (uuid "194ccbdf-7382-4567-8bb1-aba55f4bdf7a"))
+    (uuid "db6920f5-4f3f-46f3-9cec-2a8dbfaca0c2"))
   (label "LED_X12"
     (at 157.48 160.02 90)
     (fields_autoplaced)
     (effects
       (font (size 1.27 1.27))
       (justify left))
-    (uuid "ef07e31e-52dc-42a5-8ff2-83533ce3af08"))
+    (uuid "22fa2bf5-14d2-4d28-8b41-51aaf01d9f45"))
   (symbol
     (lib_id "Device:LED")
     (at 162.56 182.88 0)
@@ -5342,7 +5402,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "4a858395-1c23-4270-98b3-419100ed3014")
+    (uuid "f65d53fa-3021-4eec-89d7-7af10ac46755")
     (property "Reference" "D45"
       (at 162.56 180.88 0)
       (effects
@@ -5376,11 +5436,11 @@
       (at 162.56 178.38 0)
       (effects
         (font (size 1.8 1.8) bold)))
-    (pin "1" (uuid "4eb7691e-2171-4e08-97d0-1b49053dccd5"))
-    (pin "2" (uuid "65613c35-c9ab-46b3-b16b-ff91e770fc89"))
+    (pin "1" (uuid "491e0100-83f2-47db-85c8-4dbd7032c039"))
+    (pin "2" (uuid "5c31984f-fb70-40e7-aad4-b88c362cd6ca"))
     (instances
       (project "alu"
-        (path "/6d567b0d-9575-4ecc-8b6a-07982e4a6477/080a0904-6b91-4096-ab8f-4cbc984d8191"
+        (path "/d701cd11-5b1a-4038-b153-85f70086a311/26c70977-96e9-4db8-8bef-7b7a47e692f2"
           (reference "D45")
           (unit 1)))))
   (symbol
@@ -5390,7 +5450,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "ea6516a9-bf0e-4996-8e80-b9b558ae9fce")
+    (uuid "24aaee39-b61d-4156-8957-dbebb819dbfb")
     (property "Reference" "#PWR387"
       (at 158.75 180.88 0)
       (effects
@@ -5401,10 +5461,10 @@
       (effects
         (font (size 1.27 1.27))
         hide))
-    (pin "1" (uuid "34aea458-5cf1-42da-bc0b-0ec7df2d8d0a"))
+    (pin "1" (uuid "763985b3-030a-42b2-bad5-5e4c44369141"))
     (instances
       (project "alu"
-        (path "/6d567b0d-9575-4ecc-8b6a-07982e4a6477/080a0904-6b91-4096-ab8f-4cbc984d8191"
+        (path "/d701cd11-5b1a-4038-b153-85f70086a311/26c70977-96e9-4db8-8bef-7b7a47e692f2"
           (reference "#PWR387")
           (unit 1)))))
   (label "LED_X12"
@@ -5413,7 +5473,7 @@
     (effects
       (font (size 1.27 1.27))
       (justify left))
-    (uuid "196f69de-4c8d-40f0-9f91-a125ae911782"))
+    (uuid "eb773be2-630a-44ab-a891-4d916cc13b4a"))
   (symbol
     (lib_id "Device:LED")
     (at 162.56 200.66 0)
@@ -5421,7 +5481,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "7d0c31ab-b47b-452b-9f40-e000bff9c1ff")
+    (uuid "a13fc163-6c18-4433-bbbe-0bc8b13ae066")
     (property "Reference" "D46"
       (at 162.56 198.66 0)
       (effects
@@ -5455,11 +5515,11 @@
       (at 162.56 196.16 0)
       (effects
         (font (size 1.8 1.8) bold)))
-    (pin "1" (uuid "1916c574-6e15-4525-b75c-2631ce290b2a"))
-    (pin "2" (uuid "a5d0db55-0265-43f4-92a8-cf7b21b80bb2"))
+    (pin "1" (uuid "9a13aad8-e832-44c1-83ed-6c1e3dfa610b"))
+    (pin "2" (uuid "d2f0be7b-1927-4135-8a7f-0a805571e4f2"))
     (instances
       (project "alu"
-        (path "/6d567b0d-9575-4ecc-8b6a-07982e4a6477/080a0904-6b91-4096-ab8f-4cbc984d8191"
+        (path "/d701cd11-5b1a-4038-b153-85f70086a311/26c70977-96e9-4db8-8bef-7b7a47e692f2"
           (reference "D46")
           (unit 1)))))
   (symbol
@@ -5469,7 +5529,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "6dec383f-0581-4719-9bbb-611c5256f16d")
+    (uuid "59b012db-7b5e-4371-b7e8-87e8bd85bd72")
     (property "Reference" "#PWR388"
       (at 158.75 198.66 0)
       (effects
@@ -5480,10 +5540,10 @@
       (effects
         (font (size 1.27 1.27))
         hide))
-    (pin "1" (uuid "2c93ca47-4b8d-4948-99df-08023a357b9b"))
+    (pin "1" (uuid "9db4eeca-0dcd-4d83-8347-e27e9f648597"))
     (instances
       (project "alu"
-        (path "/6d567b0d-9575-4ecc-8b6a-07982e4a6477/080a0904-6b91-4096-ab8f-4cbc984d8191"
+        (path "/d701cd11-5b1a-4038-b153-85f70086a311/26c70977-96e9-4db8-8bef-7b7a47e692f2"
           (reference "#PWR388")
           (unit 1)))))
   (label "LED_X13"
@@ -5492,7 +5552,7 @@
     (effects
       (font (size 1.27 1.27))
       (justify left))
-    (uuid "b1a615d0-5537-4195-9baa-ea36abc02350"))
+    (uuid "fdfd5e7e-3a31-4669-8901-271ee863dda2"))
   (symbol
     (lib_id "Device:LED")
     (at 162.56 218.44 0)
@@ -5500,7 +5560,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "ed62211c-f2a5-4669-8715-2e5258764a2b")
+    (uuid "805fbd36-7ecd-44ad-9770-e9c016cc502d")
     (property "Reference" "D47"
       (at 162.56 216.44 0)
       (effects
@@ -5534,11 +5594,11 @@
       (at 162.56 213.94 0)
       (effects
         (font (size 1.8 1.8) bold)))
-    (pin "1" (uuid "c8e62df8-0bd8-4d30-b40e-d1790d9c6797"))
-    (pin "2" (uuid "8e0a142f-db8f-4f16-ab63-0a6c7e354054"))
+    (pin "1" (uuid "6cf90608-8fa4-460f-8e6f-2956a74ab187"))
+    (pin "2" (uuid "d48e699e-ada0-4c6d-bd7c-649a212d418d"))
     (instances
       (project "alu"
-        (path "/6d567b0d-9575-4ecc-8b6a-07982e4a6477/080a0904-6b91-4096-ab8f-4cbc984d8191"
+        (path "/d701cd11-5b1a-4038-b153-85f70086a311/26c70977-96e9-4db8-8bef-7b7a47e692f2"
           (reference "D47")
           (unit 1)))))
   (symbol
@@ -5548,7 +5608,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "adb4c6b6-ab4c-466e-bee3-a6dce2b7e36f")
+    (uuid "c57eaffa-5d31-48ac-8d55-c7b755e10988")
     (property "Reference" "#PWR389"
       (at 158.75 216.44 0)
       (effects
@@ -5559,10 +5619,10 @@
       (effects
         (font (size 1.27 1.27))
         hide))
-    (pin "1" (uuid "ec02645c-a157-46c9-96de-24c5557ca74e"))
+    (pin "1" (uuid "415662e9-b76c-4b8a-bdd8-786087afa1b9"))
     (instances
       (project "alu"
-        (path "/6d567b0d-9575-4ecc-8b6a-07982e4a6477/080a0904-6b91-4096-ab8f-4cbc984d8191"
+        (path "/d701cd11-5b1a-4038-b153-85f70086a311/26c70977-96e9-4db8-8bef-7b7a47e692f2"
           (reference "#PWR389")
           (unit 1)))))
   (label "LED_X14"
@@ -5571,7 +5631,7 @@
     (effects
       (font (size 1.27 1.27))
       (justify left))
-    (uuid "90617471-f529-465b-84a8-095b4d079875"))
+    (uuid "667695cb-9e81-426a-9f23-4311d82c6428"))
   (symbol
     (lib_id "Device:LED")
     (at 162.56 236.22 0)
@@ -5579,7 +5639,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "d67203f9-4ae1-4005-b731-eec450be2d9a")
+    (uuid "48fd443a-768c-43c6-94da-663cd25d9247")
     (property "Reference" "D48"
       (at 162.56 234.22 0)
       (effects
@@ -5613,11 +5673,11 @@
       (at 162.56 231.72 0)
       (effects
         (font (size 1.8 1.8) bold)))
-    (pin "1" (uuid "c649720e-7709-44cd-879d-337991c4475c"))
-    (pin "2" (uuid "c223d888-d714-49c3-8d5b-1d2840cdd4bc"))
+    (pin "1" (uuid "cfeac9c9-5029-4906-b985-0b1f1ab51ff6"))
+    (pin "2" (uuid "8746b379-b905-4468-9d77-d345073a74dd"))
     (instances
       (project "alu"
-        (path "/6d567b0d-9575-4ecc-8b6a-07982e4a6477/080a0904-6b91-4096-ab8f-4cbc984d8191"
+        (path "/d701cd11-5b1a-4038-b153-85f70086a311/26c70977-96e9-4db8-8bef-7b7a47e692f2"
           (reference "D48")
           (unit 1)))))
   (symbol
@@ -5627,7 +5687,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "ffce473c-e639-4730-b86c-b90aba1b5dab")
+    (uuid "cf43900b-7d52-4cc3-84b9-be5f02ab2586")
     (property "Reference" "#PWR390"
       (at 158.75 234.22 0)
       (effects
@@ -5638,10 +5698,10 @@
       (effects
         (font (size 1.27 1.27))
         hide))
-    (pin "1" (uuid "d15c7b7e-9037-48b1-9797-3032c69d8017"))
+    (pin "1" (uuid "e1732b2c-e0d1-4da9-b82e-7bc91119b0f4"))
     (instances
       (project "alu"
-        (path "/6d567b0d-9575-4ecc-8b6a-07982e4a6477/080a0904-6b91-4096-ab8f-4cbc984d8191"
+        (path "/d701cd11-5b1a-4038-b153-85f70086a311/26c70977-96e9-4db8-8bef-7b7a47e692f2"
           (reference "#PWR390")
           (unit 1)))))
   (label "LED_X15"
@@ -5650,7 +5710,7 @@
     (effects
       (font (size 1.27 1.27))
       (justify left))
-    (uuid "6355b701-a789-4326-9a17-5bdf7494008b"))
+    (uuid "0f8f82b2-a165-419f-b7a1-941a924ac76e"))
   (symbol
     (lib_id "Device:R_Pack04")
     (at 162.56 254 0)
@@ -5658,7 +5718,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "366f300f-28de-4985-8d5b-057c7736eb0b")
+    (uuid "3b3075d7-9d9f-492a-8fcb-04960fa87c84")
     (property "Reference" "RN13"
       (at 162.56 252 0)
       (effects
@@ -5677,22 +5737,27 @@
       (effects
         (font (size 1.27 1.27))
         hide))
-    (property "Fabricante" "Uniroyal 4D03WGJ0222T5E"
+    (property "LCSC" "C1734175"
       (at 162.56 254 0)
       (effects
         (font (size 1.27 1.27))
         hide))
-    (pin "1" (uuid "22e97df8-cec4-486f-9a24-e80bba54bb8f"))
-    (pin "2" (uuid "3eb98c22-24b4-48dd-affe-08df1d007505"))
-    (pin "3" (uuid "7520735d-c55e-4af9-ab89-a981d6bcfdc3"))
-    (pin "4" (uuid "7285b519-605e-42cb-b959-5c271c79419f"))
-    (pin "5" (uuid "cad8a47d-73b8-4f87-a382-7bb0f5f98360"))
-    (pin "6" (uuid "b49b13dc-1b29-4ad6-baf7-7c66e57cc4f1"))
-    (pin "7" (uuid "95a4d862-5e99-4d54-9b23-f47f5cb0ac68"))
-    (pin "8" (uuid "4f6edc85-7951-430a-8ccd-16687c2ec955"))
+    (property "Fabricante" "Bourns CAY16-2201F4LF"
+      (at 162.56 254 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (pin "1" (uuid "10a8052c-f3f4-4b5d-b39d-86d46ed8cf37"))
+    (pin "2" (uuid "54247cb9-3b51-4645-9085-0a7f12e5d836"))
+    (pin "3" (uuid "11529616-b37d-4dcc-b9dc-2dd0a834fcda"))
+    (pin "4" (uuid "76c400ad-bf18-4e3a-a25b-a5622f8c37f5"))
+    (pin "5" (uuid "246f8aaa-e7fb-4243-b607-b70a7bb64dbe"))
+    (pin "6" (uuid "16ce4323-b986-49a5-850b-9e5d201dcf04"))
+    (pin "7" (uuid "e9a5f1ed-1ff0-4f81-bf14-a46573751b66"))
+    (pin "8" (uuid "f2f61ec7-e9b1-4f14-b615-84f4e5d6400b"))
     (instances
       (project "alu"
-        (path "/6d567b0d-9575-4ecc-8b6a-07982e4a6477/080a0904-6b91-4096-ab8f-4cbc984d8191"
+        (path "/d701cd11-5b1a-4038-b153-85f70086a311/26c70977-96e9-4db8-8bef-7b7a47e692f2"
           (reference "RN13")
           (unit 1)))))
   (global_label "Y0"
@@ -5702,7 +5767,7 @@
     (effects
       (font (size 1.27 1.27))
       (justify right))
-    (uuid "52c19d1f-afff-467d-b44d-209859dd58a5")
+    (uuid "6c8706cd-c51a-46cc-a606-3f6f7f06fe5b")
     (property "Intersheetrefs" "${INTERSHEET_REFS}"
       (at 157.48 259.08 0)
       (effects
@@ -5715,7 +5780,7 @@
     (effects
       (font (size 1.27 1.27))
       (justify right))
-    (uuid "a6c531c7-2bee-41a6-95a7-3cdbe99c725a")
+    (uuid "a677adfa-b2a5-4d01-a217-7ce9f5975c09")
     (property "Intersheetrefs" "${INTERSHEET_REFS}"
       (at 160.02 259.08 0)
       (effects
@@ -5728,7 +5793,7 @@
     (effects
       (font (size 1.27 1.27))
       (justify right))
-    (uuid "59eef5a5-b2f9-44bc-8994-445968c3a337")
+    (uuid "46ad0111-9fc4-42d8-9f55-82a57947bf3b")
     (property "Intersheetrefs" "${INTERSHEET_REFS}"
       (at 162.56 259.08 0)
       (effects
@@ -5741,7 +5806,7 @@
     (effects
       (font (size 1.27 1.27))
       (justify right))
-    (uuid "8d3790bf-8971-4fd4-913d-8b94642705e5")
+    (uuid "1f1a21ca-482c-4bfb-a51b-3b31caddc45f")
     (property "Intersheetrefs" "${INTERSHEET_REFS}"
       (at 165.1 259.08 0)
       (effects
@@ -5753,28 +5818,28 @@
     (effects
       (font (size 1.27 1.27))
       (justify left))
-    (uuid "bbc7b006-01d5-4959-bd22-8ddaa32d5859"))
+    (uuid "8b2f6fc6-7f30-4283-b638-dcb33655f33d"))
   (label "LED_Y2"
     (at 162.56 248.92 90)
     (fields_autoplaced)
     (effects
       (font (size 1.27 1.27))
       (justify left))
-    (uuid "ccf1bb33-b8e5-4f17-bab1-dfb5942693c1"))
+    (uuid "44fbd10c-24b3-47f1-808b-cb78c8378359"))
   (label "LED_Y1"
     (at 160.02 248.92 90)
     (fields_autoplaced)
     (effects
       (font (size 1.27 1.27))
       (justify left))
-    (uuid "a4d17d12-2c77-49db-8038-36d79a300913"))
+    (uuid "6968493e-3c07-4bce-988b-cba327de78da"))
   (label "LED_Y0"
     (at 157.48 248.92 90)
     (fields_autoplaced)
     (effects
       (font (size 1.27 1.27))
       (justify left))
-    (uuid "c2b2f522-6990-47c1-ada0-f666d4d8cbbc"))
+    (uuid "167f63e4-9054-4604-9be9-b21f2811f46e"))
   (symbol
     (lib_id "Device:LED")
     (at 162.56 271.78 0)
@@ -5782,7 +5847,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "563bed6c-2786-4e3a-8406-85343bb42e21")
+    (uuid "1584144a-a829-45a9-94e1-20779877ca5d")
     (property "Reference" "D49"
       (at 162.56 269.78 0)
       (effects
@@ -5816,11 +5881,11 @@
       (at 162.56 267.28 0)
       (effects
         (font (size 1.8 1.8) bold)))
-    (pin "1" (uuid "0c826487-f1b6-423e-8a66-680128613a4b"))
-    (pin "2" (uuid "7adebd71-d647-48b7-936d-1817b132c562"))
+    (pin "1" (uuid "777b7de4-3c86-4e1f-b1b0-66a8b1845ffc"))
+    (pin "2" (uuid "f50118fd-172e-4927-843c-0ccdd950db5e"))
     (instances
       (project "alu"
-        (path "/6d567b0d-9575-4ecc-8b6a-07982e4a6477/080a0904-6b91-4096-ab8f-4cbc984d8191"
+        (path "/d701cd11-5b1a-4038-b153-85f70086a311/26c70977-96e9-4db8-8bef-7b7a47e692f2"
           (reference "D49")
           (unit 1)))))
   (symbol
@@ -5830,7 +5895,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "fc3892a6-79a0-4b06-bbe7-7c65fdabacac")
+    (uuid "87742461-d630-49ca-80e1-ec241c6cab1e")
     (property "Reference" "#PWR391"
       (at 158.75 269.78 0)
       (effects
@@ -5841,10 +5906,10 @@
       (effects
         (font (size 1.27 1.27))
         hide))
-    (pin "1" (uuid "564810d1-e019-47a8-b63c-4ffbef088a73"))
+    (pin "1" (uuid "7de1bef2-4804-488c-bd6a-9bf4150b9634"))
     (instances
       (project "alu"
-        (path "/6d567b0d-9575-4ecc-8b6a-07982e4a6477/080a0904-6b91-4096-ab8f-4cbc984d8191"
+        (path "/d701cd11-5b1a-4038-b153-85f70086a311/26c70977-96e9-4db8-8bef-7b7a47e692f2"
           (reference "#PWR391")
           (unit 1)))))
   (label "LED_Y0"
@@ -5853,7 +5918,7 @@
     (effects
       (font (size 1.27 1.27))
       (justify left))
-    (uuid "f10795b6-6c6e-4335-804a-ea48e19e6c61"))
+    (uuid "38564dd2-8ac4-42e3-ac4f-e097880ac438"))
   (symbol
     (lib_id "Device:LED")
     (at 162.56 289.56 0)
@@ -5861,7 +5926,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "48732f46-0e41-473f-80ab-4b79d01db213")
+    (uuid "1f94a0ee-5471-4267-b619-de55d5610969")
     (property "Reference" "D50"
       (at 162.56 287.56 0)
       (effects
@@ -5895,11 +5960,11 @@
       (at 162.56 285.06 0)
       (effects
         (font (size 1.8 1.8) bold)))
-    (pin "1" (uuid "4cdb5faf-a105-49a4-9abc-ceb6308d56eb"))
-    (pin "2" (uuid "4f9fec96-a597-4422-a502-3b61d839849c"))
+    (pin "1" (uuid "9ae94550-1c89-4853-8762-9f08c73b1dce"))
+    (pin "2" (uuid "f65bb515-4567-4253-89c7-2d4ac1ba7f19"))
     (instances
       (project "alu"
-        (path "/6d567b0d-9575-4ecc-8b6a-07982e4a6477/080a0904-6b91-4096-ab8f-4cbc984d8191"
+        (path "/d701cd11-5b1a-4038-b153-85f70086a311/26c70977-96e9-4db8-8bef-7b7a47e692f2"
           (reference "D50")
           (unit 1)))))
   (symbol
@@ -5909,7 +5974,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "3aca02a9-337c-4371-bac0-4b5a8764c1ac")
+    (uuid "c3729f2c-8b13-4acd-ae95-d97027036556")
     (property "Reference" "#PWR392"
       (at 158.75 287.56 0)
       (effects
@@ -5920,10 +5985,10 @@
       (effects
         (font (size 1.27 1.27))
         hide))
-    (pin "1" (uuid "07b8a962-3f03-4255-b0e7-f1593acd947b"))
+    (pin "1" (uuid "e887ac32-0ab1-4383-9e9b-57e4b6306d25"))
     (instances
       (project "alu"
-        (path "/6d567b0d-9575-4ecc-8b6a-07982e4a6477/080a0904-6b91-4096-ab8f-4cbc984d8191"
+        (path "/d701cd11-5b1a-4038-b153-85f70086a311/26c70977-96e9-4db8-8bef-7b7a47e692f2"
           (reference "#PWR392")
           (unit 1)))))
   (label "LED_Y1"
@@ -5932,7 +5997,7 @@
     (effects
       (font (size 1.27 1.27))
       (justify left))
-    (uuid "b56f43aa-0e2f-4c93-a6ba-783bff6c8f37"))
+    (uuid "84622fa8-e784-4a48-aa6c-10b70059f4c9"))
   (symbol
     (lib_id "Device:LED")
     (at 162.56 307.34 0)
@@ -5940,7 +6005,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "4f571755-b3ba-413f-85af-2a7fa4725c6b")
+    (uuid "a9d8db13-8b07-42d2-811d-c01a23b0d247")
     (property "Reference" "D51"
       (at 162.56 305.34 0)
       (effects
@@ -5974,11 +6039,11 @@
       (at 162.56 302.84 0)
       (effects
         (font (size 1.8 1.8) bold)))
-    (pin "1" (uuid "eaa5a2de-fd57-4c51-8560-31d2e91d7a19"))
-    (pin "2" (uuid "ee2266a6-b7de-4326-bc38-9b4eb02470e7"))
+    (pin "1" (uuid "cc9e41c6-b2ab-4913-ad6a-e240bf5935a5"))
+    (pin "2" (uuid "accabb07-3b5a-41d7-9712-6bf7b178023a"))
     (instances
       (project "alu"
-        (path "/6d567b0d-9575-4ecc-8b6a-07982e4a6477/080a0904-6b91-4096-ab8f-4cbc984d8191"
+        (path "/d701cd11-5b1a-4038-b153-85f70086a311/26c70977-96e9-4db8-8bef-7b7a47e692f2"
           (reference "D51")
           (unit 1)))))
   (symbol
@@ -5988,7 +6053,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "be1ea3e4-c17b-44ce-9750-7fb94772c6ba")
+    (uuid "9c78aa6e-3a71-4251-99a8-95084fd807a5")
     (property "Reference" "#PWR393"
       (at 158.75 305.34 0)
       (effects
@@ -5999,10 +6064,10 @@
       (effects
         (font (size 1.27 1.27))
         hide))
-    (pin "1" (uuid "1bab3528-6e30-4950-bb8a-f1273832b55e"))
+    (pin "1" (uuid "3baae0ce-f0ff-4a53-a95f-75d579f912e2"))
     (instances
       (project "alu"
-        (path "/6d567b0d-9575-4ecc-8b6a-07982e4a6477/080a0904-6b91-4096-ab8f-4cbc984d8191"
+        (path "/d701cd11-5b1a-4038-b153-85f70086a311/26c70977-96e9-4db8-8bef-7b7a47e692f2"
           (reference "#PWR393")
           (unit 1)))))
   (label "LED_Y2"
@@ -6011,7 +6076,7 @@
     (effects
       (font (size 1.27 1.27))
       (justify left))
-    (uuid "93c9f646-8e80-4567-962e-fa3df16996ba"))
+    (uuid "3879b69b-1579-4d18-a5d3-4e2b11e9a82e"))
   (symbol
     (lib_id "Device:LED")
     (at 203.2 40.64 0)
@@ -6019,7 +6084,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "43f93b1d-3322-479b-9c52-88c4b94ea104")
+    (uuid "84c0c644-c3b0-480b-aa9a-6d8613788499")
     (property "Reference" "D52"
       (at 203.2 38.64 0)
       (effects
@@ -6053,11 +6118,11 @@
       (at 203.2 36.14 0)
       (effects
         (font (size 1.8 1.8) bold)))
-    (pin "1" (uuid "d47bf1a3-3a16-41ed-85ce-b815310eb1cc"))
-    (pin "2" (uuid "b164fe87-9d85-4026-82fc-ce50cccecc6b"))
+    (pin "1" (uuid "4be26a23-48ef-4682-90a6-fd0e38c92859"))
+    (pin "2" (uuid "3136b2a8-e33d-476c-8cb6-6b85a79da748"))
     (instances
       (project "alu"
-        (path "/6d567b0d-9575-4ecc-8b6a-07982e4a6477/080a0904-6b91-4096-ab8f-4cbc984d8191"
+        (path "/d701cd11-5b1a-4038-b153-85f70086a311/26c70977-96e9-4db8-8bef-7b7a47e692f2"
           (reference "D52")
           (unit 1)))))
   (symbol
@@ -6067,7 +6132,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "9bb83998-13b1-4005-b27e-bb80f75a05f2")
+    (uuid "8f8cfee5-6b81-41b6-9575-0d17642ce2a9")
     (property "Reference" "#PWR394"
       (at 199.39 38.64 0)
       (effects
@@ -6078,10 +6143,10 @@
       (effects
         (font (size 1.27 1.27))
         hide))
-    (pin "1" (uuid "928c56b4-896f-44ca-8d5e-7a27ffed4c62"))
+    (pin "1" (uuid "d67ec8f5-9bd3-49a8-bf35-758fb1445706"))
     (instances
       (project "alu"
-        (path "/6d567b0d-9575-4ecc-8b6a-07982e4a6477/080a0904-6b91-4096-ab8f-4cbc984d8191"
+        (path "/d701cd11-5b1a-4038-b153-85f70086a311/26c70977-96e9-4db8-8bef-7b7a47e692f2"
           (reference "#PWR394")
           (unit 1)))))
   (label "LED_Y3"
@@ -6090,7 +6155,7 @@
     (effects
       (font (size 1.27 1.27))
       (justify left))
-    (uuid "17191be1-ee2a-41fd-aaed-fb68650cbe40"))
+    (uuid "d28ff699-82a6-4f6c-b323-2a803aaeaf75"))
   (symbol
     (lib_id "Device:R_Pack04")
     (at 203.2 58.42 0)
@@ -6098,7 +6163,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "4c43f66c-746a-40fe-870b-d768262b0afd")
+    (uuid "72e4cc19-2269-45e8-aee5-fbe4bb52f1ce")
     (property "Reference" "RN14"
       (at 203.2 56.42 0)
       (effects
@@ -6117,22 +6182,27 @@
       (effects
         (font (size 1.27 1.27))
         hide))
-    (property "Fabricante" "Uniroyal 4D03WGJ0222T5E"
+    (property "LCSC" "C1734175"
       (at 203.2 58.42 0)
       (effects
         (font (size 1.27 1.27))
         hide))
-    (pin "1" (uuid "22282e2b-fa02-4e4c-90e0-4759281a260f"))
-    (pin "2" (uuid "499fafde-89e3-4645-8dcc-871b9293adb5"))
-    (pin "3" (uuid "8b336240-c665-4e8e-a550-10dd93a343c9"))
-    (pin "4" (uuid "e1174da7-d5ca-4479-b2ad-75b58d3eb2ea"))
-    (pin "5" (uuid "eb0ee219-1090-4fb6-b0f0-df79ea67aaca"))
-    (pin "6" (uuid "b1b369d3-f2c8-449f-b8fc-cf642fcd5dca"))
-    (pin "7" (uuid "73f552e6-d82f-4f90-a704-f110004c0b75"))
-    (pin "8" (uuid "d4ddc13f-64bc-4f76-8c47-8997a684aa0c"))
+    (property "Fabricante" "Bourns CAY16-2201F4LF"
+      (at 203.2 58.42 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (pin "1" (uuid "7ec6e6ec-6208-43ce-8722-7503ddf3fb90"))
+    (pin "2" (uuid "5c4e8820-8d5c-41c8-8135-207a112c7510"))
+    (pin "3" (uuid "e8504d62-2357-4348-a288-6e271a49e365"))
+    (pin "4" (uuid "a56aa409-1a97-4ba1-ae8e-9ae93c59b90b"))
+    (pin "5" (uuid "98b0c2a9-5bd5-4773-86ad-d031362e9ccb"))
+    (pin "6" (uuid "26bfd73b-4ad4-4001-b825-a3bffd72262d"))
+    (pin "7" (uuid "c6a880af-6d64-4284-9e89-d704edf4a932"))
+    (pin "8" (uuid "fcbe373c-ff96-4a2f-8eac-dbd4aee3896f"))
     (instances
       (project "alu"
-        (path "/6d567b0d-9575-4ecc-8b6a-07982e4a6477/080a0904-6b91-4096-ab8f-4cbc984d8191"
+        (path "/d701cd11-5b1a-4038-b153-85f70086a311/26c70977-96e9-4db8-8bef-7b7a47e692f2"
           (reference "RN14")
           (unit 1)))))
   (global_label "Y4"
@@ -6142,7 +6212,7 @@
     (effects
       (font (size 1.27 1.27))
       (justify right))
-    (uuid "e9d1540b-102b-4864-afe6-8f58f913e064")
+    (uuid "4ae94ad4-d40e-4c7c-9c33-62a6b20585cc")
     (property "Intersheetrefs" "${INTERSHEET_REFS}"
       (at 198.12 63.5 0)
       (effects
@@ -6155,7 +6225,7 @@
     (effects
       (font (size 1.27 1.27))
       (justify right))
-    (uuid "527c8e04-be56-4ea4-8105-2b495b06f3a9")
+    (uuid "0f372e09-d762-4c3d-af17-a0acc30ed21e")
     (property "Intersheetrefs" "${INTERSHEET_REFS}"
       (at 200.66 63.5 0)
       (effects
@@ -6168,7 +6238,7 @@
     (effects
       (font (size 1.27 1.27))
       (justify right))
-    (uuid "f603f2f8-e589-485a-988b-6b70567949b8")
+    (uuid "db651076-800a-4904-9e85-1edf8a8e9f34")
     (property "Intersheetrefs" "${INTERSHEET_REFS}"
       (at 203.2 63.5 0)
       (effects
@@ -6181,7 +6251,7 @@
     (effects
       (font (size 1.27 1.27))
       (justify right))
-    (uuid "c90fbbfe-4724-4e76-83dd-a8b2fe7618ac")
+    (uuid "3ce86fd7-7f1b-447e-8627-1f35c444c1ce")
     (property "Intersheetrefs" "${INTERSHEET_REFS}"
       (at 205.74 63.5 0)
       (effects
@@ -6193,28 +6263,28 @@
     (effects
       (font (size 1.27 1.27))
       (justify left))
-    (uuid "970ead74-582f-4fc5-8041-99fe6df935b7"))
+    (uuid "356f745e-a225-46b5-936b-9b07a1c2288c"))
   (label "LED_Y6"
     (at 203.2 53.34 90)
     (fields_autoplaced)
     (effects
       (font (size 1.27 1.27))
       (justify left))
-    (uuid "6b6753fd-ba98-4cc9-9b85-adc60b0cf7bb"))
+    (uuid "709f8da8-317f-4f0e-94f8-e39a67c69e8b"))
   (label "LED_Y5"
     (at 200.66 53.34 90)
     (fields_autoplaced)
     (effects
       (font (size 1.27 1.27))
       (justify left))
-    (uuid "a19aeba3-f149-40d2-9a2c-b70f5a6bf2a3"))
+    (uuid "fec91be7-5499-4a55-baf6-150324e3f267"))
   (label "LED_Y4"
     (at 198.12 53.34 90)
     (fields_autoplaced)
     (effects
       (font (size 1.27 1.27))
       (justify left))
-    (uuid "b86ccb7f-48f8-4264-9aa6-26f9db0e714a"))
+    (uuid "047b2a44-7cf7-44ce-9155-58da247e25c1"))
   (symbol
     (lib_id "Device:LED")
     (at 203.2 76.2 0)
@@ -6222,7 +6292,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "55e40ac7-b46f-4c2b-9779-9de3c9534c5a")
+    (uuid "b98b2a22-2934-4021-96ca-9e278985f4c1")
     (property "Reference" "D53"
       (at 203.2 74.2 0)
       (effects
@@ -6256,11 +6326,11 @@
       (at 203.2 71.7 0)
       (effects
         (font (size 1.8 1.8) bold)))
-    (pin "1" (uuid "44894b39-a25d-4601-abbe-e736c60ec786"))
-    (pin "2" (uuid "3e3d9c26-1687-4ef7-9c4e-67c40dd95bf1"))
+    (pin "1" (uuid "5cd2376a-4e55-45f3-a31a-b59a174d1147"))
+    (pin "2" (uuid "f23ab868-d9b2-4286-8984-1f07b2f37692"))
     (instances
       (project "alu"
-        (path "/6d567b0d-9575-4ecc-8b6a-07982e4a6477/080a0904-6b91-4096-ab8f-4cbc984d8191"
+        (path "/d701cd11-5b1a-4038-b153-85f70086a311/26c70977-96e9-4db8-8bef-7b7a47e692f2"
           (reference "D53")
           (unit 1)))))
   (symbol
@@ -6270,7 +6340,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "9da13103-c379-406b-aee9-a763cda4e91d")
+    (uuid "cd91328b-4f71-4498-ac67-26661489c0a7")
     (property "Reference" "#PWR395"
       (at 199.39 74.2 0)
       (effects
@@ -6281,10 +6351,10 @@
       (effects
         (font (size 1.27 1.27))
         hide))
-    (pin "1" (uuid "3e24ed02-4415-4242-9dc5-84bd548e385d"))
+    (pin "1" (uuid "0d6f05bb-68d0-46c1-8d55-13355c05f18f"))
     (instances
       (project "alu"
-        (path "/6d567b0d-9575-4ecc-8b6a-07982e4a6477/080a0904-6b91-4096-ab8f-4cbc984d8191"
+        (path "/d701cd11-5b1a-4038-b153-85f70086a311/26c70977-96e9-4db8-8bef-7b7a47e692f2"
           (reference "#PWR395")
           (unit 1)))))
   (label "LED_Y4"
@@ -6293,7 +6363,7 @@
     (effects
       (font (size 1.27 1.27))
       (justify left))
-    (uuid "311ac643-02a0-4d0b-8f75-cb602faf2eb7"))
+    (uuid "0d664303-793c-46ed-9044-b549c6305e15"))
   (symbol
     (lib_id "Device:LED")
     (at 203.2 93.98 0)
@@ -6301,7 +6371,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "d8096400-e764-44e4-a778-5e3d469ddd6b")
+    (uuid "2c630e88-393c-434d-ae27-f4d6883cc4d3")
     (property "Reference" "D54"
       (at 203.2 91.98 0)
       (effects
@@ -6335,11 +6405,11 @@
       (at 203.2 89.48 0)
       (effects
         (font (size 1.8 1.8) bold)))
-    (pin "1" (uuid "d32cd855-7686-43f3-b9ef-29feb0ee7829"))
-    (pin "2" (uuid "c472642b-bbcd-4b7d-8be6-608b2602ea38"))
+    (pin "1" (uuid "5c66c8d5-d9b7-47e2-bd0c-aac97fab0a14"))
+    (pin "2" (uuid "de3ed8e2-6623-4c40-9df1-9fdaa9cb8428"))
     (instances
       (project "alu"
-        (path "/6d567b0d-9575-4ecc-8b6a-07982e4a6477/080a0904-6b91-4096-ab8f-4cbc984d8191"
+        (path "/d701cd11-5b1a-4038-b153-85f70086a311/26c70977-96e9-4db8-8bef-7b7a47e692f2"
           (reference "D54")
           (unit 1)))))
   (symbol
@@ -6349,7 +6419,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "990ec462-a5b7-4eee-aaa0-96d7dff08786")
+    (uuid "96b64c2b-93e2-406a-b0ed-4e2596be7c46")
     (property "Reference" "#PWR396"
       (at 199.39 91.98 0)
       (effects
@@ -6360,10 +6430,10 @@
       (effects
         (font (size 1.27 1.27))
         hide))
-    (pin "1" (uuid "c5fdfb5d-5846-4f67-a135-2477e7061ab0"))
+    (pin "1" (uuid "2b2e2551-ed5f-498b-84b9-b9f19caf021e"))
     (instances
       (project "alu"
-        (path "/6d567b0d-9575-4ecc-8b6a-07982e4a6477/080a0904-6b91-4096-ab8f-4cbc984d8191"
+        (path "/d701cd11-5b1a-4038-b153-85f70086a311/26c70977-96e9-4db8-8bef-7b7a47e692f2"
           (reference "#PWR396")
           (unit 1)))))
   (label "LED_Y5"
@@ -6372,7 +6442,7 @@
     (effects
       (font (size 1.27 1.27))
       (justify left))
-    (uuid "2ac1c763-9b28-46ae-accf-25ea4a0e4ef1"))
+    (uuid "8edd48ea-8194-415f-9625-d47ecd920c14"))
   (symbol
     (lib_id "Device:LED")
     (at 203.2 111.76 0)
@@ -6380,7 +6450,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "91df1b00-cbcd-49f9-877a-91c6e760e94d")
+    (uuid "2140a443-ffcc-44ce-b832-8553b7d088e4")
     (property "Reference" "D55"
       (at 203.2 109.76 0)
       (effects
@@ -6414,11 +6484,11 @@
       (at 203.2 107.26 0)
       (effects
         (font (size 1.8 1.8) bold)))
-    (pin "1" (uuid "d1a89b8c-8c89-4a73-b3e0-2421439a8747"))
-    (pin "2" (uuid "90439646-fb18-4e08-821a-343117f04c88"))
+    (pin "1" (uuid "7e6848df-3267-46fd-9171-089f25a0712a"))
+    (pin "2" (uuid "d645eaef-52bd-4f04-ab8d-05f16796aa91"))
     (instances
       (project "alu"
-        (path "/6d567b0d-9575-4ecc-8b6a-07982e4a6477/080a0904-6b91-4096-ab8f-4cbc984d8191"
+        (path "/d701cd11-5b1a-4038-b153-85f70086a311/26c70977-96e9-4db8-8bef-7b7a47e692f2"
           (reference "D55")
           (unit 1)))))
   (symbol
@@ -6428,7 +6498,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "e09f9893-e5e6-4bfc-be59-9aef1abac07c")
+    (uuid "e3a8672a-0636-4bbc-a4d7-ed473b29f868")
     (property "Reference" "#PWR397"
       (at 199.39 109.76 0)
       (effects
@@ -6439,10 +6509,10 @@
       (effects
         (font (size 1.27 1.27))
         hide))
-    (pin "1" (uuid "040c0d64-a79f-48c1-8cbd-9a6a2bff976c"))
+    (pin "1" (uuid "e23d4194-8381-4954-a075-655fa5e6080c"))
     (instances
       (project "alu"
-        (path "/6d567b0d-9575-4ecc-8b6a-07982e4a6477/080a0904-6b91-4096-ab8f-4cbc984d8191"
+        (path "/d701cd11-5b1a-4038-b153-85f70086a311/26c70977-96e9-4db8-8bef-7b7a47e692f2"
           (reference "#PWR397")
           (unit 1)))))
   (label "LED_Y6"
@@ -6451,7 +6521,7 @@
     (effects
       (font (size 1.27 1.27))
       (justify left))
-    (uuid "5dbab23e-0ba0-43d3-a1dc-7f8aa2b42654"))
+    (uuid "c205a547-fa7f-47de-998b-6f6f27c7f482"))
   (symbol
     (lib_id "Device:LED")
     (at 203.2 129.54 0)
@@ -6459,7 +6529,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "efaf11a9-3204-4e13-a67f-37e1c4be2a82")
+    (uuid "a1a3545a-aa35-4488-8080-022b9fdbf46f")
     (property "Reference" "D56"
       (at 203.2 127.54 0)
       (effects
@@ -6493,11 +6563,11 @@
       (at 203.2 125.04 0)
       (effects
         (font (size 1.8 1.8) bold)))
-    (pin "1" (uuid "9e23518e-66b7-457f-8db0-5ba469aeb357"))
-    (pin "2" (uuid "ebad67c8-3a2e-4fa7-b168-acec82f503a9"))
+    (pin "1" (uuid "db3b7f89-3c87-412a-982b-0dcf22907195"))
+    (pin "2" (uuid "4d28fa86-0114-433d-bcac-34cc140fd030"))
     (instances
       (project "alu"
-        (path "/6d567b0d-9575-4ecc-8b6a-07982e4a6477/080a0904-6b91-4096-ab8f-4cbc984d8191"
+        (path "/d701cd11-5b1a-4038-b153-85f70086a311/26c70977-96e9-4db8-8bef-7b7a47e692f2"
           (reference "D56")
           (unit 1)))))
   (symbol
@@ -6507,7 +6577,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "f59fca88-db22-419e-96bb-98406a6717d3")
+    (uuid "b6f7c364-67ef-432c-b668-26edb21bcfe8")
     (property "Reference" "#PWR398"
       (at 199.39 127.54 0)
       (effects
@@ -6518,10 +6588,10 @@
       (effects
         (font (size 1.27 1.27))
         hide))
-    (pin "1" (uuid "8a78638a-3dd7-4e49-83aa-4f8c4104d351"))
+    (pin "1" (uuid "fc13d476-dab9-4985-8dc3-5c64326b7de5"))
     (instances
       (project "alu"
-        (path "/6d567b0d-9575-4ecc-8b6a-07982e4a6477/080a0904-6b91-4096-ab8f-4cbc984d8191"
+        (path "/d701cd11-5b1a-4038-b153-85f70086a311/26c70977-96e9-4db8-8bef-7b7a47e692f2"
           (reference "#PWR398")
           (unit 1)))))
   (label "LED_Y7"
@@ -6530,7 +6600,7 @@
     (effects
       (font (size 1.27 1.27))
       (justify left))
-    (uuid "336c4668-47c3-43fa-861f-8f2908f1909b"))
+    (uuid "07ef8187-5bcf-4d9e-9516-ca3b5ebecc10"))
   (symbol
     (lib_id "Device:R_Pack04")
     (at 203.2 147.32 0)
@@ -6538,7 +6608,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "9818c321-cc4e-4341-9aab-2c86578213f7")
+    (uuid "a124a9d1-f486-42f3-904c-01fa0a8ea849")
     (property "Reference" "RN15"
       (at 203.2 145.32 0)
       (effects
@@ -6557,22 +6627,27 @@
       (effects
         (font (size 1.27 1.27))
         hide))
-    (property "Fabricante" "Uniroyal 4D03WGJ0222T5E"
+    (property "LCSC" "C1734175"
       (at 203.2 147.32 0)
       (effects
         (font (size 1.27 1.27))
         hide))
-    (pin "1" (uuid "49cf05a6-40d7-49fd-acb3-cb56b25eda2c"))
-    (pin "2" (uuid "8ce96d71-eea9-464c-b5fc-dd088992b868"))
-    (pin "3" (uuid "558540f3-1946-46c0-a290-a62388c4a494"))
-    (pin "4" (uuid "e24b4b3d-4eb1-4efb-a1ba-019b57f26d7f"))
-    (pin "5" (uuid "f95882b2-293c-4fbf-8f47-5b5838407ad1"))
-    (pin "6" (uuid "aa95662b-0aac-4cf4-a77f-bde7c36198cf"))
-    (pin "7" (uuid "fc1dd4aa-f4ca-44ae-864d-1a31cb0e6172"))
-    (pin "8" (uuid "6844adec-f4ff-4f16-a6be-d6833dcd3e23"))
+    (property "Fabricante" "Bourns CAY16-2201F4LF"
+      (at 203.2 147.32 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (pin "1" (uuid "cf23a74f-4100-4981-95d1-cab5c4ed135a"))
+    (pin "2" (uuid "1aceaae3-a53d-46cc-ac0e-95b5c8f18820"))
+    (pin "3" (uuid "6322b721-c783-4e0b-9569-5fea052c46dc"))
+    (pin "4" (uuid "456d43f4-e20c-4f7f-9d4e-75e8ed8f51b4"))
+    (pin "5" (uuid "36293581-24de-47e1-b401-b23322926e8d"))
+    (pin "6" (uuid "25740a83-ade6-47e8-bcce-3cdd92b4bea3"))
+    (pin "7" (uuid "b2580c17-8d3b-49cd-a878-660f2778aeba"))
+    (pin "8" (uuid "f79ec8ab-00d9-44bb-a040-438aabec4be2"))
     (instances
       (project "alu"
-        (path "/6d567b0d-9575-4ecc-8b6a-07982e4a6477/080a0904-6b91-4096-ab8f-4cbc984d8191"
+        (path "/d701cd11-5b1a-4038-b153-85f70086a311/26c70977-96e9-4db8-8bef-7b7a47e692f2"
           (reference "RN15")
           (unit 1)))))
   (global_label "Y8"
@@ -6582,7 +6657,7 @@
     (effects
       (font (size 1.27 1.27))
       (justify right))
-    (uuid "fc052c47-4742-4ae5-8717-67827ba22a1c")
+    (uuid "3ca22501-d925-4e08-94d4-e658a97e1508")
     (property "Intersheetrefs" "${INTERSHEET_REFS}"
       (at 198.12 152.4 0)
       (effects
@@ -6595,7 +6670,7 @@
     (effects
       (font (size 1.27 1.27))
       (justify right))
-    (uuid "9a23518e-6b34-49d8-8164-9b1acb0e9b77")
+    (uuid "6339dc23-f4fb-4d5a-8dd3-9c693b77b64b")
     (property "Intersheetrefs" "${INTERSHEET_REFS}"
       (at 200.66 152.4 0)
       (effects
@@ -6608,7 +6683,7 @@
     (effects
       (font (size 1.27 1.27))
       (justify right))
-    (uuid "cc904519-13b4-4a20-9a9b-27bde5be67fd")
+    (uuid "bc289d40-1cc0-43b1-8305-d54b6ec1f450")
     (property "Intersheetrefs" "${INTERSHEET_REFS}"
       (at 203.2 152.4 0)
       (effects
@@ -6621,7 +6696,7 @@
     (effects
       (font (size 1.27 1.27))
       (justify right))
-    (uuid "d0a90213-5957-43a0-932f-880a07b734ab")
+    (uuid "e994c497-5eda-4a38-8836-78fce0b028f1")
     (property "Intersheetrefs" "${INTERSHEET_REFS}"
       (at 205.74 152.4 0)
       (effects
@@ -6633,28 +6708,28 @@
     (effects
       (font (size 1.27 1.27))
       (justify left))
-    (uuid "81c01ca0-9c3e-4097-9ba2-b2212bdb0bd6"))
+    (uuid "145dc0d1-0a28-41d2-9676-a1b5ec59c10d"))
   (label "LED_Y10"
     (at 203.2 142.24 90)
     (fields_autoplaced)
     (effects
       (font (size 1.27 1.27))
       (justify left))
-    (uuid "1b68888d-7f6f-4999-be62-cb0e55332efa"))
+    (uuid "35355007-61cf-483f-b5c2-b6e7601ffc94"))
   (label "LED_Y9"
     (at 200.66 142.24 90)
     (fields_autoplaced)
     (effects
       (font (size 1.27 1.27))
       (justify left))
-    (uuid "f0d21ead-9bba-4a37-95af-544fb0683cbd"))
+    (uuid "37375068-bbe7-4bb8-97e1-4a9f145ea1bf"))
   (label "LED_Y8"
     (at 198.12 142.24 90)
     (fields_autoplaced)
     (effects
       (font (size 1.27 1.27))
       (justify left))
-    (uuid "24dd86d7-7666-4067-9de9-649a9c0cf71f"))
+    (uuid "b7e0281e-5252-43cf-aff1-3e5a8ffd7f35"))
   (symbol
     (lib_id "Device:LED")
     (at 203.2 165.1 0)
@@ -6662,7 +6737,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "5099c180-7fd3-4662-8dfe-d6c67d9366cb")
+    (uuid "c5782074-47f0-4fbd-ba91-e93d6a3fbf24")
     (property "Reference" "D57"
       (at 203.2 163.1 0)
       (effects
@@ -6696,11 +6771,11 @@
       (at 203.2 160.6 0)
       (effects
         (font (size 1.8 1.8) bold)))
-    (pin "1" (uuid "b0b17c2a-052b-483d-a7ba-7ee7c4556e97"))
-    (pin "2" (uuid "25d451b2-0f4e-4323-8712-e2179311bda5"))
+    (pin "1" (uuid "1646a5f1-98d8-4214-a0ff-42d66eb38692"))
+    (pin "2" (uuid "efd9ac8b-c160-493b-96ff-489444a68457"))
     (instances
       (project "alu"
-        (path "/6d567b0d-9575-4ecc-8b6a-07982e4a6477/080a0904-6b91-4096-ab8f-4cbc984d8191"
+        (path "/d701cd11-5b1a-4038-b153-85f70086a311/26c70977-96e9-4db8-8bef-7b7a47e692f2"
           (reference "D57")
           (unit 1)))))
   (symbol
@@ -6710,7 +6785,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "e06e2eaa-2e87-43bb-85a0-b41c7fa22032")
+    (uuid "778fa07f-3c81-456b-bb16-f6fabbcbc4e3")
     (property "Reference" "#PWR399"
       (at 199.39 163.1 0)
       (effects
@@ -6721,10 +6796,10 @@
       (effects
         (font (size 1.27 1.27))
         hide))
-    (pin "1" (uuid "80bf7eb4-b7db-49ac-a20b-612be68597fa"))
+    (pin "1" (uuid "7a32af2c-2e21-4dbb-af8b-c7806178cbda"))
     (instances
       (project "alu"
-        (path "/6d567b0d-9575-4ecc-8b6a-07982e4a6477/080a0904-6b91-4096-ab8f-4cbc984d8191"
+        (path "/d701cd11-5b1a-4038-b153-85f70086a311/26c70977-96e9-4db8-8bef-7b7a47e692f2"
           (reference "#PWR399")
           (unit 1)))))
   (label "LED_Y8"
@@ -6733,7 +6808,7 @@
     (effects
       (font (size 1.27 1.27))
       (justify left))
-    (uuid "a4b979d0-7daf-4310-b348-1426e75b517a"))
+    (uuid "f5a0be24-1e2b-4689-91bc-c870e86cb7e0"))
   (symbol
     (lib_id "Device:LED")
     (at 203.2 182.88 0)
@@ -6741,7 +6816,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "13b2ce11-4a1a-49c3-88dc-31a32ea2f65c")
+    (uuid "55e32e69-0196-47f6-8da1-139fe14f2449")
     (property "Reference" "D58"
       (at 203.2 180.88 0)
       (effects
@@ -6775,11 +6850,11 @@
       (at 203.2 178.38 0)
       (effects
         (font (size 1.8 1.8) bold)))
-    (pin "1" (uuid "2c87b4ca-e8b3-450f-a4ef-c591c8779a41"))
-    (pin "2" (uuid "52eb0688-b23d-4e6a-a848-d078ef02ec8d"))
+    (pin "1" (uuid "b5163e43-54bf-42e6-a526-54d97aa69f9d"))
+    (pin "2" (uuid "5fc9b81b-7763-4f3a-bee6-e1f2b1b946e2"))
     (instances
       (project "alu"
-        (path "/6d567b0d-9575-4ecc-8b6a-07982e4a6477/080a0904-6b91-4096-ab8f-4cbc984d8191"
+        (path "/d701cd11-5b1a-4038-b153-85f70086a311/26c70977-96e9-4db8-8bef-7b7a47e692f2"
           (reference "D58")
           (unit 1)))))
   (symbol
@@ -6789,7 +6864,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "74e81b90-18bb-4c8b-bad7-664687e8cbea")
+    (uuid "e2a205d4-50e9-412f-be2f-d29d8e91a8f8")
     (property "Reference" "#PWR400"
       (at 199.39 180.88 0)
       (effects
@@ -6800,10 +6875,10 @@
       (effects
         (font (size 1.27 1.27))
         hide))
-    (pin "1" (uuid "25fe1fc7-ef37-49a9-a58a-d6ef68e0a407"))
+    (pin "1" (uuid "d7f321f0-b2b5-4b60-a3a4-66427acafb3b"))
     (instances
       (project "alu"
-        (path "/6d567b0d-9575-4ecc-8b6a-07982e4a6477/080a0904-6b91-4096-ab8f-4cbc984d8191"
+        (path "/d701cd11-5b1a-4038-b153-85f70086a311/26c70977-96e9-4db8-8bef-7b7a47e692f2"
           (reference "#PWR400")
           (unit 1)))))
   (label "LED_Y9"
@@ -6812,7 +6887,7 @@
     (effects
       (font (size 1.27 1.27))
       (justify left))
-    (uuid "e0b9f21a-2eb0-462a-bb18-c02230e3b6c3"))
+    (uuid "c2c1d33f-e309-4d2b-b88d-ed79ba58952b"))
   (symbol
     (lib_id "Device:LED")
     (at 203.2 200.66 0)
@@ -6820,7 +6895,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "5ae977e9-7cc2-4d30-9d3f-74fd9d28ebe1")
+    (uuid "8aa64454-d86e-48cb-b83c-237beefa2f28")
     (property "Reference" "D59"
       (at 203.2 198.66 0)
       (effects
@@ -6854,11 +6929,11 @@
       (at 203.2 196.16 0)
       (effects
         (font (size 1.8 1.8) bold)))
-    (pin "1" (uuid "3a4140e3-1421-4da5-8bf1-f46aecbe7cff"))
-    (pin "2" (uuid "0c561b09-3811-4437-82bf-26c7894799aa"))
+    (pin "1" (uuid "04feff9f-6fd4-413a-8951-f66e1302bccb"))
+    (pin "2" (uuid "406027bd-0c2e-4e5c-8b4f-6de68cf4c6d4"))
     (instances
       (project "alu"
-        (path "/6d567b0d-9575-4ecc-8b6a-07982e4a6477/080a0904-6b91-4096-ab8f-4cbc984d8191"
+        (path "/d701cd11-5b1a-4038-b153-85f70086a311/26c70977-96e9-4db8-8bef-7b7a47e692f2"
           (reference "D59")
           (unit 1)))))
   (symbol
@@ -6868,7 +6943,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "7692484d-9327-44a4-b446-37402220f02c")
+    (uuid "40c17c44-fb6f-49dd-9dc5-3865e978a71c")
     (property "Reference" "#PWR401"
       (at 199.39 198.66 0)
       (effects
@@ -6879,10 +6954,10 @@
       (effects
         (font (size 1.27 1.27))
         hide))
-    (pin "1" (uuid "b45bf4c5-b71f-4dc6-869d-d7ce91719b2b"))
+    (pin "1" (uuid "876bf534-2721-47fc-b9a9-e06e535b12ba"))
     (instances
       (project "alu"
-        (path "/6d567b0d-9575-4ecc-8b6a-07982e4a6477/080a0904-6b91-4096-ab8f-4cbc984d8191"
+        (path "/d701cd11-5b1a-4038-b153-85f70086a311/26c70977-96e9-4db8-8bef-7b7a47e692f2"
           (reference "#PWR401")
           (unit 1)))))
   (label "LED_Y10"
@@ -6891,7 +6966,7 @@
     (effects
       (font (size 1.27 1.27))
       (justify left))
-    (uuid "a0aed0fa-81d3-4eac-bea5-d85ff2827fe8"))
+    (uuid "3ecc30de-8e59-41cd-bf29-46a3dfa957bd"))
   (symbol
     (lib_id "Device:LED")
     (at 203.2 218.44 0)
@@ -6899,7 +6974,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "99c16b10-be49-4fb8-8ea7-0c70ed83e006")
+    (uuid "8c6c4a62-2a3d-41cd-b901-6cc5411be8d7")
     (property "Reference" "D60"
       (at 203.2 216.44 0)
       (effects
@@ -6933,11 +7008,11 @@
       (at 203.2 213.94 0)
       (effects
         (font (size 1.8 1.8) bold)))
-    (pin "1" (uuid "8644c6eb-fb27-42b8-a099-bef6fcfc6d5d"))
-    (pin "2" (uuid "80d3f557-c29d-4566-9b6e-c4853b588d9c"))
+    (pin "1" (uuid "602a47e3-3538-4b15-950b-e778fcdddde2"))
+    (pin "2" (uuid "8126f33b-e619-4053-addf-df34c2b609e6"))
     (instances
       (project "alu"
-        (path "/6d567b0d-9575-4ecc-8b6a-07982e4a6477/080a0904-6b91-4096-ab8f-4cbc984d8191"
+        (path "/d701cd11-5b1a-4038-b153-85f70086a311/26c70977-96e9-4db8-8bef-7b7a47e692f2"
           (reference "D60")
           (unit 1)))))
   (symbol
@@ -6947,7 +7022,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "6ad4421a-992d-4639-8b2c-3a981429ce1f")
+    (uuid "e6da7f81-1ac6-4475-87e2-fddc7955d613")
     (property "Reference" "#PWR402"
       (at 199.39 216.44 0)
       (effects
@@ -6958,10 +7033,10 @@
       (effects
         (font (size 1.27 1.27))
         hide))
-    (pin "1" (uuid "28e5e450-1e98-4232-bc5f-a4f3ad9703cb"))
+    (pin "1" (uuid "9b8119b3-0c8a-4340-8d17-c745bda1a3a3"))
     (instances
       (project "alu"
-        (path "/6d567b0d-9575-4ecc-8b6a-07982e4a6477/080a0904-6b91-4096-ab8f-4cbc984d8191"
+        (path "/d701cd11-5b1a-4038-b153-85f70086a311/26c70977-96e9-4db8-8bef-7b7a47e692f2"
           (reference "#PWR402")
           (unit 1)))))
   (label "LED_Y11"
@@ -6970,7 +7045,7 @@
     (effects
       (font (size 1.27 1.27))
       (justify left))
-    (uuid "49b6688c-7717-4b09-bb76-de2dd529d057"))
+    (uuid "93b0d35b-6a95-46d1-be3f-f8289a1a6e64"))
   (symbol
     (lib_id "Device:R_Pack04")
     (at 203.2 236.22 0)
@@ -6978,7 +7053,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "8060a472-5690-46c4-853b-e0c6e0ddf24b")
+    (uuid "48ae347b-708a-4a04-a9db-12d69bb747dd")
     (property "Reference" "RN16"
       (at 203.2 234.22 0)
       (effects
@@ -6997,22 +7072,27 @@
       (effects
         (font (size 1.27 1.27))
         hide))
-    (property "Fabricante" "Uniroyal 4D03WGJ0222T5E"
+    (property "LCSC" "C1734175"
       (at 203.2 236.22 0)
       (effects
         (font (size 1.27 1.27))
         hide))
-    (pin "1" (uuid "5ab6c29a-27d5-457b-a509-aef68ce3d753"))
-    (pin "2" (uuid "b19c14a1-e516-402e-a26b-31a824048b74"))
-    (pin "3" (uuid "9a63e2b8-4c34-4f75-8b83-5e873f13108d"))
-    (pin "4" (uuid "845c653a-68e0-4b6c-abc2-997b925027df"))
-    (pin "5" (uuid "b8c37214-c85c-49cf-8ffb-d5cb818b2808"))
-    (pin "6" (uuid "1b41c563-2217-498c-951c-4bbc6ed1e54a"))
-    (pin "7" (uuid "a070e4c2-7be8-4cb0-8f3e-96da2871c359"))
-    (pin "8" (uuid "2034cb70-863b-4bf0-808b-1e8bc7a97ee7"))
+    (property "Fabricante" "Bourns CAY16-2201F4LF"
+      (at 203.2 236.22 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (pin "1" (uuid "cd9bb95a-20bb-49bb-8f87-975e5a0e1b86"))
+    (pin "2" (uuid "ed5c09ab-0b19-4c5d-abdb-7a8c84f39dc8"))
+    (pin "3" (uuid "a6966b81-a0d0-4307-8c4a-cf402ee578b5"))
+    (pin "4" (uuid "790a0bbd-8b94-4283-9e8f-dfd9a63493b2"))
+    (pin "5" (uuid "7b8c8086-910f-4b39-b5c5-d1cb11926e9f"))
+    (pin "6" (uuid "19f82040-fe0c-41b7-ae9f-24a3df0cdb02"))
+    (pin "7" (uuid "3c4dd1b6-13fa-4900-a381-5a15daa7c938"))
+    (pin "8" (uuid "1fb3c832-2e85-4846-862b-8f0c70fdc0a3"))
     (instances
       (project "alu"
-        (path "/6d567b0d-9575-4ecc-8b6a-07982e4a6477/080a0904-6b91-4096-ab8f-4cbc984d8191"
+        (path "/d701cd11-5b1a-4038-b153-85f70086a311/26c70977-96e9-4db8-8bef-7b7a47e692f2"
           (reference "RN16")
           (unit 1)))))
   (global_label "Y12"
@@ -7022,7 +7102,7 @@
     (effects
       (font (size 1.27 1.27))
       (justify right))
-    (uuid "47af84c2-2bd3-4606-bd90-5113b40009e3")
+    (uuid "efa9fa69-30bc-42e8-8b4d-b857f9064dc2")
     (property "Intersheetrefs" "${INTERSHEET_REFS}"
       (at 198.12 241.3 0)
       (effects
@@ -7035,7 +7115,7 @@
     (effects
       (font (size 1.27 1.27))
       (justify right))
-    (uuid "011d87d4-4fc9-4421-a34b-2e690b22c165")
+    (uuid "7255f86f-a001-473d-81e6-07934fd34226")
     (property "Intersheetrefs" "${INTERSHEET_REFS}"
       (at 200.66 241.3 0)
       (effects
@@ -7048,7 +7128,7 @@
     (effects
       (font (size 1.27 1.27))
       (justify right))
-    (uuid "07d8315a-1149-43f6-85d6-d708ecf5bce4")
+    (uuid "c473a40d-e5e9-4dec-ba5f-ddb44c8c8669")
     (property "Intersheetrefs" "${INTERSHEET_REFS}"
       (at 203.2 241.3 0)
       (effects
@@ -7061,7 +7141,7 @@
     (effects
       (font (size 1.27 1.27))
       (justify right))
-    (uuid "c94909e1-767b-4198-8e0e-61b9dd92233e")
+    (uuid "664e0f01-078d-48c5-8dd9-54f6a52b4920")
     (property "Intersheetrefs" "${INTERSHEET_REFS}"
       (at 205.74 241.3 0)
       (effects
@@ -7073,28 +7153,28 @@
     (effects
       (font (size 1.27 1.27))
       (justify left))
-    (uuid "8d8bf1fa-28d0-4ffa-9520-63556c2be779"))
+    (uuid "fcbe128a-02b0-4bf0-95e8-2974a1f8869b"))
   (label "LED_Y14"
     (at 203.2 231.14 90)
     (fields_autoplaced)
     (effects
       (font (size 1.27 1.27))
       (justify left))
-    (uuid "83f6e524-5d00-4c7b-9ed8-0f8e210fb31b"))
+    (uuid "df06f2bf-ac1f-4e72-8a6d-5a0c8d55dfa4"))
   (label "LED_Y13"
     (at 200.66 231.14 90)
     (fields_autoplaced)
     (effects
       (font (size 1.27 1.27))
       (justify left))
-    (uuid "ba47da4b-0c8b-44c7-bd8c-439463e85e41"))
+    (uuid "3b2823a3-d4d4-4db6-b992-a4afad7bfa9a"))
   (label "LED_Y12"
     (at 198.12 231.14 90)
     (fields_autoplaced)
     (effects
       (font (size 1.27 1.27))
       (justify left))
-    (uuid "17e730de-eb03-4230-8432-7c1b4832c29c"))
+    (uuid "fab23680-2bce-4faf-b0c0-673eab922b37"))
   (symbol
     (lib_id "Device:LED")
     (at 203.2 254 0)
@@ -7102,7 +7182,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "4c1c72ab-6f79-4616-a7b5-a208b08feb70")
+    (uuid "20c7656e-e2c2-4d88-8968-bd545a34dd9e")
     (property "Reference" "D61"
       (at 203.2 252 0)
       (effects
@@ -7136,11 +7216,11 @@
       (at 203.2 249.5 0)
       (effects
         (font (size 1.8 1.8) bold)))
-    (pin "1" (uuid "62e90217-8f51-49db-a43f-e8dc9a2e7d9a"))
-    (pin "2" (uuid "2b23a941-9244-4f5b-bb13-65ea28903967"))
+    (pin "1" (uuid "a85e4ebc-3022-4ef5-8e67-e74eddb04239"))
+    (pin "2" (uuid "388c1e8c-f1e3-478d-a9a6-15a98c1de873"))
     (instances
       (project "alu"
-        (path "/6d567b0d-9575-4ecc-8b6a-07982e4a6477/080a0904-6b91-4096-ab8f-4cbc984d8191"
+        (path "/d701cd11-5b1a-4038-b153-85f70086a311/26c70977-96e9-4db8-8bef-7b7a47e692f2"
           (reference "D61")
           (unit 1)))))
   (symbol
@@ -7150,7 +7230,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "51d67819-7dbb-4b21-a4c7-1d94c54a399f")
+    (uuid "1507b0e7-55d8-4baa-b275-d70e6a8eac3a")
     (property "Reference" "#PWR403"
       (at 199.39 252 0)
       (effects
@@ -7161,10 +7241,10 @@
       (effects
         (font (size 1.27 1.27))
         hide))
-    (pin "1" (uuid "8a7015b5-6e7f-4cdc-8ab6-f4ae1859fad0"))
+    (pin "1" (uuid "e68b6dc1-0008-4657-9da1-4d3806e4cb6c"))
     (instances
       (project "alu"
-        (path "/6d567b0d-9575-4ecc-8b6a-07982e4a6477/080a0904-6b91-4096-ab8f-4cbc984d8191"
+        (path "/d701cd11-5b1a-4038-b153-85f70086a311/26c70977-96e9-4db8-8bef-7b7a47e692f2"
           (reference "#PWR403")
           (unit 1)))))
   (label "LED_Y12"
@@ -7173,7 +7253,7 @@
     (effects
       (font (size 1.27 1.27))
       (justify left))
-    (uuid "99fa455d-7b07-4308-85b7-8a9931998f73"))
+    (uuid "ba426d29-2e9a-4f34-bdab-d86df03fa3d2"))
   (symbol
     (lib_id "Device:LED")
     (at 203.2 271.78 0)
@@ -7181,7 +7261,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "a54d65f8-b333-43f5-a6ee-83625a93dd4d")
+    (uuid "1b9318a4-6ad0-40bb-856f-ce24b54464e9")
     (property "Reference" "D62"
       (at 203.2 269.78 0)
       (effects
@@ -7215,11 +7295,11 @@
       (at 203.2 267.28 0)
       (effects
         (font (size 1.8 1.8) bold)))
-    (pin "1" (uuid "85a7a525-f15d-469c-ae78-f61f100c2059"))
-    (pin "2" (uuid "d2213b02-5c45-4402-8bff-c878eaed6124"))
+    (pin "1" (uuid "e0efe19d-1b33-41a3-a09a-e13b646cc944"))
+    (pin "2" (uuid "93ced3b2-2c36-4a53-87b1-240cf444f8d3"))
     (instances
       (project "alu"
-        (path "/6d567b0d-9575-4ecc-8b6a-07982e4a6477/080a0904-6b91-4096-ab8f-4cbc984d8191"
+        (path "/d701cd11-5b1a-4038-b153-85f70086a311/26c70977-96e9-4db8-8bef-7b7a47e692f2"
           (reference "D62")
           (unit 1)))))
   (symbol
@@ -7229,7 +7309,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "428bf519-36f6-4637-be21-385388f5509a")
+    (uuid "dd041782-ba84-4fd8-b714-557e72dfcbb8")
     (property "Reference" "#PWR404"
       (at 199.39 269.78 0)
       (effects
@@ -7240,10 +7320,10 @@
       (effects
         (font (size 1.27 1.27))
         hide))
-    (pin "1" (uuid "40eaef42-f692-46a8-a08c-fd005cca911c"))
+    (pin "1" (uuid "67777a28-962b-43a0-bce0-eb92327fdae0"))
     (instances
       (project "alu"
-        (path "/6d567b0d-9575-4ecc-8b6a-07982e4a6477/080a0904-6b91-4096-ab8f-4cbc984d8191"
+        (path "/d701cd11-5b1a-4038-b153-85f70086a311/26c70977-96e9-4db8-8bef-7b7a47e692f2"
           (reference "#PWR404")
           (unit 1)))))
   (label "LED_Y13"
@@ -7252,7 +7332,7 @@
     (effects
       (font (size 1.27 1.27))
       (justify left))
-    (uuid "6befbdae-a7eb-4ab8-b4b5-8676f098d7a3"))
+    (uuid "6664da2b-27ff-4669-bf90-7553928e4162"))
   (symbol
     (lib_id "Device:LED")
     (at 203.2 289.56 0)
@@ -7260,7 +7340,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "af9335e0-5f87-4376-bc0f-2a03d64cbd59")
+    (uuid "54bd3512-9cb9-4b11-85ce-bee44d6a99e5")
     (property "Reference" "D63"
       (at 203.2 287.56 0)
       (effects
@@ -7294,11 +7374,11 @@
       (at 203.2 285.06 0)
       (effects
         (font (size 1.8 1.8) bold)))
-    (pin "1" (uuid "e81f6010-139d-490c-a739-eb7facb94334"))
-    (pin "2" (uuid "4372df93-60fb-4bf3-9bf8-a090d374dcad"))
+    (pin "1" (uuid "2de48750-50d3-4dde-91b5-8d234ce8184f"))
+    (pin "2" (uuid "46961d03-bc0f-486a-888c-6658cb7d9da9"))
     (instances
       (project "alu"
-        (path "/6d567b0d-9575-4ecc-8b6a-07982e4a6477/080a0904-6b91-4096-ab8f-4cbc984d8191"
+        (path "/d701cd11-5b1a-4038-b153-85f70086a311/26c70977-96e9-4db8-8bef-7b7a47e692f2"
           (reference "D63")
           (unit 1)))))
   (symbol
@@ -7308,7 +7388,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "dbb82987-b278-4eff-850c-6a6ab1fb3267")
+    (uuid "0d1f3223-2390-494f-b324-e18f93ed43af")
     (property "Reference" "#PWR405"
       (at 199.39 287.56 0)
       (effects
@@ -7319,10 +7399,10 @@
       (effects
         (font (size 1.27 1.27))
         hide))
-    (pin "1" (uuid "28a4f08f-b6f6-48a6-9804-b222326a5d18"))
+    (pin "1" (uuid "c8bfba2e-c41d-41a0-9dd4-3d6ce9e3f804"))
     (instances
       (project "alu"
-        (path "/6d567b0d-9575-4ecc-8b6a-07982e4a6477/080a0904-6b91-4096-ab8f-4cbc984d8191"
+        (path "/d701cd11-5b1a-4038-b153-85f70086a311/26c70977-96e9-4db8-8bef-7b7a47e692f2"
           (reference "#PWR405")
           (unit 1)))))
   (label "LED_Y14"
@@ -7331,7 +7411,7 @@
     (effects
       (font (size 1.27 1.27))
       (justify left))
-    (uuid "9b856bef-c8ca-460b-bc19-a5ba6591d4e1"))
+    (uuid "bb875d5e-2d1e-44a7-8fd9-33adb40e9bf8"))
   (symbol
     (lib_id "Device:LED")
     (at 203.2 307.34 0)
@@ -7339,7 +7419,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "f65918dd-03e0-4720-9a84-030dc076ea43")
+    (uuid "45807d50-a233-4866-ab3f-97a26f431ff7")
     (property "Reference" "D64"
       (at 203.2 305.34 0)
       (effects
@@ -7373,11 +7453,11 @@
       (at 203.2 302.84 0)
       (effects
         (font (size 1.8 1.8) bold)))
-    (pin "1" (uuid "d7402fc8-40d5-4caa-a6ca-22ab912b9965"))
-    (pin "2" (uuid "f312b4e3-4254-490b-841f-25391aa42748"))
+    (pin "1" (uuid "fdafe1ba-fa9f-4a54-8ede-5a416b766c83"))
+    (pin "2" (uuid "26d354e2-77b8-4cad-b281-ee24725cd851"))
     (instances
       (project "alu"
-        (path "/6d567b0d-9575-4ecc-8b6a-07982e4a6477/080a0904-6b91-4096-ab8f-4cbc984d8191"
+        (path "/d701cd11-5b1a-4038-b153-85f70086a311/26c70977-96e9-4db8-8bef-7b7a47e692f2"
           (reference "D64")
           (unit 1)))))
   (symbol
@@ -7387,7 +7467,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "1a85adc2-091e-4706-a3e4-495f93dcc1ef")
+    (uuid "79dc7508-e3d1-472c-a876-d103abf6c363")
     (property "Reference" "#PWR406"
       (at 199.39 305.34 0)
       (effects
@@ -7398,10 +7478,10 @@
       (effects
         (font (size 1.27 1.27))
         hide))
-    (pin "1" (uuid "1bd4e6d0-8e72-4cf3-98f5-09b63616adbe"))
+    (pin "1" (uuid "1eb36964-b10a-4f9d-9b1e-fe05b940e618"))
     (instances
       (project "alu"
-        (path "/6d567b0d-9575-4ecc-8b6a-07982e4a6477/080a0904-6b91-4096-ab8f-4cbc984d8191"
+        (path "/d701cd11-5b1a-4038-b153-85f70086a311/26c70977-96e9-4db8-8bef-7b7a47e692f2"
           (reference "#PWR406")
           (unit 1)))))
   (label "LED_Y15"
@@ -7410,4 +7490,4 @@
     (effects
       (font (size 1.27 1.27))
       (justify left))
-    (uuid "6f50da7f-95b6-4584-8708-461406b34aa7")))
+    (uuid "4eb7e9ea-02b6-4c44-9614-f2d7aa694303")))
