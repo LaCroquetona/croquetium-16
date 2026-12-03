@@ -1,3 +1,10 @@
 __pycache__/
 *.pyc
 benchmarks.json
+
+# KiCad: archivos de sesión y copias automáticas
+*.kicad_prl
+*.lck
+*-backups/
+.history/
+fp-info-cache
