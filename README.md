@@ -455,6 +455,17 @@ Cuatro rebanadas en fila (`nucleo_chips.dig`). Entre ellas solo pasan tres cable
 
 **Pruebas.** Además del test de cada archivo, la ALU entera pasa 6000 ciclos al azar sacados del emulador y el núcleo 24 576 filas con las 32 operaciones. Para ver que los tests pillan fallos se estropearon chips a propósito (un 86 por un 32, el 02 por un 32, el 27 por un 11, un bit de la ROM, el segundo 688 siempre habilitado): siempre fallan. Con `~Z`, la CPU de `logica/` sigue pasando todos sus programas. Lo que no miran son tiempos ni electricidad; eso se mide en la placa.
 
+### La placa en KiCad
+
+En `placas/alu/` está el proyecto de KiCad de la ALU con LEDs: el esquema en varias hojas (conectores, control, una por cada rebanada de 4 bits, extremos, flag Z y LEDs) y la placa de 4 capas con las piezas colocadas por grupos, sin enrutar. Las conexiones salen de las mismas que `alu_chips.dig`.
+
+Lleva un chip más que en Digital: un **74HCT541** entre la ROM y las 8 señales. La ROM saca niveles TTL (un 1 puede ser solo 2,4 V) y un PicoROM saca 3,3 V, pero los 74HC necesitan unos 3,5 V para leer un 1. El 541 lee niveles TTL y saca 5 V; además mueve los LEDs de esas señales.
+
+- 64 LEDs con 2,2 kΩ: RES en rojo; Z, N y P en verde; las 8 señales de la ROM, mitad y cin en amarillo; carry, rotar y encadenar en azul; X e Y en blanco.
+- Conectores por grupos, por debajo de la placa: X a la izquierda, Y a la derecha, RES + carry + ~Z abajo, control y alimentación arriba. Las entradas llevan pull-downs de 10 kΩ para que no floten sin la placa de pruebas.
+- Un condensador de 100 nF por chip y dos de 10 µF en la entrada; planos de GND y VCC en las capas de dentro.
+- Cada pieza lleva su número de LCSC para montarla en JLC.
+
 ## La palabra de control
 
 Son 34 bits que salen del decodificador y van a todos los bloques:

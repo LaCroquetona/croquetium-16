@@ -1,0 +1,3 @@
+(sym_lib_table
+  (lib (name "croquetium")(type "KiCad")(uri "${KIPRJMOD}/croquetium.kicad_sym")(options "")(descr "Chips de la ALU con su patillaje"))
+)
