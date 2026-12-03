@@ -289,7 +289,7 @@ Sale a unas 35 instrucciones por vuelta (la primera versión iba a 45 y tardaba 
 La carpeta `circuitos/` tiene la CPU dibujada en [Digital](https://github.com/hneemann/Digital), un simulador de lógica gratuito hecho en Java. Está partida en dos:
 
 - `circuitos/logica/`: la CPU entera con componentes genéricos (registros, multiplexores, sumadores). Es la que se describe abajo.
-- `circuitos/chips/`: los mismos bloques pasados a chips 74HC reales, con sus patas numeradas y los mismos tests. De momento está la ALU entera, 46 chips: ver [La ALU en chips](#la-alu-en-chips).
+- `circuitos/chips/`: los mismos bloques pasados a chips 74HC reales, con sus patas numeradas y los mismos tests. De momento está la ALU entera, 48 chips: ver [La ALU en chips](#la-alu-en-chips).
 
 Cómo están dibujados:
 
@@ -342,6 +342,8 @@ Corta la instrucción en campos y arma la palabra de control. Con un número (bi
 
 La ROM de la ALU traduce la operación a las 8 señales, y una puerta detecta las de dividir entre 2. Abajo están los tres biestables de estado: carry, rotar y encadenar. El sumador recibe el carry solo con el modo encadenar encendido.
 
+También saca `~Z`, que vale 0 cuando el resultado es 0 (la raya o el `~` significan activa a nivel bajo: avisa con un 0). Va a SALTOS. Así, cuando haya varias ALUs, cada una lleva su propio Z.
+
 Por dentro, el núcleo (`alu_nucleo.dig`) usa dos veces el mismo camino de entrada (`camino.dig`), uno para x y otro para y. Cada camino lleva los 16 bits de su entrada: doblar, poner a 0 y negar. Después vienen la suma o el AND, la negación final y el desplazamiento a la derecha para las de /2.
 
 ![Núcleo de la ALU](docs/img/alu_nucleo.png)
@@ -380,7 +382,7 @@ Igual que A y M, pero más sencillo: B solo carga el resultado de la ALU. Y es B
 
 Contiene el registro C y la lógica de salto.
 
-Primero un comparador saca los flags del resultado: P (mayor que 0), Z (cero) y N (negativo). Unas AND los cruzan con lo que pide la instrucción (J, `SI CARRY` o `SI NO CARRY`), y si alguno coincide, se salta.
+Primero saca los flags del resultado, como en Hack: Z llega de la ALU (como `~Z`), N es el bit 15 de RES y P (mayor que 0) es ni Z ni N, con una NOR. Unas AND los cruzan con lo que pide la instrucción (J, `SI CARRY` o `SI NO CARRY`), y si alguno coincide, se salta.
 
 Además:
 
@@ -400,7 +402,7 @@ En protoboard serían tres 555 y unas puertas.
 
 ## La ALU en chips
 
-La ALU de `logica/alu.dig` pasada a chips reales en `circuitos/chips/`: 46 chips, todos 74HC menos la ROM. Cada archivo lleva el mismo test que su versión lógica y todos pasan. Será la primera placa.
+La ALU de `logica/alu.dig` pasada a chips reales en `circuitos/chips/`: 48 chips, todos 74HC menos la ROM. Cada archivo lleva el mismo test que su versión lógica y todos pasan. Será la primera placa.
 
 | Pieza | Chips | Cuántos |
 |---|---|---|
@@ -409,7 +411,8 @@ La ALU de `logica/alu.dig` pasada a chips reales en `circuitos/chips/`: 46 chips
 | AND, F, NO y mitad | 74HC08, 74HC157, 74HC86 y 74HC157 por cada 4 bits | 16 |
 | Bit 17 y extremos | un 74HC32 y tres 74HC157 | 4 |
 | Control | SST39SF010A, 74HC27, 74HC02, 74HC157 y 74HC175 | 5 |
-| **Total** | | **46** |
+| Flag Z | dos 74HC688 en cadena | 2 |
+| **Total** | | **48** |
 
 ### Camino
 
@@ -443,13 +446,14 @@ Cuatro rebanadas en fila (`nucleo_chips.dig`). Entre ellas solo pasan tres cable
 
 `alu_chips.dig` junta el núcleo con el control:
 
-- **ROM de la ALU:** una SST39SF010A (flash de 70 ns) con la tabla en las 32 primeras casillas. A0-A4 reciben la operación; el resto de direcciones, ~CE y ~OE van a masa, y ~WE a VCC. En la placa ~CE, ~OE y ~WE irán a pines aparte para grabarla sin sacarla. Está dibujada como chip propio, con su patillaje, en `sst39sf010.dig`.
+- **ROM de la ALU:** una SST39SF010A (flash de 70 ns) con la tabla en las 32 primeras casillas. A0-A4 reciben la operación; el resto de direcciones, ~CE y ~OE van a masa, y ~WE a VCC. En la placa irá en un zócalo DIP-32 y se graba sacándola, en la placa de pruebas. Las patas 1 y 30 van a masa: así valen también la SST39SF020A, la 040 o un PicoROM. Está dibujada como chip propio, con su patillaje, en `sst39sf010.dig`.
 - **74HC27** (tres NOR de 3 entradas): una hace de inversor (!O3), otra saca `mitad` = NOR(!O3, O0, O4) y la tercera el cin = NOR(/encadenar, /carry), que es encadenar AND carry.
 - **74HC175:** los tres biestables (rotar, encadenar y carry) con el mismo reloj. Su reset (~CL) está de momento a VCC; irá al reset de la CPU, porque al encender un biestable arranca con cualquier valor.
 - **74HC02** (cuatro NOR): rotar y encadenar se encienden con SI, se apagan con NO y si no se quedan como estaban: D = NOR(NO, NOR(SI, Q)).
 - **74HC157:** deja pasar el cout al carry solo con `esALU` = 1; si no, el biestable vuelve a guardar el que tenía.
+- **Dos 74HC688** (comparadores de 8 bits, con las patas Q a masa): comparan RES con 0. El primero mira los bits 0-7 y su salida habilita al segundo, que mira los 8-15; la salida del segundo es `~Z`. El 74HC4078, una NOR de 8 entradas, ya no se fabrica.
 
-**Pruebas.** Además del test de cada archivo, la ALU entera pasa 6000 ciclos al azar sacados del emulador y el núcleo 24 576 filas con las 32 operaciones. Para ver que los tests pillan fallos se estropearon chips a propósito (un 86 por un 32, el 02 por un 32, el 27 por un 11, un bit de la ROM): siempre fallan. Lo que no miran son tiempos ni electricidad; eso se mide en la placa.
+**Pruebas.** Además del test de cada archivo, la ALU entera pasa 6000 ciclos al azar sacados del emulador y el núcleo 24 576 filas con las 32 operaciones. Para ver que los tests pillan fallos se estropearon chips a propósito (un 86 por un 32, el 02 por un 32, el 27 por un 11, un bit de la ROM, el segundo 688 siempre habilitado): siempre fallan. Con `~Z`, la CPU de `logica/` sigue pasando todos sus programas. Lo que no miran son tiempos ni electricidad; eso se mide en la placa.
 
 ## La palabra de control
 
