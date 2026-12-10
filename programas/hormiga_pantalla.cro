@@ -1,0 +1,139 @@
+// Hormiga de Langton en la pantalla de 320x240 (N desde 0x8000, 20 palabras por fila).
+// B apunta a la palabra de la hormiga, X es la máscara del píxel dentro de esa palabra
+// y col la columna de palabra (0 a 19), para dar la vuelta por los lados.
+// Los bordes se dan la vuelta, como en el tablero de 16x16.
+
+ROTAR
+
+@128
+A=>B
+@X
+B=>M        // píxel 8 de su palabra: x = 168
+
+@10
+A=>B
+@col
+B=>M        // palabra 10 de la fila
+
+@32767
+A+1=>B      // B = 0x8000
+@2410
+A+B=>B      // + 120 filas * 20 + 10: y = 120
+
+(DERECHA)
+@D_MISMA
+A=>C
+@X
+M/2=>M>=0   // si la máscara no ha pasado al bit 15, sigue en la misma palabra
+B+1=>B
+@pb
+B=>M        // pb guarda el puntero mientras B hace de número
+@D_SIGUE
+A=>C
+@19
+A=>B
+@col
+M+1=>M
+M-B<=0      // col <= 19: no se ha salido por la derecha
+0=>M
+@20
+A=>B
+@pb
+M-B=>M      // vuelve al principio de la misma fila
+(D_SIGUE)
+@pb
+M=>B
+(D_MISMA)
+@DERECHA_NEGRA
+A=>C
+@X
+M&N!=0
+M+N=>N
+
+(ABAJO)
+@ABAJO_DENTRO
+A=>C
+@20
+A+B=>B
+@27968
+A+B<0       // B < 0x92C0: sigue dentro de la pantalla
+@4800
+B-A=>B      // vuelve a la fila de arriba del todo
+(ABAJO_DENTRO)
+@ABAJO_NEGRA
+A=>C
+@X
+M&N!=0
+M+N=>N
+
+(IZQUIERDA)
+@I_MISMA
+A=>C
+@X
+2M=>M
+M-1!=0      // si la máscara no ha pasado al bit 0, sigue en la misma palabra
+B-1=>B
+@pb
+B=>M
+@I_SIGUE
+A=>C
+@col
+M-1=>M>=0   // col >= 0: no se ha salido por la izquierda
+@19
+A=>B
+@col
+B=>M
+@20
+A=>B
+@pb
+M+B=>M      // vuelve al final de la misma fila
+(I_SIGUE)
+@pb
+M=>B
+(I_MISMA)
+@IZQUIERDA_NEGRA
+A=>C
+@X
+M&N!=0
+M+N=>N
+
+(ARRIBA)
+@ARRIBA_DENTRO
+A=>C
+@20
+B-A=>B<0    // sigue siendo 0x8000 o más (negativo): dentro de la pantalla
+@4800
+A+B=>B      // vuelve a la fila de abajo del todo
+(ARRIBA_DENTRO)
+@ARRIBA_NEGRA
+A=>C
+@X
+M&N!=0
+M+N=>N
+@DERECHA
+A=>C
+JMP
+
+(DERECHA_NEGRA)
+N-M=>N
+@ARRIBA
+A=>C
+JMP
+
+(ABAJO_NEGRA)
+N-M=>N
+@DERECHA
+A=>C
+JMP
+
+(IZQUIERDA_NEGRA)
+N-M=>N
+@ABAJO
+A=>C
+JMP
+
+(ARRIBA_NEGRA)
+N-M=>N
+@IZQUIERDA
+A=>C
+JMP
