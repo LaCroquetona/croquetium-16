@@ -7,6 +7,7 @@ Ahora mismo hay:
 - Un **ensamblador y emulador** en Python (`croquetium.py`).
 - Un **IDE** de escritorio para escribir programas y ejecutarlos paso a paso (`croquetium_ide.py`).
 - La **CPU entera en el simulador Digital**, bloque a bloque, con tests que la comparan ciclo a ciclo con el emulador (`circuitos/logica/`), y ya empezando a pasar a chips 74HC (`circuitos/chips/`).
+- La **placa de la ALU** en KiCad, lista para pedir (`placas/alu/`), con su datasheet (`placas/datasheets/`).
 
 Todavía no hay nada montado en protoboard. Vídeo, teclado de verdad y el BASIC vienen después.
 
@@ -457,7 +458,7 @@ Cuatro rebanadas en fila (`nucleo_chips.dig`). Entre ellas solo pasan tres cable
 
 ### La placa en KiCad
 
-En `placas/alu/` está el proyecto de KiCad de la ALU con LEDs: el esquema en varias hojas (conectores, control, una por cada rebanada de 4 bits, extremos, flag Z y LEDs) y la placa de 4 capas con las piezas colocadas por grupos, sin enrutar. Las conexiones salen de las mismas que `alu_chips.dig`.
+En `placas/alu/` está el proyecto de KiCad de la ALU con LEDs (versión 4.5): el esquema en varias hojas (conectores, control, una por cada rebanada de 4 bits, extremos, flag Z y LEDs) y la placa de 100 × 100 mm y 4 capas, enrutada, con cuatro taladros M3. Las conexiones salen de las mismas que `alu_chips.dig`. En `gerber/` y `jlc/` están los archivos para pedirla montada (gerbers, taladros, lista de piezas y posiciones).
 
 Lleva un chip más que en Digital: un **74HCT541** entre la ROM y las 8 señales. La ROM saca niveles TTL (un 1 puede ser solo 2,4 V) y un PicoROM saca 3,3 V, pero los 74HC necesitan unos 3,5 V para leer un 1. El 541 lee niveles TTL y saca 5 V; además mueve los LEDs de esas señales.
 
@@ -465,7 +466,9 @@ Lleva un chip más que en Digital: un **74HCT541** entre la ROM y las 8 señales
 - Conectores por grupos, por debajo de la placa: X a la izquierda, Y a la derecha, RES + carry + ~Z abajo, control y alimentación arriba. Las entradas llevan pull-downs de 10 kΩ para que no floten sin la placa de pruebas.
 - Un condensador de 100 nF por chip y dos de 10 µF en la entrada; planos de GND y VCC en las capas de dentro.
 - Chips en TSSOP, resistencias de los LEDs en redes de 4 y conectores de 1,27 mm: así cabe en 100 × 100 mm. Los bits van en columnas como un número (el 15 a la izquierda) y los datos bajan en el orden en que se calculan; los LEDs de X e Y quedan encima de sus bits y los de RES debajo.
-- Cada pieza lleva el fabricante y la referencia; los números de LCSC de los TSSOP están por buscar.
+- Cada pieza lleva el fabricante, la referencia y su número de LCSC. Por detrás lleva serigrafiadas las 32 operaciones con sus señales, los modos y el logo.
+
+Todo lo de la placa (patillaje de los conectores, tiempos, consumo, LEDs, lista de piezas y medidas) está en su datasheet: [`placas/datasheets/CQ-ALU16_Rev0.3.pdf`](placas/datasheets/CQ-ALU16_Rev0.3.pdf).
 
 ## La palabra de control
 
@@ -505,7 +508,7 @@ Los bits 1 a 16 son los cables de la ROM de sistema, en el orden de `sistema.jso
 
 ## Velocidad
 
-Son cálculos sobre el papel; no hay nada medido todavía. En cada ciclo la señal tiene que atravesar, una detrás de otra:
+Son cálculos con los peores casos de las hojas de datos de cada chip; no hay nada medido todavía. En cada ciclo la señal tiene que atravesar, una detrás de otra:
 
 1. la ROM de programa;
 2. la ROM de la ALU;
@@ -513,24 +516,29 @@ Son cálculos sobre el papel; no hay nada medido todavía. En cada ciclo la señ
 4. la lógica de salto;
 5. la llegada al PC.
 
-Las dos ROMs son lo más lento: unos 150 ns cada una con una 28C256, frente a unos 10-20 ns de una puerta. Sumando todo sale un ciclo de unos 600 ns, así que con margen debería ir a **1 MHz o algo más**, como un Commodore 64 o un Apple II.
+Con ROMs de 70 ns (SST39SF010A), la ALU en chips tarda unos 395 ns desde que le llega la operación y el ciclo entero sale de unos 620 ns: **1,6 MHz**, más rápido que un Commodore 64 o un Apple II. Con una 28C256 (150 ns) bajaría a unos 1,3 MHz. El desglose de la ALU, chip a chip, está en su datasheet.
 
 Si algún día hace falta más velocidad, hay tres opciones:
 
-- **ROMs más rápidas.** Por ejemplo una SST39SF010A, de 70 ns.
+- **Sumadores más rápidos.** Los 74F283 tienen el mismo patillaje que los 74HC283 y dejan el ciclo en unos 500 ns (2 MHz).
 - **Sacar la ROM de la ALU del camino.** Se graban sus 8 señales ya traducidas junto a cada instrucción, en una ROM de programa más ancha.
 - **Ejecutar desde la RAM de programas** si es una SRAM rápida.
 
 ## Qué falta
 
+- Pedir la placa de la ALU y probarla con un tester: otra placa con un ESP32 que mete operaciones, lee el resultado y también graba ROMs.
+- Pasar el resto de bloques de Digital a chips 74HC reales (la ALU ya está), con los mismos tests.
 - Comparar también M, N y el carry ciclo a ciclo, y probar con programas aleatorios.
 - Decidir si los movimientos (`A => C`, `M => B`) dejan de pisar el carry.
-- La ALU en KiCad y su placa, y después un datasheet de la ALU con sus tiempos.
-- Pasar el resto de bloques de Digital a chips 74HC reales (la ALU ya está), con los mismos tests.
-- Contar chips y medir la ruta crítica con los datos de cada chip.
-- Montar la CPU mínima en protoboard.
+- Contar chips, medir la ruta crítica de la CPU entera y montar la CPU mínima.
 - Vídeo en hardware: la señal VGA de 640×480 a 60 Hz, cómo comparten la CPU y el vídeo la RAM de pantalla, y modos con tiles más adelante.
 - Teclado en hardware (PS/2 o matriz, con o sin cola) y el BASIC (Croquetium BASIC).
+
+Cambios ya decididos que todavía no están en el emulador ni en los circuitos:
+
+- `TECLA => A` y `R => A` meterán su dato por el bus de instrucciones: la ROM de programa se aparta un ciclo y el aparato pone su valor. Tardan 2 ciclos, el selector de A se queda en dos entradas (número o resultado) y es la base para la entrada y salida.
+- La pila R pasa a 256 niveles, con una instrucción nueva `A => R` para usarla también como pila de datos.
+- Almacenamiento en cartuchos de flash, sin microcontrolador: 2 MB cada uno y dos ranuras.
 
 ## De dónde sale cada idea
 

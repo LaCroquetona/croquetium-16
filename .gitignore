@@ -10,3 +10,6 @@ benchmarks.json
 fp-info-cache
 *.rpt
 *_report.txt
+
+# Datasheets: en el repo solo la ultima revision de cada placa
+placas/datasheets/*Rev0.2*
