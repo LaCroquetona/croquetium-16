@@ -1,0 +1,137 @@
+(kicad_sch
+  (version 20230121)
+  (generator eeschema)
+  (uuid "2f2e4782-f369-4821-8f6b-862cb894a5e7")
+  (paper "A4")
+  (title_block
+    (title "A y M / B y N de Croquetium 16")
+    (company "Javier Meneses Perez")
+    (rev "1.0"))
+  (lib_symbols)
+  (text "Placa de A y M / B y N de Croquetium 16. Sale de circuitos/chips/registros/ (17 chips). La misma placa sirve para los dos módulos: con JP1 soldado es A y M; abierto, B y N. Conectores en el sitio de los de la ALU (NUM en el de X, RES en el de Y, XY en el de RES, control en el de control) y J5 con la salida del registro y de la memoria."
+    (at 25.4 135 0)
+    (effects
+      (font (size 1.27 1.27))
+      (justify left)))
+  (sheet
+    (at 25.4 30.48)
+    (size 60.96 30.48)
+    (fields_autoplaced)
+    (stroke (width 0.1524) (type solid))
+    (fill (color 0 0 0 0))
+    (uuid "d0a5fa59-77f7-488d-a26c-780cac078852")
+    (property "Sheetname" "Conectores, pull-downs y puente A/B"
+      (at 25.4 29.68 0)
+      (effects
+        (font (size 1.27 1.27))
+        (justify left bottom)))
+    (property "Sheetfile" "conectores.kicad_sch"
+      (at 25.4 61.58 0)
+      (effects
+        (font (size 1.27 1.27))
+        (justify left top)))
+    (instances
+      (project "a_y_m"
+        (path "/2f2e4782-f369-4821-8f6b-862cb894a5e7" (page "2")))))
+  (sheet
+    (at 101.6 30.48)
+    (size 60.96 30.48)
+    (fields_autoplaced)
+    (stroke (width 0.1524) (type solid))
+    (fill (color 0 0 0 0))
+    (uuid "0f7972c7-541a-44e3-b0a0-45628dd65fb2")
+    (property "Sheetname" "Selector de entrada: número o RES"
+      (at 101.6 29.68 0)
+      (effects
+        (font (size 1.27 1.27))
+        (justify left bottom)))
+    (property "Sheetfile" "entrada.kicad_sch"
+      (at 101.6 61.58 0)
+      (effects
+        (font (size 1.27 1.27))
+        (justify left top)))
+    (instances
+      (project "a_y_m"
+        (path "/2f2e4782-f369-4821-8f6b-862cb894a5e7" (page "3")))))
+  (sheet
+    (at 177.8 30.48)
+    (size 60.96 30.48)
+    (fields_autoplaced)
+    (stroke (width 0.1524) (type solid))
+    (fill (color 0 0 0 0))
+    (uuid "d688dd08-921f-428c-9ee1-49fe9aaf9543")
+    (property "Sheetname" "Registro y reloj"
+      (at 177.8 29.68 0)
+      (effects
+        (font (size 1.27 1.27))
+        (justify left bottom)))
+    (property "Sheetfile" "registro.kicad_sch"
+      (at 177.8 61.58 0)
+      (effects
+        (font (size 1.27 1.27))
+        (justify left top)))
+    (instances
+      (project "a_y_m"
+        (path "/2f2e4782-f369-4821-8f6b-862cb894a5e7" (page "4")))))
+  (sheet
+    (at 25.4 76.2)
+    (size 60.96 30.48)
+    (fields_autoplaced)
+    (stroke (width 0.1524) (type solid))
+    (fill (color 0 0 0 0))
+    (uuid "b32a0b4e-cd96-4cf9-9c5d-590696bb630b")
+    (property "Sheetname" "RAM, RES a la RAM y MEM quieta"
+      (at 25.4 75.4 0)
+      (effects
+        (font (size 1.27 1.27))
+        (justify left bottom)))
+    (property "Sheetfile" "memoria.kicad_sch"
+      (at 25.4 107.3 0)
+      (effects
+        (font (size 1.27 1.27))
+        (justify left top)))
+    (instances
+      (project "a_y_m"
+        (path "/2f2e4782-f369-4821-8f6b-862cb894a5e7" (page "5")))))
+  (sheet
+    (at 101.6 76.2)
+    (size 60.96 30.48)
+    (fields_autoplaced)
+    (stroke (width 0.1524) (type solid))
+    (fill (color 0 0 0 0))
+    (uuid "d467abfc-b34b-4276-8fdf-d77fa24f8f7d")
+    (property "Sheetname" "Selector de salida: registro o MEM"
+      (at 101.6 75.4 0)
+      (effects
+        (font (size 1.27 1.27))
+        (justify left bottom)))
+    (property "Sheetfile" "salida.kicad_sch"
+      (at 101.6 107.3 0)
+      (effects
+        (font (size 1.27 1.27))
+        (justify left top)))
+    (instances
+      (project "a_y_m"
+        (path "/2f2e4782-f369-4821-8f6b-862cb894a5e7" (page "6")))))
+  (sheet
+    (at 177.8 76.2)
+    (size 60.96 30.48)
+    (fields_autoplaced)
+    (stroke (width 0.1524) (type solid))
+    (fill (color 0 0 0 0))
+    (uuid "3c4cb9c0-d970-4a57-94d5-9daa6b6ac071")
+    (property "Sheetname" "LEDs"
+      (at 177.8 75.4 0)
+      (effects
+        (font (size 1.27 1.27))
+        (justify left bottom)))
+    (property "Sheetfile" "leds.kicad_sch"
+      (at 177.8 107.3 0)
+      (effects
+        (font (size 1.27 1.27))
+        (justify left top)))
+    (instances
+      (project "a_y_m"
+        (path "/2f2e4782-f369-4821-8f6b-862cb894a5e7" (page "7")))))
+  (sheet_instances
+    (path "/" (page "1"))))

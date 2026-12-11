@@ -7,7 +7,7 @@ Ahora mismo hay:
 - Un **ensamblador y emulador** en Python (`croquetium.py`).
 - Un **IDE** de escritorio para escribir programas y ejecutarlos paso a paso (`croquetium_ide.py`).
 - La **CPU entera en el simulador Digital**, bloque a bloque, con tests que la comparan ciclo a ciclo con el emulador (`circuitos/logica/`), y pasando a chips 74HC (`circuitos/chips/`): ya están la ALU y los módulos A y M y B y N.
-- La **placa de la ALU** en KiCad, lista para pedir (`placas/alu/`), con su datasheet (`placas/datasheets/`).
+- La **placa de la ALU** en KiCad, lista para pedir (`placas/alu/`), y la **placa de A y M / B y N** enrutada (`placas/a_y_m/`), cada una con su datasheet (`placas/datasheets/`).
 
 Todavía no hay nada montado en protoboard. Vídeo, teclado de verdad y el BASIC vienen después.
 
@@ -476,7 +476,7 @@ Todo lo de la placa (patillaje de los conectores, tiempos, consumo, LEDs, lista 
 
 ## A y M y B y N en chips
 
-Los módulos de registro y memoria (`logica/bloques/A_y_M.dig` y `B_y_N.dig`) pasados a chips reales en `circuitos/chips/registros/`: 17 chips cada uno. Los dos son la misma placa, para no pedir dos placas distintas. En B y N dos puentes de soldadura dejan el selector de entrada fijo en RES, y NUM queda sin usar, con pull-downs.
+Los módulos de registro y memoria (`logica/bloques/A_y_M.dig` y `B_y_N.dig`) pasados a chips reales en `circuitos/chips/registros/`: 17 chips cada uno. Los dos son la misma placa, para no pedir dos placas distintas. En B y N el selector de entrada queda fijo en RES, y NUM queda sin usar, con pull-downs.
 
 | Pieza | Chips | Cuántos |
 |---|---|---|
@@ -504,6 +504,18 @@ Van por capas y cada archivo lleva su test:
 - **Orden de las patas:** el orden de las patas de datos y de dirección de la RAM da igual, porque se lee igual que se escribe; se eligió para que los cables vayan rectos. Por lo mismo, el biestable c del 377 guarda el bit 7 - c.
 
 **Pruebas.** Cada módulo pasa el test de su versión lógica, pasado al reloj de la placa. Estropeando a propósito una toma de un 157, los dos fallan. `circuitos/chips/prueba_conjunta.dig` junta los dos módulos con la ALU en chips y el selector de reloj del tester (74HC153), y hace lo que hará el ESP32: mete números, llena M y N, las relee y hace sumas y restas con todas las combinaciones de X e Y.
+
+
+### La placa en KiCad
+
+En `placas/a_y_m/` está el proyecto de KiCad (versión 1.0): el esquema en seis hojas (conectores, entrada, registro, memoria, salida y LEDs) y la placa de 100 × 100 mm y 4 capas, enrutada con Freerouting, con los taladros M3 en el mismo sitio que la ALU. Las conexiones salen de las mismas que `A_y_M_chips.dig` y se comprobaron chip a chip con su test.
+
+- **Una placa, dos módulos.** El puente de soldadura `JP1` decide cuál es: soldado, el selector de entrada lo manda el conector (`SEL_IN`) y es **A y M**; abierto, una resistencia de 10 kΩ deja el selector en RES y es **B y N**.
+- Cuatro conectores en el sitio exacto de los de la ALU (NUM en el de X, RES en el de Y, XY en el de RES y control en el de control), así que se pincha en el mismo tester. Un quinto conector (`J5`) saca el registro y la memoria hacia el resto de la CPU.
+- 36 LEDs: el registro en rojo, la casilla de memoria en blanco y `X=M`, `>A`, `>M` y `NUM` en amarillo.
+- Chips en TSSOP, RAM en SOP-32, redes de resistencias y conectores de 1,27 mm por debajo. Cada pieza lleva su número de LCSC.
+
+Patillaje, tiempos, el puente `JP1`, consumo, piezas y medidas: [`placas/datasheets/CQ-RM16_Rev0.1.pdf`](placas/datasheets/CQ-RM16_Rev0.1.pdf).
 
 ## La palabra de control
 

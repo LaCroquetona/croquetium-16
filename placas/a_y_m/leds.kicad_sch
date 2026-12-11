@@ -1,0 +1,4389 @@
+(kicad_sch
+  (version 20230121)
+  (generator eeschema)
+  (uuid "aa502391-6098-4f7b-98bb-e1c0abf09848")
+  (paper "A2")
+  (title_block
+    (title "A y M / B y N de Croquetium 16 - LEDs")
+    (company "Javier Meneses Perez")
+    (rev "1.0"))
+  (lib_symbols
+    (symbol "Device:LED"
+      (pin_numbers hide)
+      (pin_names (offset 1.016) hide)
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "D"
+        (at 0 2.54 0)
+        (effects
+          (font (size 1.27 1.27))))
+      (property "Value" "LED"
+        (at 0 -2.54 0)
+        (effects
+          (font (size 1.27 1.27))))
+      (property "Footprint" ""
+        (at 0 0 0)
+        (effects
+          (font (size 1.27 1.27))
+          hide))
+      (property "Datasheet" "~"
+        (at 0 0 0)
+        (effects
+          (font (size 1.27 1.27))
+          hide))
+      (property "ki_keywords" "LED diode"
+        (at 0 0 0)
+        (effects
+          (font (size 1.27 1.27))
+          hide))
+      (property "ki_description" "Light emitting diode"
+        (at 0 0 0)
+        (effects
+          (font (size 1.27 1.27))
+          hide))
+      (property "ki_fp_filters" "LED* LED_SMD:* LED_THT:*"
+        (at 0 0 0)
+        (effects
+          (font (size 1.27 1.27))
+          hide))
+      (symbol "LED_0_1"
+        (polyline
+          (pts (xy -1.27 -1.27) (xy -1.27 1.27))
+          (stroke (width 0.254) (type default))
+          (fill (type none)))
+        (polyline
+          (pts (xy -1.27 0) (xy 1.27 0))
+          (stroke (width 0) (type default))
+          (fill (type none)))
+        (polyline
+          (pts
+            (xy 1.27 -1.27)
+            (xy 1.27 1.27)
+            (xy -1.27 0)
+            (xy 1.27 -1.27))
+          (stroke (width 0.254) (type default))
+          (fill (type none)))
+        (polyline
+          (pts
+            (xy -3.048 -0.762)
+            (xy -4.572 -2.286)
+            (xy -3.81 -2.286)
+            (xy -4.572 -2.286)
+            (xy -4.572 -1.524))
+          (stroke (width 0) (type default))
+          (fill (type none)))
+        (polyline
+          (pts
+            (xy -1.778 -0.762)
+            (xy -3.302 -2.286)
+            (xy -2.54 -2.286)
+            (xy -3.302 -2.286)
+            (xy -3.302 -1.524))
+          (stroke (width 0) (type default))
+          (fill (type none))))
+      (symbol "LED_1_1"
+        (pin passive line
+          (at -3.81 0 0)
+          (length 2.54)
+          (name "K"
+            (effects
+              (font (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font (size 1.27 1.27)))))
+        (pin passive line
+          (at 3.81 0 180)
+          (length 2.54)
+          (name "A"
+            (effects
+              (font (size 1.27 1.27))))
+          (number "2"
+            (effects
+              (font (size 1.27 1.27)))))))
+    (symbol "Device:R_Pack04"
+      (pin_names (offset 0) hide)
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "RN"
+        (at -7.62 0 90)
+        (effects
+          (font (size 1.27 1.27))))
+      (property "Value" "R_Pack04"
+        (at 5.08 0 90)
+        (effects
+          (font (size 1.27 1.27))))
+      (property "Footprint" ""
+        (at 6.985 0 90)
+        (effects
+          (font (size 1.27 1.27))
+          hide))
+      (property "Datasheet" "~"
+        (at 0 0 0)
+        (effects
+          (font (size 1.27 1.27))
+          hide))
+      (property "ki_keywords" "R network parallel topology isolated"
+        (at 0 0 0)
+        (effects
+          (font (size 1.27 1.27))
+          hide))
+      (property "ki_description" "4 resistor network, parallel topology"
+        (at 0 0 0)
+        (effects
+          (font (size 1.27 1.27))
+          hide))
+      (property "ki_fp_filters" "DIP* SOIC* R*Array*Concave* R*Array*Convex*"
+        (at 0 0 0)
+        (effects
+          (font (size 1.27 1.27))
+          hide))
+      (symbol "R_Pack04_0_1"
+        (rectangle
+          (start -6.35 -2.413)
+          (end 3.81 2.413)
+          (stroke (width 0.254) (type default))
+          (fill (type background)))
+        (rectangle
+          (start -5.715 1.905)
+          (end -4.445 -1.905)
+          (stroke (width 0.254) (type default))
+          (fill (type none)))
+        (rectangle
+          (start -3.175 1.905)
+          (end -1.905 -1.905)
+          (stroke (width 0.254) (type default))
+          (fill (type none)))
+        (rectangle
+          (start -0.635 1.905)
+          (end 0.635 -1.905)
+          (stroke (width 0.254) (type default))
+          (fill (type none)))
+        (polyline
+          (pts (xy -5.08 -2.54) (xy -5.08 -1.905))
+          (stroke (width 0) (type default))
+          (fill (type none)))
+        (polyline
+          (pts (xy -5.08 1.905) (xy -5.08 2.54))
+          (stroke (width 0) (type default))
+          (fill (type none)))
+        (polyline
+          (pts (xy -2.54 -2.54) (xy -2.54 -1.905))
+          (stroke (width 0) (type default))
+          (fill (type none)))
+        (polyline
+          (pts (xy -2.54 1.905) (xy -2.54 2.54))
+          (stroke (width 0) (type default))
+          (fill (type none)))
+        (polyline
+          (pts (xy 0 -2.54) (xy 0 -1.905))
+          (stroke (width 0) (type default))
+          (fill (type none)))
+        (polyline
+          (pts (xy 0 1.905) (xy 0 2.54))
+          (stroke (width 0) (type default))
+          (fill (type none)))
+        (polyline
+          (pts (xy 2.54 -2.54) (xy 2.54 -1.905))
+          (stroke (width 0) (type default))
+          (fill (type none)))
+        (polyline
+          (pts (xy 2.54 1.905) (xy 2.54 2.54))
+          (stroke (width 0) (type default))
+          (fill (type none)))
+        (rectangle
+          (start 1.905 1.905)
+          (end 3.175 -1.905)
+          (stroke (width 0.254) (type default))
+          (fill (type none))))
+      (symbol "R_Pack04_1_1"
+        (pin passive line
+          (at -5.08 -5.08 90)
+          (length 2.54)
+          (name "R1.1"
+            (effects
+              (font (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font (size 1.27 1.27)))))
+        (pin passive line
+          (at -2.54 -5.08 90)
+          (length 2.54)
+          (name "R2.1"
+            (effects
+              (font (size 1.27 1.27))))
+          (number "2"
+            (effects
+              (font (size 1.27 1.27)))))
+        (pin passive line
+          (at 0 -5.08 90)
+          (length 2.54)
+          (name "R3.1"
+            (effects
+              (font (size 1.27 1.27))))
+          (number "3"
+            (effects
+              (font (size 1.27 1.27)))))
+        (pin passive line
+          (at 2.54 -5.08 90)
+          (length 2.54)
+          (name "R4.1"
+            (effects
+              (font (size 1.27 1.27))))
+          (number "4"
+            (effects
+              (font (size 1.27 1.27)))))
+        (pin passive line
+          (at 2.54 5.08 270)
+          (length 2.54)
+          (name "R4.2"
+            (effects
+              (font (size 1.27 1.27))))
+          (number "5"
+            (effects
+              (font (size 1.27 1.27)))))
+        (pin passive line
+          (at 0 5.08 270)
+          (length 2.54)
+          (name "R3.2"
+            (effects
+              (font (size 1.27 1.27))))
+          (number "6"
+            (effects
+              (font (size 1.27 1.27)))))
+        (pin passive line
+          (at -2.54 5.08 270)
+          (length 2.54)
+          (name "R2.2"
+            (effects
+              (font (size 1.27 1.27))))
+          (number "7"
+            (effects
+              (font (size 1.27 1.27)))))
+        (pin passive line
+          (at -5.08 5.08 270)
+          (length 2.54)
+          (name "R1.2"
+            (effects
+              (font (size 1.27 1.27))))
+          (number "8"
+            (effects
+              (font (size 1.27 1.27)))))))
+    (symbol "power:GND"
+      (power)
+      (pin_names (offset 0))
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "#PWR"
+        (at 0 -6.35 0)
+        (effects
+          (font (size 1.27 1.27))
+          hide))
+      (property "Value" "GND"
+        (at 0 -3.81 0)
+        (effects
+          (font (size 1.27 1.27))))
+      (property "Footprint" ""
+        (at 0 0 0)
+        (effects
+          (font (size 1.27 1.27))
+          hide))
+      (property "Datasheet" ""
+        (at 0 0 0)
+        (effects
+          (font (size 1.27 1.27))
+          hide))
+      (property "ki_keywords" "global power"
+        (at 0 0 0)
+        (effects
+          (font (size 1.27 1.27))
+          hide))
+      (property "ki_description" "Power symbol creates a global label with name \"GND\" , ground"
+        (at 0 0 0)
+        (effects
+          (font (size 1.27 1.27))
+          hide))
+      (symbol "GND_0_1"
+        (polyline
+          (pts
+            (xy 0 0)
+            (xy 0 -1.27)
+            (xy 1.27 -1.27)
+            (xy 0 -2.54)
+            (xy -1.27 -1.27)
+            (xy 0 -1.27))
+          (stroke (width 0) (type default))
+          (fill (type none))))
+      (symbol "GND_1_1"
+        (pin power_in line
+          (at 0 0 270)
+          (length 0)
+          hide
+          (name "GND"
+            (effects
+              (font (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font (size 1.27 1.27)))))))
+    (symbol "power:VCC"
+      (power)
+      (pin_names (offset 0))
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "#PWR"
+        (at 0 -3.81 0)
+        (effects
+          (font (size 1.27 1.27))
+          hide))
+      (property "Value" "VCC"
+        (at 0 3.81 0)
+        (effects
+          (font (size 1.27 1.27))))
+      (property "Footprint" ""
+        (at 0 0 0)
+        (effects
+          (font (size 1.27 1.27))
+          hide))
+      (property "Datasheet" ""
+        (at 0 0 0)
+        (effects
+          (font (size 1.27 1.27))
+          hide))
+      (property "ki_keywords" "global power"
+        (at 0 0 0)
+        (effects
+          (font (size 1.27 1.27))
+          hide))
+      (property "ki_description" "Power symbol creates a global label with name \"VCC\""
+        (at 0 0 0)
+        (effects
+          (font (size 1.27 1.27))
+          hide))
+      (symbol "VCC_0_1"
+        (polyline
+          (pts (xy -0.762 1.27) (xy 0 2.54))
+          (stroke (width 0) (type default))
+          (fill (type none)))
+        (polyline
+          (pts (xy 0 0) (xy 0 2.54))
+          (stroke (width 0) (type default))
+          (fill (type none)))
+        (polyline
+          (pts (xy 0 2.54) (xy 0.762 1.27))
+          (stroke (width 0) (type default))
+          (fill (type none))))
+      (symbol "VCC_1_1"
+        (pin power_in line
+          (at 0 0 90)
+          (length 0)
+          hide
+          (name "VCC"
+            (effects
+              (font (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font (size 1.27 1.27))))))))
+  (symbol
+    (lib_id "Device:R_Pack04")
+    (at 40.64 40.64 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "b4c3c5e2-f667-434a-bb5d-05a12b1bac85")
+    (property "Reference" "RN10"
+      (at 40.64 38.64 0)
+      (effects
+        (font (size 1.27 1.27))))
+    (property "Value" "2k2 x4"
+      (at 40.64 42.64 0)
+      (effects
+        (font (size 1.27 1.27))))
+    (property "Footprint" "Resistor_SMD:R_Array_Convex_4x0603"
+      (at 40.64 40.64 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Datasheet" "~"
+      (at 40.64 40.64 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "LCSC" "C1734175"
+      (at 40.64 40.64 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Fabricante" "Bourns CAY16-2201F4LF"
+      (at 40.64 40.64 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (pin "1" (uuid "94b21518-a868-4472-962b-cfd69c47a40d"))
+    (pin "2" (uuid "5fb98414-6354-4925-a3f1-7791c2c042f6"))
+    (pin "3" (uuid "b5951c1b-0056-44f2-b017-0e40007abac8"))
+    (pin "4" (uuid "128e8d3e-4901-46a6-bf19-aad6d50265b3"))
+    (pin "5" (uuid "002d9954-71e0-43dc-b06c-6c50ee0826ec"))
+    (pin "6" (uuid "6037a1bb-6194-419d-add7-eaf70101ccf1"))
+    (pin "7" (uuid "beebc51d-cca5-44d5-a0e1-bc3e91409c20"))
+    (pin "8" (uuid "40898a52-7d2a-421e-adc1-acad3600b08a"))
+    (instances
+      (project "a_y_m"
+        (path "/2f2e4782-f369-4821-8f6b-862cb894a5e7/3c4cb9c0-d970-4a57-94d5-9daa6b6ac071"
+          (reference "RN10")
+          (unit 1)))))
+  (global_label "Q0"
+    (shape passive)
+    (at 35.56 45.72 270)
+    (fields_autoplaced)
+    (effects
+      (font (size 1.27 1.27))
+      (justify right))
+    (uuid "2cc9caa9-2aac-464e-bb5a-8e695f6fba9e")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 35.56 45.72 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide)))
+  (global_label "Q1"
+    (shape passive)
+    (at 38.1 45.72 270)
+    (fields_autoplaced)
+    (effects
+      (font (size 1.27 1.27))
+      (justify right))
+    (uuid "c0102889-77b0-427c-a9c8-bc5e433f598c")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 38.1 45.72 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide)))
+  (global_label "Q2"
+    (shape passive)
+    (at 40.64 45.72 270)
+    (fields_autoplaced)
+    (effects
+      (font (size 1.27 1.27))
+      (justify right))
+    (uuid "dc75e005-6043-4053-bab0-fcf7648f7718")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 40.64 45.72 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide)))
+  (global_label "Q3"
+    (shape passive)
+    (at 43.18 45.72 270)
+    (fields_autoplaced)
+    (effects
+      (font (size 1.27 1.27))
+      (justify right))
+    (uuid "9768043c-00cd-4acc-8cd6-ddca08847712")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 43.18 45.72 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide)))
+  (label "LED_Q3"
+    (at 43.18 35.56 90)
+    (fields_autoplaced)
+    (effects
+      (font (size 1.27 1.27))
+      (justify left))
+    (uuid "22e7e8dd-e165-4d0b-9ff9-00d24b05d6ca"))
+  (label "LED_Q2"
+    (at 40.64 35.56 90)
+    (fields_autoplaced)
+    (effects
+      (font (size 1.27 1.27))
+      (justify left))
+    (uuid "c0a425e3-b4a8-4e65-9d61-da9dc9e51474"))
+  (label "LED_Q1"
+    (at 38.1 35.56 90)
+    (fields_autoplaced)
+    (effects
+      (font (size 1.27 1.27))
+      (justify left))
+    (uuid "ebf0dbfa-0465-4b4c-8246-1bd146638de1"))
+  (label "LED_Q0"
+    (at 35.56 35.56 90)
+    (fields_autoplaced)
+    (effects
+      (font (size 1.27 1.27))
+      (justify left))
+    (uuid "9b6035ef-032d-4d7c-b9b1-9d0af8f76686"))
+  (symbol
+    (lib_id "Device:LED")
+    (at 40.64 58.42 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "9b99434f-7fd0-4286-bb87-a7493ac11378")
+    (property "Reference" "D1"
+      (at 40.64 56.42 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Value" "LED rojo"
+      (at 40.64 60.42 0)
+      (effects
+        (font (size 1.27 1.27))))
+    (property "Footprint" "LED_SMD:LED_0805_2012Metric"
+      (at 40.64 58.42 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Datasheet" "~"
+      (at 40.64 58.42 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "LCSC" "C84256"
+      (at 40.64 58.42 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Fabricante" "NationStar NCD0805R1"
+      (at 40.64 58.42 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Función" "A0"
+      (at 40.64 53.92 0)
+      (effects
+        (font (size 1.8 1.8) bold)))
+    (pin "1" (uuid "b390e955-140d-4f89-abd4-b3ac208e896f"))
+    (pin "2" (uuid "d91e7c4f-5a92-4687-9b03-1589967e11ac"))
+    (instances
+      (project "a_y_m"
+        (path "/2f2e4782-f369-4821-8f6b-862cb894a5e7/3c4cb9c0-d970-4a57-94d5-9daa6b6ac071"
+          (reference "D1")
+          (unit 1)))))
+  (symbol
+    (lib_id "power:GND")
+    (at 36.83 58.42 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "df07e39e-c67c-4d93-a87c-9e7c4118a83f")
+    (property "Reference" "#PWR145"
+      (at 36.83 56.42 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Value" "GND"
+      (at 36.83 60.42 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (pin "1" (uuid "7f8ae4b2-d6ab-44bb-856a-c8bce375b32c"))
+    (instances
+      (project "a_y_m"
+        (path "/2f2e4782-f369-4821-8f6b-862cb894a5e7/3c4cb9c0-d970-4a57-94d5-9daa6b6ac071"
+          (reference "#PWR145")
+          (unit 1)))))
+  (label "LED_Q0"
+    (at 44.45 58.42 0)
+    (fields_autoplaced)
+    (effects
+      (font (size 1.27 1.27))
+      (justify left))
+    (uuid "6c8f469e-c4f6-47aa-ab46-3d149234458d"))
+  (symbol
+    (lib_id "Device:LED")
+    (at 40.64 76.2 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "6e1bb37b-189f-4b32-b6fa-834f0217b868")
+    (property "Reference" "D2"
+      (at 40.64 74.2 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Value" "LED rojo"
+      (at 40.64 78.2 0)
+      (effects
+        (font (size 1.27 1.27))))
+    (property "Footprint" "LED_SMD:LED_0805_2012Metric"
+      (at 40.64 76.2 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Datasheet" "~"
+      (at 40.64 76.2 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "LCSC" "C84256"
+      (at 40.64 76.2 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Fabricante" "NationStar NCD0805R1"
+      (at 40.64 76.2 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Función" "A1"
+      (at 40.64 71.7 0)
+      (effects
+        (font (size 1.8 1.8) bold)))
+    (pin "1" (uuid "9d473fee-1908-439d-a3f0-84650786a85e"))
+    (pin "2" (uuid "496016dc-ca34-4fe8-8335-73f894bd0394"))
+    (instances
+      (project "a_y_m"
+        (path "/2f2e4782-f369-4821-8f6b-862cb894a5e7/3c4cb9c0-d970-4a57-94d5-9daa6b6ac071"
+          (reference "D2")
+          (unit 1)))))
+  (symbol
+    (lib_id "power:GND")
+    (at 36.83 76.2 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "597ccf78-0311-404b-8fdc-e958c0d49a13")
+    (property "Reference" "#PWR146"
+      (at 36.83 74.2 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Value" "GND"
+      (at 36.83 78.2 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (pin "1" (uuid "96644be0-b653-4ac4-9698-df0016b866a5"))
+    (instances
+      (project "a_y_m"
+        (path "/2f2e4782-f369-4821-8f6b-862cb894a5e7/3c4cb9c0-d970-4a57-94d5-9daa6b6ac071"
+          (reference "#PWR146")
+          (unit 1)))))
+  (label "LED_Q1"
+    (at 44.45 76.2 0)
+    (fields_autoplaced)
+    (effects
+      (font (size 1.27 1.27))
+      (justify left))
+    (uuid "2c9292b1-9ad6-46c7-bb0f-9a11b5f2ca6d"))
+  (symbol
+    (lib_id "Device:LED")
+    (at 40.64 93.98 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "023665b3-f126-43d1-b32c-f1acbde7b22f")
+    (property "Reference" "D3"
+      (at 40.64 91.98 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Value" "LED rojo"
+      (at 40.64 95.98 0)
+      (effects
+        (font (size 1.27 1.27))))
+    (property "Footprint" "LED_SMD:LED_0805_2012Metric"
+      (at 40.64 93.98 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Datasheet" "~"
+      (at 40.64 93.98 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "LCSC" "C84256"
+      (at 40.64 93.98 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Fabricante" "NationStar NCD0805R1"
+      (at 40.64 93.98 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Función" "A2"
+      (at 40.64 89.48 0)
+      (effects
+        (font (size 1.8 1.8) bold)))
+    (pin "1" (uuid "cb71c83d-feb7-422f-b6c6-3c1721d58a0e"))
+    (pin "2" (uuid "c1f11ba3-2f22-418e-a323-ca45d473bff5"))
+    (instances
+      (project "a_y_m"
+        (path "/2f2e4782-f369-4821-8f6b-862cb894a5e7/3c4cb9c0-d970-4a57-94d5-9daa6b6ac071"
+          (reference "D3")
+          (unit 1)))))
+  (symbol
+    (lib_id "power:GND")
+    (at 36.83 93.98 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "5fbcdbff-1759-45be-9617-615c02bd2a48")
+    (property "Reference" "#PWR147"
+      (at 36.83 91.98 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Value" "GND"
+      (at 36.83 95.98 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (pin "1" (uuid "e11c66bb-31fe-45fe-8959-70271043f6c9"))
+    (instances
+      (project "a_y_m"
+        (path "/2f2e4782-f369-4821-8f6b-862cb894a5e7/3c4cb9c0-d970-4a57-94d5-9daa6b6ac071"
+          (reference "#PWR147")
+          (unit 1)))))
+  (label "LED_Q2"
+    (at 44.45 93.98 0)
+    (fields_autoplaced)
+    (effects
+      (font (size 1.27 1.27))
+      (justify left))
+    (uuid "09166021-b9de-43ad-9b0d-0d9a99c97752"))
+  (symbol
+    (lib_id "Device:LED")
+    (at 40.64 111.76 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "fce5568b-4cd3-4038-8ec3-552377b5ae84")
+    (property "Reference" "D4"
+      (at 40.64 109.76 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Value" "LED rojo"
+      (at 40.64 113.76 0)
+      (effects
+        (font (size 1.27 1.27))))
+    (property "Footprint" "LED_SMD:LED_0805_2012Metric"
+      (at 40.64 111.76 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Datasheet" "~"
+      (at 40.64 111.76 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "LCSC" "C84256"
+      (at 40.64 111.76 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Fabricante" "NationStar NCD0805R1"
+      (at 40.64 111.76 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Función" "A3"
+      (at 40.64 107.26 0)
+      (effects
+        (font (size 1.8 1.8) bold)))
+    (pin "1" (uuid "e600738a-1366-4010-9dd1-550393c5bad1"))
+    (pin "2" (uuid "9ec3f3b8-e124-428c-b969-10d69a5a0008"))
+    (instances
+      (project "a_y_m"
+        (path "/2f2e4782-f369-4821-8f6b-862cb894a5e7/3c4cb9c0-d970-4a57-94d5-9daa6b6ac071"
+          (reference "D4")
+          (unit 1)))))
+  (symbol
+    (lib_id "power:GND")
+    (at 36.83 111.76 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "a8cba2ab-f840-446b-8f04-c7a4a3a53119")
+    (property "Reference" "#PWR148"
+      (at 36.83 109.76 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Value" "GND"
+      (at 36.83 113.76 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (pin "1" (uuid "6f60c379-4922-441f-ab56-6c1b07b4e56f"))
+    (instances
+      (project "a_y_m"
+        (path "/2f2e4782-f369-4821-8f6b-862cb894a5e7/3c4cb9c0-d970-4a57-94d5-9daa6b6ac071"
+          (reference "#PWR148")
+          (unit 1)))))
+  (label "LED_Q3"
+    (at 44.45 111.76 0)
+    (fields_autoplaced)
+    (effects
+      (font (size 1.27 1.27))
+      (justify left))
+    (uuid "6330a8aa-3912-4862-8d05-ff780b22398a"))
+  (symbol
+    (lib_id "Device:R_Pack04")
+    (at 40.64 129.54 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "e81e913f-e79b-4bcf-b391-31a5f08af9e3")
+    (property "Reference" "RN11"
+      (at 40.64 127.54 0)
+      (effects
+        (font (size 1.27 1.27))))
+    (property "Value" "2k2 x4"
+      (at 40.64 131.54 0)
+      (effects
+        (font (size 1.27 1.27))))
+    (property "Footprint" "Resistor_SMD:R_Array_Convex_4x0603"
+      (at 40.64 129.54 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Datasheet" "~"
+      (at 40.64 129.54 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "LCSC" "C1734175"
+      (at 40.64 129.54 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Fabricante" "Bourns CAY16-2201F4LF"
+      (at 40.64 129.54 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (pin "1" (uuid "3f0ebaf0-1955-40b7-91e5-bf073030d8d5"))
+    (pin "2" (uuid "1b0e5faf-3cf8-4e63-aac7-3f9f84927879"))
+    (pin "3" (uuid "3764d168-2393-427b-85b6-a2f58f7f3041"))
+    (pin "4" (uuid "e3583f52-e19d-4a18-b6eb-5acf0e340b40"))
+    (pin "5" (uuid "3321f628-5d73-4034-922c-ea7556324e64"))
+    (pin "6" (uuid "610c573d-0d08-4634-88c8-e5a0ec87fb09"))
+    (pin "7" (uuid "c4d0245d-7ec1-4c54-b27e-cd5856703be3"))
+    (pin "8" (uuid "c87be123-32d6-4274-a338-b3cc1950218c"))
+    (instances
+      (project "a_y_m"
+        (path "/2f2e4782-f369-4821-8f6b-862cb894a5e7/3c4cb9c0-d970-4a57-94d5-9daa6b6ac071"
+          (reference "RN11")
+          (unit 1)))))
+  (global_label "Q4"
+    (shape passive)
+    (at 35.56 134.62 270)
+    (fields_autoplaced)
+    (effects
+      (font (size 1.27 1.27))
+      (justify right))
+    (uuid "690e89cd-3e05-4bdb-a69b-ebce0024515d")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 35.56 134.62 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide)))
+  (global_label "Q5"
+    (shape passive)
+    (at 38.1 134.62 270)
+    (fields_autoplaced)
+    (effects
+      (font (size 1.27 1.27))
+      (justify right))
+    (uuid "cfc4a20b-3fd4-42de-ac75-7dfe0b6b7a58")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 38.1 134.62 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide)))
+  (global_label "Q6"
+    (shape passive)
+    (at 40.64 134.62 270)
+    (fields_autoplaced)
+    (effects
+      (font (size 1.27 1.27))
+      (justify right))
+    (uuid "e7fe1bc8-144d-4ebf-8322-4cc9deac6ae9")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 40.64 134.62 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide)))
+  (global_label "Q7"
+    (shape passive)
+    (at 43.18 134.62 270)
+    (fields_autoplaced)
+    (effects
+      (font (size 1.27 1.27))
+      (justify right))
+    (uuid "b02cd289-7fca-43fc-9a07-83b6d6b4d4e8")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 43.18 134.62 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide)))
+  (label "LED_Q7"
+    (at 43.18 124.46 90)
+    (fields_autoplaced)
+    (effects
+      (font (size 1.27 1.27))
+      (justify left))
+    (uuid "ff20a092-746e-4753-aa60-8aa75677d28f"))
+  (label "LED_Q6"
+    (at 40.64 124.46 90)
+    (fields_autoplaced)
+    (effects
+      (font (size 1.27 1.27))
+      (justify left))
+    (uuid "3b0a31a1-2281-49fc-adba-91d9af67bb1d"))
+  (label "LED_Q5"
+    (at 38.1 124.46 90)
+    (fields_autoplaced)
+    (effects
+      (font (size 1.27 1.27))
+      (justify left))
+    (uuid "95dc2fdd-8dc9-4f55-ad7b-f0b7a2f47c05"))
+  (label "LED_Q4"
+    (at 35.56 124.46 90)
+    (fields_autoplaced)
+    (effects
+      (font (size 1.27 1.27))
+      (justify left))
+    (uuid "adaeac7d-2d9a-4550-8687-299662169abf"))
+  (symbol
+    (lib_id "Device:LED")
+    (at 40.64 147.32 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "d641ecf0-73f0-4a92-8ef0-27858d2a61d2")
+    (property "Reference" "D5"
+      (at 40.64 145.32 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Value" "LED rojo"
+      (at 40.64 149.32 0)
+      (effects
+        (font (size 1.27 1.27))))
+    (property "Footprint" "LED_SMD:LED_0805_2012Metric"
+      (at 40.64 147.32 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Datasheet" "~"
+      (at 40.64 147.32 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "LCSC" "C84256"
+      (at 40.64 147.32 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Fabricante" "NationStar NCD0805R1"
+      (at 40.64 147.32 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Función" "A4"
+      (at 40.64 142.82 0)
+      (effects
+        (font (size 1.8 1.8) bold)))
+    (pin "1" (uuid "77592443-91e4-4794-b47e-8d006e4af459"))
+    (pin "2" (uuid "ec8aca12-8414-4069-8724-0ef7d51e277e"))
+    (instances
+      (project "a_y_m"
+        (path "/2f2e4782-f369-4821-8f6b-862cb894a5e7/3c4cb9c0-d970-4a57-94d5-9daa6b6ac071"
+          (reference "D5")
+          (unit 1)))))
+  (symbol
+    (lib_id "power:GND")
+    (at 36.83 147.32 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "c86f0f6b-b1ac-4f9a-98ab-a5647d51779f")
+    (property "Reference" "#PWR149"
+      (at 36.83 145.32 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Value" "GND"
+      (at 36.83 149.32 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (pin "1" (uuid "ec67fa90-9d54-4df0-8d42-63de5fd96f5d"))
+    (instances
+      (project "a_y_m"
+        (path "/2f2e4782-f369-4821-8f6b-862cb894a5e7/3c4cb9c0-d970-4a57-94d5-9daa6b6ac071"
+          (reference "#PWR149")
+          (unit 1)))))
+  (label "LED_Q4"
+    (at 44.45 147.32 0)
+    (fields_autoplaced)
+    (effects
+      (font (size 1.27 1.27))
+      (justify left))
+    (uuid "500b59dc-a2ec-47e6-b466-f56f65400b2c"))
+  (symbol
+    (lib_id "Device:LED")
+    (at 40.64 165.1 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "ab1ab1ef-70e9-47f2-848c-3f805219bc04")
+    (property "Reference" "D6"
+      (at 40.64 163.1 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Value" "LED rojo"
+      (at 40.64 167.1 0)
+      (effects
+        (font (size 1.27 1.27))))
+    (property "Footprint" "LED_SMD:LED_0805_2012Metric"
+      (at 40.64 165.1 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Datasheet" "~"
+      (at 40.64 165.1 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "LCSC" "C84256"
+      (at 40.64 165.1 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Fabricante" "NationStar NCD0805R1"
+      (at 40.64 165.1 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Función" "A5"
+      (at 40.64 160.6 0)
+      (effects
+        (font (size 1.8 1.8) bold)))
+    (pin "1" (uuid "a76502b7-7638-4e25-9906-65a4b971531c"))
+    (pin "2" (uuid "68f9523a-336f-4dd1-afaa-10c1da2dc24b"))
+    (instances
+      (project "a_y_m"
+        (path "/2f2e4782-f369-4821-8f6b-862cb894a5e7/3c4cb9c0-d970-4a57-94d5-9daa6b6ac071"
+          (reference "D6")
+          (unit 1)))))
+  (symbol
+    (lib_id "power:GND")
+    (at 36.83 165.1 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "3e2630c3-3833-4c59-bc02-9d031668ce78")
+    (property "Reference" "#PWR150"
+      (at 36.83 163.1 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Value" "GND"
+      (at 36.83 167.1 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (pin "1" (uuid "62e351f0-dea5-4afc-9963-94afcb6993d2"))
+    (instances
+      (project "a_y_m"
+        (path "/2f2e4782-f369-4821-8f6b-862cb894a5e7/3c4cb9c0-d970-4a57-94d5-9daa6b6ac071"
+          (reference "#PWR150")
+          (unit 1)))))
+  (label "LED_Q5"
+    (at 44.45 165.1 0)
+    (fields_autoplaced)
+    (effects
+      (font (size 1.27 1.27))
+      (justify left))
+    (uuid "dd2c8be8-ef4f-43db-b757-e7b55b84cbed"))
+  (symbol
+    (lib_id "Device:LED")
+    (at 40.64 182.88 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "9a7231c6-e16d-4939-b9b5-f1f3008ddc7c")
+    (property "Reference" "D7"
+      (at 40.64 180.88 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Value" "LED rojo"
+      (at 40.64 184.88 0)
+      (effects
+        (font (size 1.27 1.27))))
+    (property "Footprint" "LED_SMD:LED_0805_2012Metric"
+      (at 40.64 182.88 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Datasheet" "~"
+      (at 40.64 182.88 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "LCSC" "C84256"
+      (at 40.64 182.88 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Fabricante" "NationStar NCD0805R1"
+      (at 40.64 182.88 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Función" "A6"
+      (at 40.64 178.38 0)
+      (effects
+        (font (size 1.8 1.8) bold)))
+    (pin "1" (uuid "02ca9fc1-1838-46c0-8705-ec3f82077954"))
+    (pin "2" (uuid "a0ea679b-fa76-4c9c-9242-25adb0ddf731"))
+    (instances
+      (project "a_y_m"
+        (path "/2f2e4782-f369-4821-8f6b-862cb894a5e7/3c4cb9c0-d970-4a57-94d5-9daa6b6ac071"
+          (reference "D7")
+          (unit 1)))))
+  (symbol
+    (lib_id "power:GND")
+    (at 36.83 182.88 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "7c6aebc5-2307-4f97-aa31-7b86ba89f1c4")
+    (property "Reference" "#PWR151"
+      (at 36.83 180.88 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Value" "GND"
+      (at 36.83 184.88 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (pin "1" (uuid "9a1ed297-15ad-4656-97a0-4acc316402cb"))
+    (instances
+      (project "a_y_m"
+        (path "/2f2e4782-f369-4821-8f6b-862cb894a5e7/3c4cb9c0-d970-4a57-94d5-9daa6b6ac071"
+          (reference "#PWR151")
+          (unit 1)))))
+  (label "LED_Q6"
+    (at 44.45 182.88 0)
+    (fields_autoplaced)
+    (effects
+      (font (size 1.27 1.27))
+      (justify left))
+    (uuid "011002ba-46e5-4b27-a66e-aa2b31e3ba44"))
+  (symbol
+    (lib_id "Device:LED")
+    (at 40.64 200.66 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "2c3f8923-92b1-4da1-b271-5b49451356bf")
+    (property "Reference" "D8"
+      (at 40.64 198.66 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Value" "LED rojo"
+      (at 40.64 202.66 0)
+      (effects
+        (font (size 1.27 1.27))))
+    (property "Footprint" "LED_SMD:LED_0805_2012Metric"
+      (at 40.64 200.66 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Datasheet" "~"
+      (at 40.64 200.66 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "LCSC" "C84256"
+      (at 40.64 200.66 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Fabricante" "NationStar NCD0805R1"
+      (at 40.64 200.66 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Función" "A7"
+      (at 40.64 196.16 0)
+      (effects
+        (font (size 1.8 1.8) bold)))
+    (pin "1" (uuid "9752132f-2cc7-4054-935a-d2652b261bf3"))
+    (pin "2" (uuid "1aab25b4-6b4a-42ed-8b5a-c0f89d27bab9"))
+    (instances
+      (project "a_y_m"
+        (path "/2f2e4782-f369-4821-8f6b-862cb894a5e7/3c4cb9c0-d970-4a57-94d5-9daa6b6ac071"
+          (reference "D8")
+          (unit 1)))))
+  (symbol
+    (lib_id "power:GND")
+    (at 36.83 200.66 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "6bb45684-9047-4b83-ac32-fe0957159fca")
+    (property "Reference" "#PWR152"
+      (at 36.83 198.66 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Value" "GND"
+      (at 36.83 202.66 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (pin "1" (uuid "36c322b9-1386-49a2-8156-b973093320b4"))
+    (instances
+      (project "a_y_m"
+        (path "/2f2e4782-f369-4821-8f6b-862cb894a5e7/3c4cb9c0-d970-4a57-94d5-9daa6b6ac071"
+          (reference "#PWR152")
+          (unit 1)))))
+  (label "LED_Q7"
+    (at 44.45 200.66 0)
+    (fields_autoplaced)
+    (effects
+      (font (size 1.27 1.27))
+      (justify left))
+    (uuid "24487973-c74d-476c-b44b-3dcaf06d150c"))
+  (symbol
+    (lib_id "Device:R_Pack04")
+    (at 40.64 218.44 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "075bd14b-a6a5-4bd7-8cb8-e7f02aa6a9a1")
+    (property "Reference" "RN12"
+      (at 40.64 216.44 0)
+      (effects
+        (font (size 1.27 1.27))))
+    (property "Value" "2k2 x4"
+      (at 40.64 220.44 0)
+      (effects
+        (font (size 1.27 1.27))))
+    (property "Footprint" "Resistor_SMD:R_Array_Convex_4x0603"
+      (at 40.64 218.44 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Datasheet" "~"
+      (at 40.64 218.44 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "LCSC" "C1734175"
+      (at 40.64 218.44 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Fabricante" "Bourns CAY16-2201F4LF"
+      (at 40.64 218.44 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (pin "1" (uuid "eba0b1e3-13dc-4989-945f-a96350b54818"))
+    (pin "2" (uuid "83c7af73-391e-46da-a2e4-13f9581233ab"))
+    (pin "3" (uuid "b4c1df4e-00e6-400c-a183-2027a34b9be2"))
+    (pin "4" (uuid "cab1ea19-dc26-457f-b7ed-01f7bf546142"))
+    (pin "5" (uuid "697e7a61-191d-41ec-a718-ab5d2d90f867"))
+    (pin "6" (uuid "996cca63-469f-4777-8d65-ef8cf62df9af"))
+    (pin "7" (uuid "1a170d4b-0c69-4a24-a61e-0d2712ce8acd"))
+    (pin "8" (uuid "f25b2f2b-5fb7-4fe2-b4da-013ee26093c2"))
+    (instances
+      (project "a_y_m"
+        (path "/2f2e4782-f369-4821-8f6b-862cb894a5e7/3c4cb9c0-d970-4a57-94d5-9daa6b6ac071"
+          (reference "RN12")
+          (unit 1)))))
+  (global_label "Q8"
+    (shape passive)
+    (at 35.56 223.52 270)
+    (fields_autoplaced)
+    (effects
+      (font (size 1.27 1.27))
+      (justify right))
+    (uuid "18a3efd1-c0a8-43d6-9a24-fa9dd1d6b58c")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 35.56 223.52 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide)))
+  (global_label "Q9"
+    (shape passive)
+    (at 38.1 223.52 270)
+    (fields_autoplaced)
+    (effects
+      (font (size 1.27 1.27))
+      (justify right))
+    (uuid "30bceda9-01b7-478a-a71a-444891f29134")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 38.1 223.52 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide)))
+  (global_label "Q10"
+    (shape passive)
+    (at 40.64 223.52 270)
+    (fields_autoplaced)
+    (effects
+      (font (size 1.27 1.27))
+      (justify right))
+    (uuid "3a72e87d-6ec8-4aa5-b345-f1f264807f57")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 40.64 223.52 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide)))
+  (global_label "Q11"
+    (shape passive)
+    (at 43.18 223.52 270)
+    (fields_autoplaced)
+    (effects
+      (font (size 1.27 1.27))
+      (justify right))
+    (uuid "bc2c1829-445e-4f00-bc59-57b4cd3fe62e")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 43.18 223.52 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide)))
+  (label "LED_Q11"
+    (at 43.18 213.36 90)
+    (fields_autoplaced)
+    (effects
+      (font (size 1.27 1.27))
+      (justify left))
+    (uuid "2b7e4d90-a60d-4fc4-99a2-112dd8c00928"))
+  (label "LED_Q10"
+    (at 40.64 213.36 90)
+    (fields_autoplaced)
+    (effects
+      (font (size 1.27 1.27))
+      (justify left))
+    (uuid "7b86aec4-9b29-402e-adc6-3306134bc42d"))
+  (label "LED_Q9"
+    (at 38.1 213.36 90)
+    (fields_autoplaced)
+    (effects
+      (font (size 1.27 1.27))
+      (justify left))
+    (uuid "2689a07c-fa1c-4e4e-a1c6-60bf6e0593ad"))
+  (label "LED_Q8"
+    (at 35.56 213.36 90)
+    (fields_autoplaced)
+    (effects
+      (font (size 1.27 1.27))
+      (justify left))
+    (uuid "c891d2d8-1258-490a-9aad-161d8c18e9e9"))
+  (symbol
+    (lib_id "Device:LED")
+    (at 40.64 236.22 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "85c2238a-6958-4e42-abf8-7a1012fe01b9")
+    (property "Reference" "D9"
+      (at 40.64 234.22 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Value" "LED rojo"
+      (at 40.64 238.22 0)
+      (effects
+        (font (size 1.27 1.27))))
+    (property "Footprint" "LED_SMD:LED_0805_2012Metric"
+      (at 40.64 236.22 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Datasheet" "~"
+      (at 40.64 236.22 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "LCSC" "C84256"
+      (at 40.64 236.22 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Fabricante" "NationStar NCD0805R1"
+      (at 40.64 236.22 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Función" "A8"
+      (at 40.64 231.72 0)
+      (effects
+        (font (size 1.8 1.8) bold)))
+    (pin "1" (uuid "15c0caa0-b9a6-4471-8b27-a9c0969c5261"))
+    (pin "2" (uuid "f0168b87-d424-4432-b4f1-718ce76410e4"))
+    (instances
+      (project "a_y_m"
+        (path "/2f2e4782-f369-4821-8f6b-862cb894a5e7/3c4cb9c0-d970-4a57-94d5-9daa6b6ac071"
+          (reference "D9")
+          (unit 1)))))
+  (symbol
+    (lib_id "power:GND")
+    (at 36.83 236.22 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "835318de-bdd6-462d-9ddc-be92b40d26cb")
+    (property "Reference" "#PWR153"
+      (at 36.83 234.22 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Value" "GND"
+      (at 36.83 238.22 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (pin "1" (uuid "e6ada996-df35-4580-9091-1a18f2bb9b67"))
+    (instances
+      (project "a_y_m"
+        (path "/2f2e4782-f369-4821-8f6b-862cb894a5e7/3c4cb9c0-d970-4a57-94d5-9daa6b6ac071"
+          (reference "#PWR153")
+          (unit 1)))))
+  (label "LED_Q8"
+    (at 44.45 236.22 0)
+    (fields_autoplaced)
+    (effects
+      (font (size 1.27 1.27))
+      (justify left))
+    (uuid "4dd8fc85-a679-4a78-a4c8-3e651d507963"))
+  (symbol
+    (lib_id "Device:LED")
+    (at 40.64 254 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "bdf0af70-d3d6-4ab3-9881-f7af950ce726")
+    (property "Reference" "D10"
+      (at 40.64 252 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Value" "LED rojo"
+      (at 40.64 256 0)
+      (effects
+        (font (size 1.27 1.27))))
+    (property "Footprint" "LED_SMD:LED_0805_2012Metric"
+      (at 40.64 254 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Datasheet" "~"
+      (at 40.64 254 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "LCSC" "C84256"
+      (at 40.64 254 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Fabricante" "NationStar NCD0805R1"
+      (at 40.64 254 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Función" "A9"
+      (at 40.64 249.5 0)
+      (effects
+        (font (size 1.8 1.8) bold)))
+    (pin "1" (uuid "447d28a8-31f2-456d-8f10-01124c324fb5"))
+    (pin "2" (uuid "cf278728-3533-4909-8d05-8515841f3d01"))
+    (instances
+      (project "a_y_m"
+        (path "/2f2e4782-f369-4821-8f6b-862cb894a5e7/3c4cb9c0-d970-4a57-94d5-9daa6b6ac071"
+          (reference "D10")
+          (unit 1)))))
+  (symbol
+    (lib_id "power:GND")
+    (at 36.83 254 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "835b3bde-60bf-4403-8108-8190acfd9a5f")
+    (property "Reference" "#PWR154"
+      (at 36.83 252 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Value" "GND"
+      (at 36.83 256 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (pin "1" (uuid "f549633f-1ab9-4f7c-8724-6f7768432f65"))
+    (instances
+      (project "a_y_m"
+        (path "/2f2e4782-f369-4821-8f6b-862cb894a5e7/3c4cb9c0-d970-4a57-94d5-9daa6b6ac071"
+          (reference "#PWR154")
+          (unit 1)))))
+  (label "LED_Q9"
+    (at 44.45 254 0)
+    (fields_autoplaced)
+    (effects
+      (font (size 1.27 1.27))
+      (justify left))
+    (uuid "723eab11-bb56-41b8-a109-3bbd6ceeac1a"))
+  (symbol
+    (lib_id "Device:LED")
+    (at 40.64 271.78 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "56f794ce-7c04-480b-8d7e-663265f6ec95")
+    (property "Reference" "D11"
+      (at 40.64 269.78 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Value" "LED rojo"
+      (at 40.64 273.78 0)
+      (effects
+        (font (size 1.27 1.27))))
+    (property "Footprint" "LED_SMD:LED_0805_2012Metric"
+      (at 40.64 271.78 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Datasheet" "~"
+      (at 40.64 271.78 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "LCSC" "C84256"
+      (at 40.64 271.78 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Fabricante" "NationStar NCD0805R1"
+      (at 40.64 271.78 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Función" "A10"
+      (at 40.64 267.28 0)
+      (effects
+        (font (size 1.8 1.8) bold)))
+    (pin "1" (uuid "aa569bfd-d8c0-4b83-a720-924c58222583"))
+    (pin "2" (uuid "d4271798-ea4e-42af-b58e-8a96f95866a8"))
+    (instances
+      (project "a_y_m"
+        (path "/2f2e4782-f369-4821-8f6b-862cb894a5e7/3c4cb9c0-d970-4a57-94d5-9daa6b6ac071"
+          (reference "D11")
+          (unit 1)))))
+  (symbol
+    (lib_id "power:GND")
+    (at 36.83 271.78 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "b0e7ebdf-bef7-486f-b9b7-949ddd11968c")
+    (property "Reference" "#PWR155"
+      (at 36.83 269.78 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Value" "GND"
+      (at 36.83 273.78 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (pin "1" (uuid "95cf00a7-af63-4492-ad35-4a2cfbca1d10"))
+    (instances
+      (project "a_y_m"
+        (path "/2f2e4782-f369-4821-8f6b-862cb894a5e7/3c4cb9c0-d970-4a57-94d5-9daa6b6ac071"
+          (reference "#PWR155")
+          (unit 1)))))
+  (label "LED_Q10"
+    (at 44.45 271.78 0)
+    (fields_autoplaced)
+    (effects
+      (font (size 1.27 1.27))
+      (justify left))
+    (uuid "b6e995c3-5e1f-447a-a9d0-f26ae23468bb"))
+  (symbol
+    (lib_id "Device:LED")
+    (at 40.64 289.56 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "722d5bac-9f0b-4d15-873f-f5b609acf686")
+    (property "Reference" "D12"
+      (at 40.64 287.56 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Value" "LED rojo"
+      (at 40.64 291.56 0)
+      (effects
+        (font (size 1.27 1.27))))
+    (property "Footprint" "LED_SMD:LED_0805_2012Metric"
+      (at 40.64 289.56 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Datasheet" "~"
+      (at 40.64 289.56 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "LCSC" "C84256"
+      (at 40.64 289.56 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Fabricante" "NationStar NCD0805R1"
+      (at 40.64 289.56 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Función" "A11"
+      (at 40.64 285.06 0)
+      (effects
+        (font (size 1.8 1.8) bold)))
+    (pin "1" (uuid "33152f87-1d8b-46bd-bfed-3379ba0a1645"))
+    (pin "2" (uuid "a93e9d8d-4d7c-4e21-bfe9-1899773d3053"))
+    (instances
+      (project "a_y_m"
+        (path "/2f2e4782-f369-4821-8f6b-862cb894a5e7/3c4cb9c0-d970-4a57-94d5-9daa6b6ac071"
+          (reference "D12")
+          (unit 1)))))
+  (symbol
+    (lib_id "power:GND")
+    (at 36.83 289.56 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "92c66739-d789-48a4-9ee2-c2b20dc927c4")
+    (property "Reference" "#PWR156"
+      (at 36.83 287.56 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Value" "GND"
+      (at 36.83 291.56 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (pin "1" (uuid "b1aa1776-600d-47db-99f1-9a9f2735dc5b"))
+    (instances
+      (project "a_y_m"
+        (path "/2f2e4782-f369-4821-8f6b-862cb894a5e7/3c4cb9c0-d970-4a57-94d5-9daa6b6ac071"
+          (reference "#PWR156")
+          (unit 1)))))
+  (label "LED_Q11"
+    (at 44.45 289.56 0)
+    (fields_autoplaced)
+    (effects
+      (font (size 1.27 1.27))
+      (justify left))
+    (uuid "cf056646-ef2b-466c-bfaa-9f985e9cf0f5"))
+  (symbol
+    (lib_id "Device:R_Pack04")
+    (at 81.28 40.64 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "9fd1021c-a880-40c0-a3ca-be5966147de9")
+    (property "Reference" "RN13"
+      (at 81.28 38.64 0)
+      (effects
+        (font (size 1.27 1.27))))
+    (property "Value" "2k2 x4"
+      (at 81.28 42.64 0)
+      (effects
+        (font (size 1.27 1.27))))
+    (property "Footprint" "Resistor_SMD:R_Array_Convex_4x0603"
+      (at 81.28 40.64 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Datasheet" "~"
+      (at 81.28 40.64 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "LCSC" "C1734175"
+      (at 81.28 40.64 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Fabricante" "Bourns CAY16-2201F4LF"
+      (at 81.28 40.64 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (pin "1" (uuid "9d872133-2e70-4dbe-9b17-285c7538d14d"))
+    (pin "2" (uuid "08195693-4924-4ede-95b9-2b6a70a0ac83"))
+    (pin "3" (uuid "5e2aaf96-21a0-4265-ad4c-b91d1440317d"))
+    (pin "4" (uuid "318d490a-2f35-4099-aafa-57a9e8d5abf2"))
+    (pin "5" (uuid "1522b4ca-b69d-4e71-833b-60ac45e8f6c2"))
+    (pin "6" (uuid "fa404f4e-236b-4a75-be38-6ed2fee3c28c"))
+    (pin "7" (uuid "8c4e3fce-a9dd-4fb9-81dd-7d2248c790f2"))
+    (pin "8" (uuid "da28a404-5150-45c1-ad01-eb8dcf6985bc"))
+    (instances
+      (project "a_y_m"
+        (path "/2f2e4782-f369-4821-8f6b-862cb894a5e7/3c4cb9c0-d970-4a57-94d5-9daa6b6ac071"
+          (reference "RN13")
+          (unit 1)))))
+  (global_label "Q12"
+    (shape passive)
+    (at 76.2 45.72 270)
+    (fields_autoplaced)
+    (effects
+      (font (size 1.27 1.27))
+      (justify right))
+    (uuid "3659d86d-45a4-475a-ac5a-73310dad0040")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 76.2 45.72 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide)))
+  (global_label "Q13"
+    (shape passive)
+    (at 78.74 45.72 270)
+    (fields_autoplaced)
+    (effects
+      (font (size 1.27 1.27))
+      (justify right))
+    (uuid "a5038ced-35eb-4640-a722-488db8841afa")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 78.74 45.72 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide)))
+  (global_label "Q14"
+    (shape passive)
+    (at 81.28 45.72 270)
+    (fields_autoplaced)
+    (effects
+      (font (size 1.27 1.27))
+      (justify right))
+    (uuid "c9d2eb08-0f7f-43b2-b71c-d342aff4aff1")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 81.28 45.72 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide)))
+  (global_label "Q15"
+    (shape passive)
+    (at 83.82 45.72 270)
+    (fields_autoplaced)
+    (effects
+      (font (size 1.27 1.27))
+      (justify right))
+    (uuid "941aa734-b2ff-4aef-9a85-9cab90eec091")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 83.82 45.72 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide)))
+  (label "LED_Q15"
+    (at 83.82 35.56 90)
+    (fields_autoplaced)
+    (effects
+      (font (size 1.27 1.27))
+      (justify left))
+    (uuid "59264709-310d-4035-990c-f2a0dbc3de8c"))
+  (label "LED_Q14"
+    (at 81.28 35.56 90)
+    (fields_autoplaced)
+    (effects
+      (font (size 1.27 1.27))
+      (justify left))
+    (uuid "c37a5456-cff7-439e-9ca1-a5f3774aa30c"))
+  (label "LED_Q13"
+    (at 78.74 35.56 90)
+    (fields_autoplaced)
+    (effects
+      (font (size 1.27 1.27))
+      (justify left))
+    (uuid "09e2c1f7-af2d-4d45-bf32-b525bf093383"))
+  (label "LED_Q12"
+    (at 76.2 35.56 90)
+    (fields_autoplaced)
+    (effects
+      (font (size 1.27 1.27))
+      (justify left))
+    (uuid "f6d598d8-9c73-4dca-95d1-c78300555e6c"))
+  (symbol
+    (lib_id "Device:LED")
+    (at 81.28 58.42 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "8745121d-d189-43ab-85fc-bf7302b2b5d7")
+    (property "Reference" "D13"
+      (at 81.28 56.42 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Value" "LED rojo"
+      (at 81.28 60.42 0)
+      (effects
+        (font (size 1.27 1.27))))
+    (property "Footprint" "LED_SMD:LED_0805_2012Metric"
+      (at 81.28 58.42 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Datasheet" "~"
+      (at 81.28 58.42 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "LCSC" "C84256"
+      (at 81.28 58.42 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Fabricante" "NationStar NCD0805R1"
+      (at 81.28 58.42 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Función" "A12"
+      (at 81.28 53.92 0)
+      (effects
+        (font (size 1.8 1.8) bold)))
+    (pin "1" (uuid "26b5ce11-92f0-45b1-a462-08701cf769a2"))
+    (pin "2" (uuid "0f85fd60-9295-4e6d-a204-7fdaa14b8b37"))
+    (instances
+      (project "a_y_m"
+        (path "/2f2e4782-f369-4821-8f6b-862cb894a5e7/3c4cb9c0-d970-4a57-94d5-9daa6b6ac071"
+          (reference "D13")
+          (unit 1)))))
+  (symbol
+    (lib_id "power:GND")
+    (at 77.47 58.42 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "ebe2db68-ae2d-4ad9-89e0-60d04d1c4fd1")
+    (property "Reference" "#PWR157"
+      (at 77.47 56.42 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Value" "GND"
+      (at 77.47 60.42 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (pin "1" (uuid "6ad82588-5fb8-442e-9bc3-7d0edf376559"))
+    (instances
+      (project "a_y_m"
+        (path "/2f2e4782-f369-4821-8f6b-862cb894a5e7/3c4cb9c0-d970-4a57-94d5-9daa6b6ac071"
+          (reference "#PWR157")
+          (unit 1)))))
+  (label "LED_Q12"
+    (at 85.09 58.42 0)
+    (fields_autoplaced)
+    (effects
+      (font (size 1.27 1.27))
+      (justify left))
+    (uuid "94597d70-1800-4695-aa60-d5e60b81346d"))
+  (symbol
+    (lib_id "Device:LED")
+    (at 81.28 76.2 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "4e1b0ad7-73a2-4855-901d-64825a6de292")
+    (property "Reference" "D14"
+      (at 81.28 74.2 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Value" "LED rojo"
+      (at 81.28 78.2 0)
+      (effects
+        (font (size 1.27 1.27))))
+    (property "Footprint" "LED_SMD:LED_0805_2012Metric"
+      (at 81.28 76.2 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Datasheet" "~"
+      (at 81.28 76.2 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "LCSC" "C84256"
+      (at 81.28 76.2 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Fabricante" "NationStar NCD0805R1"
+      (at 81.28 76.2 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Función" "A13"
+      (at 81.28 71.7 0)
+      (effects
+        (font (size 1.8 1.8) bold)))
+    (pin "1" (uuid "521e674f-0534-458c-b874-b457441a10a9"))
+    (pin "2" (uuid "2d279369-5c06-4126-a297-c13c8e0c705d"))
+    (instances
+      (project "a_y_m"
+        (path "/2f2e4782-f369-4821-8f6b-862cb894a5e7/3c4cb9c0-d970-4a57-94d5-9daa6b6ac071"
+          (reference "D14")
+          (unit 1)))))
+  (symbol
+    (lib_id "power:GND")
+    (at 77.47 76.2 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "6c711bce-561c-4adc-83fe-242c37de610e")
+    (property "Reference" "#PWR158"
+      (at 77.47 74.2 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Value" "GND"
+      (at 77.47 78.2 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (pin "1" (uuid "d365d162-d1af-4fc9-9bfb-db9ea38ad588"))
+    (instances
+      (project "a_y_m"
+        (path "/2f2e4782-f369-4821-8f6b-862cb894a5e7/3c4cb9c0-d970-4a57-94d5-9daa6b6ac071"
+          (reference "#PWR158")
+          (unit 1)))))
+  (label "LED_Q13"
+    (at 85.09 76.2 0)
+    (fields_autoplaced)
+    (effects
+      (font (size 1.27 1.27))
+      (justify left))
+    (uuid "a038b595-0981-4e8b-9ddd-40f5022f43fe"))
+  (symbol
+    (lib_id "Device:LED")
+    (at 81.28 93.98 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "825ed84b-188d-4f1c-a834-9abd13327f1c")
+    (property "Reference" "D15"
+      (at 81.28 91.98 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Value" "LED rojo"
+      (at 81.28 95.98 0)
+      (effects
+        (font (size 1.27 1.27))))
+    (property "Footprint" "LED_SMD:LED_0805_2012Metric"
+      (at 81.28 93.98 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Datasheet" "~"
+      (at 81.28 93.98 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "LCSC" "C84256"
+      (at 81.28 93.98 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Fabricante" "NationStar NCD0805R1"
+      (at 81.28 93.98 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Función" "A14"
+      (at 81.28 89.48 0)
+      (effects
+        (font (size 1.8 1.8) bold)))
+    (pin "1" (uuid "5843907b-e5d7-43f8-83e2-494073a7a70a"))
+    (pin "2" (uuid "48c47f2e-3bec-47f1-afe8-89fe1414c850"))
+    (instances
+      (project "a_y_m"
+        (path "/2f2e4782-f369-4821-8f6b-862cb894a5e7/3c4cb9c0-d970-4a57-94d5-9daa6b6ac071"
+          (reference "D15")
+          (unit 1)))))
+  (symbol
+    (lib_id "power:GND")
+    (at 77.47 93.98 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "e7e8886c-716e-401c-b834-b89a81028e4a")
+    (property "Reference" "#PWR159"
+      (at 77.47 91.98 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Value" "GND"
+      (at 77.47 95.98 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (pin "1" (uuid "cbdc5cc4-dfeb-4cb7-a214-599bc1881c9b"))
+    (instances
+      (project "a_y_m"
+        (path "/2f2e4782-f369-4821-8f6b-862cb894a5e7/3c4cb9c0-d970-4a57-94d5-9daa6b6ac071"
+          (reference "#PWR159")
+          (unit 1)))))
+  (label "LED_Q14"
+    (at 85.09 93.98 0)
+    (fields_autoplaced)
+    (effects
+      (font (size 1.27 1.27))
+      (justify left))
+    (uuid "2d7c847a-d933-483e-8aa8-3e174fd08f4a"))
+  (symbol
+    (lib_id "Device:LED")
+    (at 81.28 111.76 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "487f6bbc-2244-4c8f-badf-c4b591e01ecc")
+    (property "Reference" "D16"
+      (at 81.28 109.76 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Value" "LED rojo"
+      (at 81.28 113.76 0)
+      (effects
+        (font (size 1.27 1.27))))
+    (property "Footprint" "LED_SMD:LED_0805_2012Metric"
+      (at 81.28 111.76 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Datasheet" "~"
+      (at 81.28 111.76 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "LCSC" "C84256"
+      (at 81.28 111.76 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Fabricante" "NationStar NCD0805R1"
+      (at 81.28 111.76 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Función" "A15"
+      (at 81.28 107.26 0)
+      (effects
+        (font (size 1.8 1.8) bold)))
+    (pin "1" (uuid "4f62806a-45a7-431f-bce0-f0a64ecea53f"))
+    (pin "2" (uuid "284e064c-ce22-4fad-ae8b-460fd1869e1b"))
+    (instances
+      (project "a_y_m"
+        (path "/2f2e4782-f369-4821-8f6b-862cb894a5e7/3c4cb9c0-d970-4a57-94d5-9daa6b6ac071"
+          (reference "D16")
+          (unit 1)))))
+  (symbol
+    (lib_id "power:GND")
+    (at 77.47 111.76 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "607dc405-dd60-4d25-97a2-61735660928a")
+    (property "Reference" "#PWR160"
+      (at 77.47 109.76 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Value" "GND"
+      (at 77.47 113.76 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (pin "1" (uuid "8954e521-5258-47bf-8fe7-4f50986556a6"))
+    (instances
+      (project "a_y_m"
+        (path "/2f2e4782-f369-4821-8f6b-862cb894a5e7/3c4cb9c0-d970-4a57-94d5-9daa6b6ac071"
+          (reference "#PWR160")
+          (unit 1)))))
+  (label "LED_Q15"
+    (at 85.09 111.76 0)
+    (fields_autoplaced)
+    (effects
+      (font (size 1.27 1.27))
+      (justify left))
+    (uuid "bba2f7ac-0a81-4813-bcee-b1c2a81eded3"))
+  (symbol
+    (lib_id "Device:R_Pack04")
+    (at 81.28 129.54 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "a7e2d557-7db8-4f7e-a1e0-f600983dd16b")
+    (property "Reference" "RN14"
+      (at 81.28 127.54 0)
+      (effects
+        (font (size 1.27 1.27))))
+    (property "Value" "2k2 x4"
+      (at 81.28 131.54 0)
+      (effects
+        (font (size 1.27 1.27))))
+    (property "Footprint" "Resistor_SMD:R_Array_Convex_4x0603"
+      (at 81.28 129.54 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Datasheet" "~"
+      (at 81.28 129.54 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "LCSC" "C1734175"
+      (at 81.28 129.54 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Fabricante" "Bourns CAY16-2201F4LF"
+      (at 81.28 129.54 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (pin "1" (uuid "06723b32-64c4-429c-9063-03d61515e5f3"))
+    (pin "2" (uuid "10c4bf7f-908f-421f-8837-e7c0af1ac3d6"))
+    (pin "3" (uuid "32dda6af-6db5-4897-8d40-79e0cd7d9c78"))
+    (pin "4" (uuid "08864ac1-21a5-4b09-8c28-b98982f96c11"))
+    (pin "5" (uuid "8a346c4a-12ad-4888-9401-48ff3c5ef8b9"))
+    (pin "6" (uuid "0b11bade-f9f6-4b89-9a0e-6ab6fe546523"))
+    (pin "7" (uuid "5acf96c3-513f-492a-8599-3c1234bfb938"))
+    (pin "8" (uuid "7c6ae3c0-fff9-42f9-818d-7d0b60daf5cc"))
+    (instances
+      (project "a_y_m"
+        (path "/2f2e4782-f369-4821-8f6b-862cb894a5e7/3c4cb9c0-d970-4a57-94d5-9daa6b6ac071"
+          (reference "RN14")
+          (unit 1)))))
+  (global_label "MEM0"
+    (shape passive)
+    (at 76.2 134.62 270)
+    (fields_autoplaced)
+    (effects
+      (font (size 1.27 1.27))
+      (justify right))
+    (uuid "4b663af2-a345-4aa9-9477-1a1a6ed688d4")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 76.2 134.62 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide)))
+  (global_label "MEM1"
+    (shape passive)
+    (at 78.74 134.62 270)
+    (fields_autoplaced)
+    (effects
+      (font (size 1.27 1.27))
+      (justify right))
+    (uuid "ebd79bc9-7b49-4326-b3ad-8ebf756c0f6e")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 78.74 134.62 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide)))
+  (global_label "MEM2"
+    (shape passive)
+    (at 81.28 134.62 270)
+    (fields_autoplaced)
+    (effects
+      (font (size 1.27 1.27))
+      (justify right))
+    (uuid "f1153ede-5be7-4370-b035-ad72f1f853e1")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 81.28 134.62 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide)))
+  (global_label "MEM3"
+    (shape passive)
+    (at 83.82 134.62 270)
+    (fields_autoplaced)
+    (effects
+      (font (size 1.27 1.27))
+      (justify right))
+    (uuid "e4216d96-b5ba-43aa-987b-5978b906f1c9")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 83.82 134.62 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide)))
+  (label "LED_MEM3"
+    (at 83.82 124.46 90)
+    (fields_autoplaced)
+    (effects
+      (font (size 1.27 1.27))
+      (justify left))
+    (uuid "87ae3606-be3a-46fe-8f83-217358b32194"))
+  (label "LED_MEM2"
+    (at 81.28 124.46 90)
+    (fields_autoplaced)
+    (effects
+      (font (size 1.27 1.27))
+      (justify left))
+    (uuid "96c70c3d-518d-440c-a5d0-e91d715965e9"))
+  (label "LED_MEM1"
+    (at 78.74 124.46 90)
+    (fields_autoplaced)
+    (effects
+      (font (size 1.27 1.27))
+      (justify left))
+    (uuid "f5ab12e5-fc0b-45f3-ba4a-059c391dfe2c"))
+  (label "LED_MEM0"
+    (at 76.2 124.46 90)
+    (fields_autoplaced)
+    (effects
+      (font (size 1.27 1.27))
+      (justify left))
+    (uuid "cc27ac13-561f-4ce2-959d-35d98701f9a9"))
+  (symbol
+    (lib_id "Device:LED")
+    (at 81.28 147.32 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "53352c81-5c8f-4d9b-98c6-26593b825729")
+    (property "Reference" "D17"
+      (at 81.28 145.32 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Value" "LED blanco"
+      (at 81.28 149.32 0)
+      (effects
+        (font (size 1.27 1.27))))
+    (property "Footprint" "LED_SMD:LED_0805_2012Metric"
+      (at 81.28 147.32 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Datasheet" "~"
+      (at 81.28 147.32 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "LCSC" "C34499"
+      (at 81.28 147.32 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Fabricante" "Kento KT-0805W"
+      (at 81.28 147.32 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Función" "M0"
+      (at 81.28 142.82 0)
+      (effects
+        (font (size 1.8 1.8) bold)))
+    (pin "1" (uuid "723664a2-50a5-4e25-a3bd-92f19163d77e"))
+    (pin "2" (uuid "3898a4b3-9da5-4de8-94af-6bd44f1f6cc4"))
+    (instances
+      (project "a_y_m"
+        (path "/2f2e4782-f369-4821-8f6b-862cb894a5e7/3c4cb9c0-d970-4a57-94d5-9daa6b6ac071"
+          (reference "D17")
+          (unit 1)))))
+  (symbol
+    (lib_id "power:GND")
+    (at 77.47 147.32 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "4b04b3c5-44ec-4340-bc14-1ea32d501241")
+    (property "Reference" "#PWR161"
+      (at 77.47 145.32 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Value" "GND"
+      (at 77.47 149.32 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (pin "1" (uuid "ca9f1809-7191-40d9-b3b1-ed4f4a79ab95"))
+    (instances
+      (project "a_y_m"
+        (path "/2f2e4782-f369-4821-8f6b-862cb894a5e7/3c4cb9c0-d970-4a57-94d5-9daa6b6ac071"
+          (reference "#PWR161")
+          (unit 1)))))
+  (label "LED_MEM0"
+    (at 85.09 147.32 0)
+    (fields_autoplaced)
+    (effects
+      (font (size 1.27 1.27))
+      (justify left))
+    (uuid "4ea939ad-b3c2-406a-8896-0b86cb201c86"))
+  (symbol
+    (lib_id "Device:LED")
+    (at 81.28 165.1 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "f9773004-1070-4174-8383-b1649d73b0d5")
+    (property "Reference" "D18"
+      (at 81.28 163.1 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Value" "LED blanco"
+      (at 81.28 167.1 0)
+      (effects
+        (font (size 1.27 1.27))))
+    (property "Footprint" "LED_SMD:LED_0805_2012Metric"
+      (at 81.28 165.1 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Datasheet" "~"
+      (at 81.28 165.1 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "LCSC" "C34499"
+      (at 81.28 165.1 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Fabricante" "Kento KT-0805W"
+      (at 81.28 165.1 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Función" "M1"
+      (at 81.28 160.6 0)
+      (effects
+        (font (size 1.8 1.8) bold)))
+    (pin "1" (uuid "3971b776-48d2-4d63-8b14-021fa0888067"))
+    (pin "2" (uuid "52944fb3-4840-49c8-a9a4-3158b1876fee"))
+    (instances
+      (project "a_y_m"
+        (path "/2f2e4782-f369-4821-8f6b-862cb894a5e7/3c4cb9c0-d970-4a57-94d5-9daa6b6ac071"
+          (reference "D18")
+          (unit 1)))))
+  (symbol
+    (lib_id "power:GND")
+    (at 77.47 165.1 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "8792481a-bab5-461f-9456-38266df1b637")
+    (property "Reference" "#PWR162"
+      (at 77.47 163.1 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Value" "GND"
+      (at 77.47 167.1 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (pin "1" (uuid "91c36228-f462-4263-9730-5c425e96190d"))
+    (instances
+      (project "a_y_m"
+        (path "/2f2e4782-f369-4821-8f6b-862cb894a5e7/3c4cb9c0-d970-4a57-94d5-9daa6b6ac071"
+          (reference "#PWR162")
+          (unit 1)))))
+  (label "LED_MEM1"
+    (at 85.09 165.1 0)
+    (fields_autoplaced)
+    (effects
+      (font (size 1.27 1.27))
+      (justify left))
+    (uuid "ae52fe1f-be94-4fb2-9eb6-69f8a9ed3c06"))
+  (symbol
+    (lib_id "Device:LED")
+    (at 81.28 182.88 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "d0dd6c9d-980a-458e-914b-2d7ccc1edbfd")
+    (property "Reference" "D19"
+      (at 81.28 180.88 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Value" "LED blanco"
+      (at 81.28 184.88 0)
+      (effects
+        (font (size 1.27 1.27))))
+    (property "Footprint" "LED_SMD:LED_0805_2012Metric"
+      (at 81.28 182.88 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Datasheet" "~"
+      (at 81.28 182.88 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "LCSC" "C34499"
+      (at 81.28 182.88 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Fabricante" "Kento KT-0805W"
+      (at 81.28 182.88 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Función" "M2"
+      (at 81.28 178.38 0)
+      (effects
+        (font (size 1.8 1.8) bold)))
+    (pin "1" (uuid "b7ba280d-c769-46a6-a0e2-2f7fb75da961"))
+    (pin "2" (uuid "49d5bf4a-1894-4f77-bd55-9331e46c761b"))
+    (instances
+      (project "a_y_m"
+        (path "/2f2e4782-f369-4821-8f6b-862cb894a5e7/3c4cb9c0-d970-4a57-94d5-9daa6b6ac071"
+          (reference "D19")
+          (unit 1)))))
+  (symbol
+    (lib_id "power:GND")
+    (at 77.47 182.88 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "7c00aba6-cf3d-4598-b2e9-aabf754b323c")
+    (property "Reference" "#PWR163"
+      (at 77.47 180.88 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Value" "GND"
+      (at 77.47 184.88 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (pin "1" (uuid "890c9473-1548-4f89-95a3-5e95aff104c1"))
+    (instances
+      (project "a_y_m"
+        (path "/2f2e4782-f369-4821-8f6b-862cb894a5e7/3c4cb9c0-d970-4a57-94d5-9daa6b6ac071"
+          (reference "#PWR163")
+          (unit 1)))))
+  (label "LED_MEM2"
+    (at 85.09 182.88 0)
+    (fields_autoplaced)
+    (effects
+      (font (size 1.27 1.27))
+      (justify left))
+    (uuid "0066b39d-ebac-4ff9-afce-561635864f4b"))
+  (symbol
+    (lib_id "Device:LED")
+    (at 81.28 200.66 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "369bd643-aef4-4093-b1f3-efdc53189c1c")
+    (property "Reference" "D20"
+      (at 81.28 198.66 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Value" "LED blanco"
+      (at 81.28 202.66 0)
+      (effects
+        (font (size 1.27 1.27))))
+    (property "Footprint" "LED_SMD:LED_0805_2012Metric"
+      (at 81.28 200.66 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Datasheet" "~"
+      (at 81.28 200.66 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "LCSC" "C34499"
+      (at 81.28 200.66 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Fabricante" "Kento KT-0805W"
+      (at 81.28 200.66 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Función" "M3"
+      (at 81.28 196.16 0)
+      (effects
+        (font (size 1.8 1.8) bold)))
+    (pin "1" (uuid "6fff9690-c6fd-409b-824a-247392d2453a"))
+    (pin "2" (uuid "9183c5dc-d37b-4d1f-b862-624fa21bb6b2"))
+    (instances
+      (project "a_y_m"
+        (path "/2f2e4782-f369-4821-8f6b-862cb894a5e7/3c4cb9c0-d970-4a57-94d5-9daa6b6ac071"
+          (reference "D20")
+          (unit 1)))))
+  (symbol
+    (lib_id "power:GND")
+    (at 77.47 200.66 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "398cc923-468b-414f-a3fe-d7c27cf77359")
+    (property "Reference" "#PWR164"
+      (at 77.47 198.66 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Value" "GND"
+      (at 77.47 202.66 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (pin "1" (uuid "5381907a-4542-4063-9997-2f31b3455261"))
+    (instances
+      (project "a_y_m"
+        (path "/2f2e4782-f369-4821-8f6b-862cb894a5e7/3c4cb9c0-d970-4a57-94d5-9daa6b6ac071"
+          (reference "#PWR164")
+          (unit 1)))))
+  (label "LED_MEM3"
+    (at 85.09 200.66 0)
+    (fields_autoplaced)
+    (effects
+      (font (size 1.27 1.27))
+      (justify left))
+    (uuid "ec334ea6-a50d-4f2b-9d25-964268400acb"))
+  (symbol
+    (lib_id "Device:R_Pack04")
+    (at 81.28 218.44 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "f7c934da-0062-416a-b2e0-503728a2c2f9")
+    (property "Reference" "RN15"
+      (at 81.28 216.44 0)
+      (effects
+        (font (size 1.27 1.27))))
+    (property "Value" "2k2 x4"
+      (at 81.28 220.44 0)
+      (effects
+        (font (size 1.27 1.27))))
+    (property "Footprint" "Resistor_SMD:R_Array_Convex_4x0603"
+      (at 81.28 218.44 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Datasheet" "~"
+      (at 81.28 218.44 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "LCSC" "C1734175"
+      (at 81.28 218.44 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Fabricante" "Bourns CAY16-2201F4LF"
+      (at 81.28 218.44 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (pin "1" (uuid "ab4717cf-7815-4f53-b4b9-98e77a4f83dd"))
+    (pin "2" (uuid "b0ffd8f3-ebbd-4b0e-9424-8458fc00e842"))
+    (pin "3" (uuid "d7ff14a7-932e-4da3-bda8-66adec3a89e6"))
+    (pin "4" (uuid "204dfc9b-1d50-48c5-864a-4b92115b9735"))
+    (pin "5" (uuid "ed903ea8-587f-4aba-a8b8-ecc394de8f37"))
+    (pin "6" (uuid "48e4d3b1-a26b-46f5-9364-91c285f9181f"))
+    (pin "7" (uuid "cb74974c-afa3-4dbe-875c-5f98382718c6"))
+    (pin "8" (uuid "a5bfbbf0-3782-4eb5-8a08-f7d557a6a9e3"))
+    (instances
+      (project "a_y_m"
+        (path "/2f2e4782-f369-4821-8f6b-862cb894a5e7/3c4cb9c0-d970-4a57-94d5-9daa6b6ac071"
+          (reference "RN15")
+          (unit 1)))))
+  (global_label "MEM4"
+    (shape passive)
+    (at 76.2 223.52 270)
+    (fields_autoplaced)
+    (effects
+      (font (size 1.27 1.27))
+      (justify right))
+    (uuid "dd16cef1-e847-4cd4-98f3-4a40a9a2ef69")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 76.2 223.52 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide)))
+  (global_label "MEM5"
+    (shape passive)
+    (at 78.74 223.52 270)
+    (fields_autoplaced)
+    (effects
+      (font (size 1.27 1.27))
+      (justify right))
+    (uuid "c4a61d54-76df-40db-8a2f-63ee1d0067be")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 78.74 223.52 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide)))
+  (global_label "MEM6"
+    (shape passive)
+    (at 81.28 223.52 270)
+    (fields_autoplaced)
+    (effects
+      (font (size 1.27 1.27))
+      (justify right))
+    (uuid "66661d30-e00a-4176-b07f-b342347d6882")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 81.28 223.52 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide)))
+  (global_label "MEM7"
+    (shape passive)
+    (at 83.82 223.52 270)
+    (fields_autoplaced)
+    (effects
+      (font (size 1.27 1.27))
+      (justify right))
+    (uuid "320efbd8-55c0-4293-a806-ac899280d0b3")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 83.82 223.52 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide)))
+  (label "LED_MEM7"
+    (at 83.82 213.36 90)
+    (fields_autoplaced)
+    (effects
+      (font (size 1.27 1.27))
+      (justify left))
+    (uuid "de8487af-59ea-4f12-94e6-15d9403f5e85"))
+  (label "LED_MEM6"
+    (at 81.28 213.36 90)
+    (fields_autoplaced)
+    (effects
+      (font (size 1.27 1.27))
+      (justify left))
+    (uuid "dbcaa783-4323-4c22-9158-dc2f0fa4d0b0"))
+  (label "LED_MEM5"
+    (at 78.74 213.36 90)
+    (fields_autoplaced)
+    (effects
+      (font (size 1.27 1.27))
+      (justify left))
+    (uuid "a1defa25-bd74-4fd9-8b23-d8b33ea5c1d4"))
+  (label "LED_MEM4"
+    (at 76.2 213.36 90)
+    (fields_autoplaced)
+    (effects
+      (font (size 1.27 1.27))
+      (justify left))
+    (uuid "2f06fc3f-7cef-42b6-b59a-0e3cb86a61ea"))
+  (symbol
+    (lib_id "Device:LED")
+    (at 81.28 236.22 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "73f41498-4e38-48b8-b102-afb01623ebc5")
+    (property "Reference" "D21"
+      (at 81.28 234.22 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Value" "LED blanco"
+      (at 81.28 238.22 0)
+      (effects
+        (font (size 1.27 1.27))))
+    (property "Footprint" "LED_SMD:LED_0805_2012Metric"
+      (at 81.28 236.22 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Datasheet" "~"
+      (at 81.28 236.22 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "LCSC" "C34499"
+      (at 81.28 236.22 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Fabricante" "Kento KT-0805W"
+      (at 81.28 236.22 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Función" "M4"
+      (at 81.28 231.72 0)
+      (effects
+        (font (size 1.8 1.8) bold)))
+    (pin "1" (uuid "cc3d35ca-d346-42e8-9804-ec7c541211a6"))
+    (pin "2" (uuid "ef5833a0-6aa3-4368-a7f1-cf6d3cf21537"))
+    (instances
+      (project "a_y_m"
+        (path "/2f2e4782-f369-4821-8f6b-862cb894a5e7/3c4cb9c0-d970-4a57-94d5-9daa6b6ac071"
+          (reference "D21")
+          (unit 1)))))
+  (symbol
+    (lib_id "power:GND")
+    (at 77.47 236.22 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "fe48bded-1337-441c-a959-1fd2a63fc323")
+    (property "Reference" "#PWR165"
+      (at 77.47 234.22 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Value" "GND"
+      (at 77.47 238.22 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (pin "1" (uuid "216a0f7b-9f2e-4a57-8954-8d85dc481bd2"))
+    (instances
+      (project "a_y_m"
+        (path "/2f2e4782-f369-4821-8f6b-862cb894a5e7/3c4cb9c0-d970-4a57-94d5-9daa6b6ac071"
+          (reference "#PWR165")
+          (unit 1)))))
+  (label "LED_MEM4"
+    (at 85.09 236.22 0)
+    (fields_autoplaced)
+    (effects
+      (font (size 1.27 1.27))
+      (justify left))
+    (uuid "27c66975-e7f4-4b38-879e-9a8232868ecc"))
+  (symbol
+    (lib_id "Device:LED")
+    (at 81.28 254 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "311a6b39-00fa-4ba1-85a1-ddd3c388937a")
+    (property "Reference" "D22"
+      (at 81.28 252 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Value" "LED blanco"
+      (at 81.28 256 0)
+      (effects
+        (font (size 1.27 1.27))))
+    (property "Footprint" "LED_SMD:LED_0805_2012Metric"
+      (at 81.28 254 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Datasheet" "~"
+      (at 81.28 254 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "LCSC" "C34499"
+      (at 81.28 254 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Fabricante" "Kento KT-0805W"
+      (at 81.28 254 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Función" "M5"
+      (at 81.28 249.5 0)
+      (effects
+        (font (size 1.8 1.8) bold)))
+    (pin "1" (uuid "0b1b6dbe-eb59-4240-9855-c73f13319531"))
+    (pin "2" (uuid "97324a9d-3db3-471e-8bed-7a0627fb5213"))
+    (instances
+      (project "a_y_m"
+        (path "/2f2e4782-f369-4821-8f6b-862cb894a5e7/3c4cb9c0-d970-4a57-94d5-9daa6b6ac071"
+          (reference "D22")
+          (unit 1)))))
+  (symbol
+    (lib_id "power:GND")
+    (at 77.47 254 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "6fac56c4-8324-4903-a6ee-bb3cd82a64f7")
+    (property "Reference" "#PWR166"
+      (at 77.47 252 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Value" "GND"
+      (at 77.47 256 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (pin "1" (uuid "86718ece-224a-40f2-ad5d-f5adca0347e7"))
+    (instances
+      (project "a_y_m"
+        (path "/2f2e4782-f369-4821-8f6b-862cb894a5e7/3c4cb9c0-d970-4a57-94d5-9daa6b6ac071"
+          (reference "#PWR166")
+          (unit 1)))))
+  (label "LED_MEM5"
+    (at 85.09 254 0)
+    (fields_autoplaced)
+    (effects
+      (font (size 1.27 1.27))
+      (justify left))
+    (uuid "e1376e59-4a9a-449a-8b6d-8c8b19f551b4"))
+  (symbol
+    (lib_id "Device:LED")
+    (at 81.28 271.78 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "663ae63f-269c-44d2-93fd-f3e87d1bcd08")
+    (property "Reference" "D23"
+      (at 81.28 269.78 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Value" "LED blanco"
+      (at 81.28 273.78 0)
+      (effects
+        (font (size 1.27 1.27))))
+    (property "Footprint" "LED_SMD:LED_0805_2012Metric"
+      (at 81.28 271.78 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Datasheet" "~"
+      (at 81.28 271.78 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "LCSC" "C34499"
+      (at 81.28 271.78 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Fabricante" "Kento KT-0805W"
+      (at 81.28 271.78 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Función" "M6"
+      (at 81.28 267.28 0)
+      (effects
+        (font (size 1.8 1.8) bold)))
+    (pin "1" (uuid "310eeb87-5156-4fa8-86bf-b24d4d2b5095"))
+    (pin "2" (uuid "c62f49b3-fb11-42ce-a510-94dbd453f6c5"))
+    (instances
+      (project "a_y_m"
+        (path "/2f2e4782-f369-4821-8f6b-862cb894a5e7/3c4cb9c0-d970-4a57-94d5-9daa6b6ac071"
+          (reference "D23")
+          (unit 1)))))
+  (symbol
+    (lib_id "power:GND")
+    (at 77.47 271.78 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "9cc1b380-4de5-4058-be41-6263239ee894")
+    (property "Reference" "#PWR167"
+      (at 77.47 269.78 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Value" "GND"
+      (at 77.47 273.78 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (pin "1" (uuid "c92b3f5c-47e8-4d30-b25b-06d665872ae4"))
+    (instances
+      (project "a_y_m"
+        (path "/2f2e4782-f369-4821-8f6b-862cb894a5e7/3c4cb9c0-d970-4a57-94d5-9daa6b6ac071"
+          (reference "#PWR167")
+          (unit 1)))))
+  (label "LED_MEM6"
+    (at 85.09 271.78 0)
+    (fields_autoplaced)
+    (effects
+      (font (size 1.27 1.27))
+      (justify left))
+    (uuid "378cac4f-3d54-4422-a5eb-a2407346d147"))
+  (symbol
+    (lib_id "Device:LED")
+    (at 81.28 289.56 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "c2b2885f-2ffc-48fd-8777-a8aeb0e4a4b4")
+    (property "Reference" "D24"
+      (at 81.28 287.56 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Value" "LED blanco"
+      (at 81.28 291.56 0)
+      (effects
+        (font (size 1.27 1.27))))
+    (property "Footprint" "LED_SMD:LED_0805_2012Metric"
+      (at 81.28 289.56 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Datasheet" "~"
+      (at 81.28 289.56 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "LCSC" "C34499"
+      (at 81.28 289.56 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Fabricante" "Kento KT-0805W"
+      (at 81.28 289.56 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Función" "M7"
+      (at 81.28 285.06 0)
+      (effects
+        (font (size 1.8 1.8) bold)))
+    (pin "1" (uuid "ac99b7ec-aebc-42a3-a4e0-1b773f5a9f9b"))
+    (pin "2" (uuid "368c8583-07f4-400e-bd7e-6b476f2635dd"))
+    (instances
+      (project "a_y_m"
+        (path "/2f2e4782-f369-4821-8f6b-862cb894a5e7/3c4cb9c0-d970-4a57-94d5-9daa6b6ac071"
+          (reference "D24")
+          (unit 1)))))
+  (symbol
+    (lib_id "power:GND")
+    (at 77.47 289.56 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "461690d5-971c-45c2-b4cb-41418e801c53")
+    (property "Reference" "#PWR168"
+      (at 77.47 287.56 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Value" "GND"
+      (at 77.47 291.56 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (pin "1" (uuid "8afe5abb-c5e6-47ae-84e2-3ad1b832bd7d"))
+    (instances
+      (project "a_y_m"
+        (path "/2f2e4782-f369-4821-8f6b-862cb894a5e7/3c4cb9c0-d970-4a57-94d5-9daa6b6ac071"
+          (reference "#PWR168")
+          (unit 1)))))
+  (label "LED_MEM7"
+    (at 85.09 289.56 0)
+    (fields_autoplaced)
+    (effects
+      (font (size 1.27 1.27))
+      (justify left))
+    (uuid "52085c57-cd38-4861-8e3a-b91e2d0eec37"))
+  (symbol
+    (lib_id "Device:R_Pack04")
+    (at 121.92 40.64 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "9e84ffec-c6e8-4f08-aad4-41526adf18a6")
+    (property "Reference" "RN16"
+      (at 121.92 38.64 0)
+      (effects
+        (font (size 1.27 1.27))))
+    (property "Value" "2k2 x4"
+      (at 121.92 42.64 0)
+      (effects
+        (font (size 1.27 1.27))))
+    (property "Footprint" "Resistor_SMD:R_Array_Convex_4x0603"
+      (at 121.92 40.64 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Datasheet" "~"
+      (at 121.92 40.64 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "LCSC" "C1734175"
+      (at 121.92 40.64 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Fabricante" "Bourns CAY16-2201F4LF"
+      (at 121.92 40.64 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (pin "1" (uuid "53d67f2f-cbc9-4b6c-825b-8bec91c978a2"))
+    (pin "2" (uuid "85b14999-60d3-4c3c-8af7-b66f17394e90"))
+    (pin "3" (uuid "e868cafe-e055-447e-b3a5-589a9390baa2"))
+    (pin "4" (uuid "aa2c1c0a-3da4-4936-b73f-7082648c55c4"))
+    (pin "5" (uuid "ce9a8293-ad4e-4ca6-8142-672c9131ab9f"))
+    (pin "6" (uuid "c6fec451-9a5b-42be-b300-249c7507febb"))
+    (pin "7" (uuid "ddfa8501-e33c-4fc5-adcf-f9992904ee7c"))
+    (pin "8" (uuid "423296c1-0eee-42cf-937b-261b31409c10"))
+    (instances
+      (project "a_y_m"
+        (path "/2f2e4782-f369-4821-8f6b-862cb894a5e7/3c4cb9c0-d970-4a57-94d5-9daa6b6ac071"
+          (reference "RN16")
+          (unit 1)))))
+  (global_label "MEM8"
+    (shape passive)
+    (at 116.84 45.72 270)
+    (fields_autoplaced)
+    (effects
+      (font (size 1.27 1.27))
+      (justify right))
+    (uuid "86cf07f1-2847-47ef-ad3c-89256a062dd2")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 116.84 45.72 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide)))
+  (global_label "MEM9"
+    (shape passive)
+    (at 119.38 45.72 270)
+    (fields_autoplaced)
+    (effects
+      (font (size 1.27 1.27))
+      (justify right))
+    (uuid "bfce86cf-adec-467c-b1e2-68f144e2a78a")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 119.38 45.72 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide)))
+  (global_label "MEM10"
+    (shape passive)
+    (at 121.92 45.72 270)
+    (fields_autoplaced)
+    (effects
+      (font (size 1.27 1.27))
+      (justify right))
+    (uuid "2aa780ce-e4dc-472c-b8ac-f3a5e860f83e")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 121.92 45.72 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide)))
+  (global_label "MEM11"
+    (shape passive)
+    (at 124.46 45.72 270)
+    (fields_autoplaced)
+    (effects
+      (font (size 1.27 1.27))
+      (justify right))
+    (uuid "5adaa0e8-b46f-49f8-80cf-28e6b1276103")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 124.46 45.72 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide)))
+  (label "LED_MEM11"
+    (at 124.46 35.56 90)
+    (fields_autoplaced)
+    (effects
+      (font (size 1.27 1.27))
+      (justify left))
+    (uuid "4c923bbe-888b-4aa5-83fa-8f99ccfb1097"))
+  (label "LED_MEM10"
+    (at 121.92 35.56 90)
+    (fields_autoplaced)
+    (effects
+      (font (size 1.27 1.27))
+      (justify left))
+    (uuid "48a2cadf-e829-4fa8-820a-7e75cbba6775"))
+  (label "LED_MEM9"
+    (at 119.38 35.56 90)
+    (fields_autoplaced)
+    (effects
+      (font (size 1.27 1.27))
+      (justify left))
+    (uuid "8ad1cb8f-6095-439f-9d9f-f2ca3be5308d"))
+  (label "LED_MEM8"
+    (at 116.84 35.56 90)
+    (fields_autoplaced)
+    (effects
+      (font (size 1.27 1.27))
+      (justify left))
+    (uuid "c3510744-3d8d-4abe-847a-a4cc582e8988"))
+  (symbol
+    (lib_id "Device:LED")
+    (at 121.92 58.42 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "d15306ca-47db-46d5-b366-c726bab89f3b")
+    (property "Reference" "D25"
+      (at 121.92 56.42 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Value" "LED blanco"
+      (at 121.92 60.42 0)
+      (effects
+        (font (size 1.27 1.27))))
+    (property "Footprint" "LED_SMD:LED_0805_2012Metric"
+      (at 121.92 58.42 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Datasheet" "~"
+      (at 121.92 58.42 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "LCSC" "C34499"
+      (at 121.92 58.42 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Fabricante" "Kento KT-0805W"
+      (at 121.92 58.42 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Función" "M8"
+      (at 121.92 53.92 0)
+      (effects
+        (font (size 1.8 1.8) bold)))
+    (pin "1" (uuid "da2c4675-9757-4d6b-9bac-43169f380ff7"))
+    (pin "2" (uuid "9a2f6e13-aa88-49c9-96b5-36d938d9d5d2"))
+    (instances
+      (project "a_y_m"
+        (path "/2f2e4782-f369-4821-8f6b-862cb894a5e7/3c4cb9c0-d970-4a57-94d5-9daa6b6ac071"
+          (reference "D25")
+          (unit 1)))))
+  (symbol
+    (lib_id "power:GND")
+    (at 118.11 58.42 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "6fcdc67b-acfd-4b4f-87ed-b14743327165")
+    (property "Reference" "#PWR169"
+      (at 118.11 56.42 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Value" "GND"
+      (at 118.11 60.42 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (pin "1" (uuid "29d671e2-c770-4fc0-be16-d0828121424d"))
+    (instances
+      (project "a_y_m"
+        (path "/2f2e4782-f369-4821-8f6b-862cb894a5e7/3c4cb9c0-d970-4a57-94d5-9daa6b6ac071"
+          (reference "#PWR169")
+          (unit 1)))))
+  (label "LED_MEM8"
+    (at 125.73 58.42 0)
+    (fields_autoplaced)
+    (effects
+      (font (size 1.27 1.27))
+      (justify left))
+    (uuid "28cd5f1f-1de0-4d86-beec-aad63526d2e2"))
+  (symbol
+    (lib_id "Device:LED")
+    (at 121.92 76.2 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "427d9952-3a56-45a5-b0d7-2799112b9bb5")
+    (property "Reference" "D26"
+      (at 121.92 74.2 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Value" "LED blanco"
+      (at 121.92 78.2 0)
+      (effects
+        (font (size 1.27 1.27))))
+    (property "Footprint" "LED_SMD:LED_0805_2012Metric"
+      (at 121.92 76.2 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Datasheet" "~"
+      (at 121.92 76.2 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "LCSC" "C34499"
+      (at 121.92 76.2 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Fabricante" "Kento KT-0805W"
+      (at 121.92 76.2 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Función" "M9"
+      (at 121.92 71.7 0)
+      (effects
+        (font (size 1.8 1.8) bold)))
+    (pin "1" (uuid "ed62ed61-5184-444f-9e83-71c46cb9e7e2"))
+    (pin "2" (uuid "6451b51e-8322-47f8-83b0-997888e2b127"))
+    (instances
+      (project "a_y_m"
+        (path "/2f2e4782-f369-4821-8f6b-862cb894a5e7/3c4cb9c0-d970-4a57-94d5-9daa6b6ac071"
+          (reference "D26")
+          (unit 1)))))
+  (symbol
+    (lib_id "power:GND")
+    (at 118.11 76.2 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "e8d56052-28bf-4475-8063-5d99edcfa9ac")
+    (property "Reference" "#PWR170"
+      (at 118.11 74.2 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Value" "GND"
+      (at 118.11 78.2 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (pin "1" (uuid "94ce16b6-c352-4436-8517-888871df27c0"))
+    (instances
+      (project "a_y_m"
+        (path "/2f2e4782-f369-4821-8f6b-862cb894a5e7/3c4cb9c0-d970-4a57-94d5-9daa6b6ac071"
+          (reference "#PWR170")
+          (unit 1)))))
+  (label "LED_MEM9"
+    (at 125.73 76.2 0)
+    (fields_autoplaced)
+    (effects
+      (font (size 1.27 1.27))
+      (justify left))
+    (uuid "5ad4a823-5cde-4f21-8707-51ba71d6517a"))
+  (symbol
+    (lib_id "Device:LED")
+    (at 121.92 93.98 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "49b8fa80-4b46-419e-9e63-57c5f47f8100")
+    (property "Reference" "D27"
+      (at 121.92 91.98 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Value" "LED blanco"
+      (at 121.92 95.98 0)
+      (effects
+        (font (size 1.27 1.27))))
+    (property "Footprint" "LED_SMD:LED_0805_2012Metric"
+      (at 121.92 93.98 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Datasheet" "~"
+      (at 121.92 93.98 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "LCSC" "C34499"
+      (at 121.92 93.98 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Fabricante" "Kento KT-0805W"
+      (at 121.92 93.98 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Función" "M10"
+      (at 121.92 89.48 0)
+      (effects
+        (font (size 1.8 1.8) bold)))
+    (pin "1" (uuid "89bae248-7229-46b1-bcb3-bd5fed9af8c8"))
+    (pin "2" (uuid "0ad1ccf7-13d5-4730-b713-4e9768f3825a"))
+    (instances
+      (project "a_y_m"
+        (path "/2f2e4782-f369-4821-8f6b-862cb894a5e7/3c4cb9c0-d970-4a57-94d5-9daa6b6ac071"
+          (reference "D27")
+          (unit 1)))))
+  (symbol
+    (lib_id "power:GND")
+    (at 118.11 93.98 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "d4140d09-3f11-4c54-a6ca-f45202d87842")
+    (property "Reference" "#PWR171"
+      (at 118.11 91.98 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Value" "GND"
+      (at 118.11 95.98 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (pin "1" (uuid "c4498da8-877b-4447-93ff-00c318498c7e"))
+    (instances
+      (project "a_y_m"
+        (path "/2f2e4782-f369-4821-8f6b-862cb894a5e7/3c4cb9c0-d970-4a57-94d5-9daa6b6ac071"
+          (reference "#PWR171")
+          (unit 1)))))
+  (label "LED_MEM10"
+    (at 125.73 93.98 0)
+    (fields_autoplaced)
+    (effects
+      (font (size 1.27 1.27))
+      (justify left))
+    (uuid "7c148bf2-81b3-4fbe-8956-a1ecf0d770a3"))
+  (symbol
+    (lib_id "Device:LED")
+    (at 121.92 111.76 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "c1ddc831-b45d-4402-a7ad-faf56b9d4f62")
+    (property "Reference" "D28"
+      (at 121.92 109.76 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Value" "LED blanco"
+      (at 121.92 113.76 0)
+      (effects
+        (font (size 1.27 1.27))))
+    (property "Footprint" "LED_SMD:LED_0805_2012Metric"
+      (at 121.92 111.76 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Datasheet" "~"
+      (at 121.92 111.76 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "LCSC" "C34499"
+      (at 121.92 111.76 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Fabricante" "Kento KT-0805W"
+      (at 121.92 111.76 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Función" "M11"
+      (at 121.92 107.26 0)
+      (effects
+        (font (size 1.8 1.8) bold)))
+    (pin "1" (uuid "e4c099fc-0862-4851-8f79-b3d40aa1688f"))
+    (pin "2" (uuid "aa9e1dd5-db25-477b-b94b-171e0e50e916"))
+    (instances
+      (project "a_y_m"
+        (path "/2f2e4782-f369-4821-8f6b-862cb894a5e7/3c4cb9c0-d970-4a57-94d5-9daa6b6ac071"
+          (reference "D28")
+          (unit 1)))))
+  (symbol
+    (lib_id "power:GND")
+    (at 118.11 111.76 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "009574b4-d32d-4c9a-bf0a-980e78f55252")
+    (property "Reference" "#PWR172"
+      (at 118.11 109.76 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Value" "GND"
+      (at 118.11 113.76 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (pin "1" (uuid "a34ff7c9-67b3-4683-a323-5ea938a97650"))
+    (instances
+      (project "a_y_m"
+        (path "/2f2e4782-f369-4821-8f6b-862cb894a5e7/3c4cb9c0-d970-4a57-94d5-9daa6b6ac071"
+          (reference "#PWR172")
+          (unit 1)))))
+  (label "LED_MEM11"
+    (at 125.73 111.76 0)
+    (fields_autoplaced)
+    (effects
+      (font (size 1.27 1.27))
+      (justify left))
+    (uuid "cc29969c-d2d6-4d6b-8c7a-992104334d5b"))
+  (symbol
+    (lib_id "Device:R_Pack04")
+    (at 121.92 129.54 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "b882a18a-4367-4562-aca0-239b24a3d7f4")
+    (property "Reference" "RN17"
+      (at 121.92 127.54 0)
+      (effects
+        (font (size 1.27 1.27))))
+    (property "Value" "2k2 x4"
+      (at 121.92 131.54 0)
+      (effects
+        (font (size 1.27 1.27))))
+    (property "Footprint" "Resistor_SMD:R_Array_Convex_4x0603"
+      (at 121.92 129.54 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Datasheet" "~"
+      (at 121.92 129.54 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "LCSC" "C1734175"
+      (at 121.92 129.54 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Fabricante" "Bourns CAY16-2201F4LF"
+      (at 121.92 129.54 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (pin "1" (uuid "9b53914c-05ac-481a-b8c2-f67b8453db44"))
+    (pin "2" (uuid "2a712bc6-b740-4929-9825-e68a6794fa93"))
+    (pin "3" (uuid "4d6998a4-6a4e-4076-8957-7298508b22a9"))
+    (pin "4" (uuid "06f4954b-66ca-4ea6-b47d-21019066e490"))
+    (pin "5" (uuid "47632d2b-99ae-4b34-a746-ac483ab21194"))
+    (pin "6" (uuid "686596ec-ba72-431e-9fb1-b8c1d744ed2a"))
+    (pin "7" (uuid "aa9c5646-8a56-4145-960f-886c4cbe398f"))
+    (pin "8" (uuid "16ca1e1a-c291-4caa-97df-2f7cbea3d6c9"))
+    (instances
+      (project "a_y_m"
+        (path "/2f2e4782-f369-4821-8f6b-862cb894a5e7/3c4cb9c0-d970-4a57-94d5-9daa6b6ac071"
+          (reference "RN17")
+          (unit 1)))))
+  (global_label "MEM12"
+    (shape passive)
+    (at 116.84 134.62 270)
+    (fields_autoplaced)
+    (effects
+      (font (size 1.27 1.27))
+      (justify right))
+    (uuid "beaa4636-e4f4-409a-849a-7162abb51982")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 116.84 134.62 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide)))
+  (global_label "MEM13"
+    (shape passive)
+    (at 119.38 134.62 270)
+    (fields_autoplaced)
+    (effects
+      (font (size 1.27 1.27))
+      (justify right))
+    (uuid "ed9d97ca-dfd9-4482-a9c4-8c8c6faa4acb")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 119.38 134.62 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide)))
+  (global_label "MEM14"
+    (shape passive)
+    (at 121.92 134.62 270)
+    (fields_autoplaced)
+    (effects
+      (font (size 1.27 1.27))
+      (justify right))
+    (uuid "f222d578-ccbb-4b1c-8555-bd93d4b9b73f")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 121.92 134.62 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide)))
+  (global_label "MEM15"
+    (shape passive)
+    (at 124.46 134.62 270)
+    (fields_autoplaced)
+    (effects
+      (font (size 1.27 1.27))
+      (justify right))
+    (uuid "cdb653c8-b3d3-4fb4-92d8-eaba70bac6e2")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 124.46 134.62 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide)))
+  (label "LED_MEM15"
+    (at 124.46 124.46 90)
+    (fields_autoplaced)
+    (effects
+      (font (size 1.27 1.27))
+      (justify left))
+    (uuid "0374e467-3d38-4838-82de-419b9b6ddc16"))
+  (label "LED_MEM14"
+    (at 121.92 124.46 90)
+    (fields_autoplaced)
+    (effects
+      (font (size 1.27 1.27))
+      (justify left))
+    (uuid "f0dd673e-f70b-4083-8696-412efd2b823b"))
+  (label "LED_MEM13"
+    (at 119.38 124.46 90)
+    (fields_autoplaced)
+    (effects
+      (font (size 1.27 1.27))
+      (justify left))
+    (uuid "792f1b4f-67d0-4566-b413-f9507beafd3b"))
+  (label "LED_MEM12"
+    (at 116.84 124.46 90)
+    (fields_autoplaced)
+    (effects
+      (font (size 1.27 1.27))
+      (justify left))
+    (uuid "32ba1961-680f-4d06-a1cc-50715b9d2265"))
+  (symbol
+    (lib_id "Device:LED")
+    (at 121.92 147.32 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "4cc0faa2-e838-46e4-b39f-9a4e548e792c")
+    (property "Reference" "D29"
+      (at 121.92 145.32 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Value" "LED blanco"
+      (at 121.92 149.32 0)
+      (effects
+        (font (size 1.27 1.27))))
+    (property "Footprint" "LED_SMD:LED_0805_2012Metric"
+      (at 121.92 147.32 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Datasheet" "~"
+      (at 121.92 147.32 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "LCSC" "C34499"
+      (at 121.92 147.32 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Fabricante" "Kento KT-0805W"
+      (at 121.92 147.32 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Función" "M12"
+      (at 121.92 142.82 0)
+      (effects
+        (font (size 1.8 1.8) bold)))
+    (pin "1" (uuid "072ea65e-e223-48da-b82f-19646785be5a"))
+    (pin "2" (uuid "d0f2ac1f-a184-41a6-a493-ec83908e9beb"))
+    (instances
+      (project "a_y_m"
+        (path "/2f2e4782-f369-4821-8f6b-862cb894a5e7/3c4cb9c0-d970-4a57-94d5-9daa6b6ac071"
+          (reference "D29")
+          (unit 1)))))
+  (symbol
+    (lib_id "power:GND")
+    (at 118.11 147.32 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "70664928-82fd-43dd-87a2-d30c8fb2de95")
+    (property "Reference" "#PWR173"
+      (at 118.11 145.32 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Value" "GND"
+      (at 118.11 149.32 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (pin "1" (uuid "f67c2014-21f4-4074-99ba-62121c0c4d07"))
+    (instances
+      (project "a_y_m"
+        (path "/2f2e4782-f369-4821-8f6b-862cb894a5e7/3c4cb9c0-d970-4a57-94d5-9daa6b6ac071"
+          (reference "#PWR173")
+          (unit 1)))))
+  (label "LED_MEM12"
+    (at 125.73 147.32 0)
+    (fields_autoplaced)
+    (effects
+      (font (size 1.27 1.27))
+      (justify left))
+    (uuid "6f490059-b465-4569-8030-52aae3004eb5"))
+  (symbol
+    (lib_id "Device:LED")
+    (at 121.92 165.1 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "8741f564-cdb8-43dc-bafc-71ce39265613")
+    (property "Reference" "D30"
+      (at 121.92 163.1 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Value" "LED blanco"
+      (at 121.92 167.1 0)
+      (effects
+        (font (size 1.27 1.27))))
+    (property "Footprint" "LED_SMD:LED_0805_2012Metric"
+      (at 121.92 165.1 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Datasheet" "~"
+      (at 121.92 165.1 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "LCSC" "C34499"
+      (at 121.92 165.1 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Fabricante" "Kento KT-0805W"
+      (at 121.92 165.1 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Función" "M13"
+      (at 121.92 160.6 0)
+      (effects
+        (font (size 1.8 1.8) bold)))
+    (pin "1" (uuid "f95e6616-e2dc-4015-bddb-d780a271b298"))
+    (pin "2" (uuid "2c52fad2-55c8-4049-9248-eb698c6dd13b"))
+    (instances
+      (project "a_y_m"
+        (path "/2f2e4782-f369-4821-8f6b-862cb894a5e7/3c4cb9c0-d970-4a57-94d5-9daa6b6ac071"
+          (reference "D30")
+          (unit 1)))))
+  (symbol
+    (lib_id "power:GND")
+    (at 118.11 165.1 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "9f05d065-149a-4344-8156-41ac7d686100")
+    (property "Reference" "#PWR174"
+      (at 118.11 163.1 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Value" "GND"
+      (at 118.11 167.1 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (pin "1" (uuid "99bbf937-e95d-4ac5-9625-7d7e11cafc8f"))
+    (instances
+      (project "a_y_m"
+        (path "/2f2e4782-f369-4821-8f6b-862cb894a5e7/3c4cb9c0-d970-4a57-94d5-9daa6b6ac071"
+          (reference "#PWR174")
+          (unit 1)))))
+  (label "LED_MEM13"
+    (at 125.73 165.1 0)
+    (fields_autoplaced)
+    (effects
+      (font (size 1.27 1.27))
+      (justify left))
+    (uuid "25055c02-0df5-4967-a2a2-17836d884a45"))
+  (symbol
+    (lib_id "Device:LED")
+    (at 121.92 182.88 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "faa9da2f-2d33-425c-a608-7bae4f9d49b8")
+    (property "Reference" "D31"
+      (at 121.92 180.88 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Value" "LED blanco"
+      (at 121.92 184.88 0)
+      (effects
+        (font (size 1.27 1.27))))
+    (property "Footprint" "LED_SMD:LED_0805_2012Metric"
+      (at 121.92 182.88 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Datasheet" "~"
+      (at 121.92 182.88 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "LCSC" "C34499"
+      (at 121.92 182.88 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Fabricante" "Kento KT-0805W"
+      (at 121.92 182.88 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Función" "M14"
+      (at 121.92 178.38 0)
+      (effects
+        (font (size 1.8 1.8) bold)))
+    (pin "1" (uuid "f151418b-11d4-4fd8-b4c9-4e26f18983c1"))
+    (pin "2" (uuid "2ef9730b-e6c7-4323-a6cd-b3db3a1c666e"))
+    (instances
+      (project "a_y_m"
+        (path "/2f2e4782-f369-4821-8f6b-862cb894a5e7/3c4cb9c0-d970-4a57-94d5-9daa6b6ac071"
+          (reference "D31")
+          (unit 1)))))
+  (symbol
+    (lib_id "power:GND")
+    (at 118.11 182.88 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "08c2cc14-94d3-4103-bf4b-5906ab775ad5")
+    (property "Reference" "#PWR175"
+      (at 118.11 180.88 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Value" "GND"
+      (at 118.11 184.88 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (pin "1" (uuid "6046c1f8-01af-47f7-aef4-1f03c24cf41b"))
+    (instances
+      (project "a_y_m"
+        (path "/2f2e4782-f369-4821-8f6b-862cb894a5e7/3c4cb9c0-d970-4a57-94d5-9daa6b6ac071"
+          (reference "#PWR175")
+          (unit 1)))))
+  (label "LED_MEM14"
+    (at 125.73 182.88 0)
+    (fields_autoplaced)
+    (effects
+      (font (size 1.27 1.27))
+      (justify left))
+    (uuid "6f3dddae-95d5-491e-ac07-d17e64b879b5"))
+  (symbol
+    (lib_id "Device:LED")
+    (at 121.92 200.66 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "12ddff97-2e23-4148-953f-a4d99f79dd16")
+    (property "Reference" "D32"
+      (at 121.92 198.66 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Value" "LED blanco"
+      (at 121.92 202.66 0)
+      (effects
+        (font (size 1.27 1.27))))
+    (property "Footprint" "LED_SMD:LED_0805_2012Metric"
+      (at 121.92 200.66 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Datasheet" "~"
+      (at 121.92 200.66 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "LCSC" "C34499"
+      (at 121.92 200.66 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Fabricante" "Kento KT-0805W"
+      (at 121.92 200.66 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Función" "M15"
+      (at 121.92 196.16 0)
+      (effects
+        (font (size 1.8 1.8) bold)))
+    (pin "1" (uuid "b1b1377e-7515-486b-aa00-87498cbc4fdc"))
+    (pin "2" (uuid "684b7716-0ca5-49f4-9758-0f2f4b2899cd"))
+    (instances
+      (project "a_y_m"
+        (path "/2f2e4782-f369-4821-8f6b-862cb894a5e7/3c4cb9c0-d970-4a57-94d5-9daa6b6ac071"
+          (reference "D32")
+          (unit 1)))))
+  (symbol
+    (lib_id "power:GND")
+    (at 118.11 200.66 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "6782f541-d66d-4a66-a64f-5e3c39fcbbcc")
+    (property "Reference" "#PWR176"
+      (at 118.11 198.66 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Value" "GND"
+      (at 118.11 202.66 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (pin "1" (uuid "8c0e3373-972f-4f9e-9001-f618bda35990"))
+    (instances
+      (project "a_y_m"
+        (path "/2f2e4782-f369-4821-8f6b-862cb894a5e7/3c4cb9c0-d970-4a57-94d5-9daa6b6ac071"
+          (reference "#PWR176")
+          (unit 1)))))
+  (label "LED_MEM15"
+    (at 125.73 200.66 0)
+    (fields_autoplaced)
+    (effects
+      (font (size 1.27 1.27))
+      (justify left))
+    (uuid "59779583-9e15-4919-8702-5a56f0646053"))
+  (symbol
+    (lib_id "Device:R_Pack04")
+    (at 121.92 218.44 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "9bca4f97-90cc-47a4-91e9-ec6e7a8dfbff")
+    (property "Reference" "RN18"
+      (at 121.92 216.44 0)
+      (effects
+        (font (size 1.27 1.27))))
+    (property "Value" "2k2 x4"
+      (at 121.92 220.44 0)
+      (effects
+        (font (size 1.27 1.27))))
+    (property "Footprint" "Resistor_SMD:R_Array_Convex_4x0603"
+      (at 121.92 218.44 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Datasheet" "~"
+      (at 121.92 218.44 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "LCSC" "C1734175"
+      (at 121.92 218.44 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Fabricante" "Bourns CAY16-2201F4LF"
+      (at 121.92 218.44 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (pin "1" (uuid "9a6f46b6-d628-4bd7-907f-5558462a72e5"))
+    (pin "2" (uuid "8382a1a7-5887-4fc1-91d9-46fe4c112440"))
+    (pin "3" (uuid "f6a1e526-d456-4cf5-a65d-615226e8cdab"))
+    (pin "4" (uuid "b3b56a83-03e4-48c9-8551-445d9d18e5f0"))
+    (pin "5" (uuid "34dea55a-be12-4fdb-8ccf-0a6f100fb96a"))
+    (pin "6" (uuid "21f7697c-6e2d-4121-aafe-d9f70c60dfb8"))
+    (pin "7" (uuid "a731850b-c797-49d0-8c97-a0f48c650c32"))
+    (pin "8" (uuid "ee66c4bf-35f5-4a47-a0a9-058ba531edac"))
+    (instances
+      (project "a_y_m"
+        (path "/2f2e4782-f369-4821-8f6b-862cb894a5e7/3c4cb9c0-d970-4a57-94d5-9daa6b6ac071"
+          (reference "RN18")
+          (unit 1)))))
+  (global_label "bit"
+    (shape passive)
+    (at 116.84 223.52 270)
+    (fields_autoplaced)
+    (effects
+      (font (size 1.27 1.27))
+      (justify right))
+    (uuid "89bab217-b8e0-4b35-8250-d2359f98987f")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 116.84 223.52 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide)))
+  (global_label "en"
+    (shape passive)
+    (at 119.38 223.52 270)
+    (fields_autoplaced)
+    (effects
+      (font (size 1.27 1.27))
+      (justify right))
+    (uuid "6156d754-4cbf-4fc8-8347-d4235a72bc88")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 119.38 223.52 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide)))
+  (global_label "we"
+    (shape passive)
+    (at 121.92 223.52 270)
+    (fields_autoplaced)
+    (effects
+      (font (size 1.27 1.27))
+      (justify right))
+    (uuid "7725122c-bc33-4dd8-918d-8790c8922107")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 121.92 223.52 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide)))
+  (symbol
+    (lib_id "power:VCC")
+    (at 124.46 223.52 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "785734e4-ae02-4683-bd9e-825383162104")
+    (property "Reference" "#PWR177"
+      (at 124.46 221.52 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Value" "VCC"
+      (at 124.46 225.52 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (pin "1" (uuid "c8b6f9a2-b73c-4848-a783-6414a5bb4963"))
+    (instances
+      (project "a_y_m"
+        (path "/2f2e4782-f369-4821-8f6b-862cb894a5e7/3c4cb9c0-d970-4a57-94d5-9daa6b6ac071"
+          (reference "#PWR177")
+          (unit 1)))))
+  (label "LED_sel"
+    (at 124.46 213.36 90)
+    (fields_autoplaced)
+    (effects
+      (font (size 1.27 1.27))
+      (justify left))
+    (uuid "6c2c34cb-f4ad-46d1-848b-6739e23a3d31"))
+  (label "LED_we"
+    (at 121.92 213.36 90)
+    (fields_autoplaced)
+    (effects
+      (font (size 1.27 1.27))
+      (justify left))
+    (uuid "9ce1fd6b-a980-4fcf-b4a2-ad3e73d7fad2"))
+  (label "LED_en"
+    (at 119.38 213.36 90)
+    (fields_autoplaced)
+    (effects
+      (font (size 1.27 1.27))
+      (justify left))
+    (uuid "d73446e2-44f8-45c0-b20e-efb404f68a0e"))
+  (label "LED_bit"
+    (at 116.84 213.36 90)
+    (fields_autoplaced)
+    (effects
+      (font (size 1.27 1.27))
+      (justify left))
+    (uuid "30762ba6-3b55-4fcb-9f0e-6cfacaa79147"))
+  (symbol
+    (lib_id "Device:LED")
+    (at 121.92 236.22 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "2a084b3c-b498-4eb1-9837-2465bd12f706")
+    (property "Reference" "D33"
+      (at 121.92 234.22 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Value" "LED amarillo"
+      (at 121.92 238.22 0)
+      (effects
+        (font (size 1.27 1.27))))
+    (property "Footprint" "LED_SMD:LED_0805_2012Metric"
+      (at 121.92 236.22 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Datasheet" "~"
+      (at 121.92 236.22 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "LCSC" "C2296"
+      (at 121.92 236.22 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Fabricante" "Kento KT-0805Y"
+      (at 121.92 236.22 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Función" "X=M"
+      (at 121.92 231.72 0)
+      (effects
+        (font (size 1.8 1.8) bold)))
+    (pin "1" (uuid "b40c237f-5d17-43cf-ba62-d4a1dd55ae6f"))
+    (pin "2" (uuid "629b935b-b1a7-42ef-9e42-f6b856a27a7c"))
+    (instances
+      (project "a_y_m"
+        (path "/2f2e4782-f369-4821-8f6b-862cb894a5e7/3c4cb9c0-d970-4a57-94d5-9daa6b6ac071"
+          (reference "D33")
+          (unit 1)))))
+  (symbol
+    (lib_id "power:GND")
+    (at 118.11 236.22 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "2b980001-c910-4c66-98ae-eecb35e299bb")
+    (property "Reference" "#PWR178"
+      (at 118.11 234.22 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Value" "GND"
+      (at 118.11 238.22 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (pin "1" (uuid "68323d50-edff-42e0-ac1e-1a82fbcfcd23"))
+    (instances
+      (project "a_y_m"
+        (path "/2f2e4782-f369-4821-8f6b-862cb894a5e7/3c4cb9c0-d970-4a57-94d5-9daa6b6ac071"
+          (reference "#PWR178")
+          (unit 1)))))
+  (label "LED_bit"
+    (at 125.73 236.22 0)
+    (fields_autoplaced)
+    (effects
+      (font (size 1.27 1.27))
+      (justify left))
+    (uuid "8de71533-40b3-4f75-b082-aa698ff5c0ea"))
+  (symbol
+    (lib_id "Device:LED")
+    (at 121.92 254 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "096bda81-c999-4b1b-98d5-ef74dfee1268")
+    (property "Reference" "D34"
+      (at 121.92 252 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Value" "LED amarillo"
+      (at 121.92 256 0)
+      (effects
+        (font (size 1.27 1.27))))
+    (property "Footprint" "LED_SMD:LED_0805_2012Metric"
+      (at 121.92 254 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Datasheet" "~"
+      (at 121.92 254 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "LCSC" "C2296"
+      (at 121.92 254 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Fabricante" "Kento KT-0805Y"
+      (at 121.92 254 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Función" ">A"
+      (at 121.92 249.5 0)
+      (effects
+        (font (size 1.8 1.8) bold)))
+    (pin "1" (uuid "d3f03382-2bd0-4a8a-884f-30c57a5fff24"))
+    (pin "2" (uuid "b8a145e0-22e3-4844-b5a5-dabb95c28418"))
+    (instances
+      (project "a_y_m"
+        (path "/2f2e4782-f369-4821-8f6b-862cb894a5e7/3c4cb9c0-d970-4a57-94d5-9daa6b6ac071"
+          (reference "D34")
+          (unit 1)))))
+  (symbol
+    (lib_id "power:GND")
+    (at 118.11 254 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "3fa99649-1258-4172-b45a-d3bf0ad0dcb1")
+    (property "Reference" "#PWR179"
+      (at 118.11 252 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Value" "GND"
+      (at 118.11 256 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (pin "1" (uuid "9bc5d332-226e-4757-bb96-29df4b9c9e98"))
+    (instances
+      (project "a_y_m"
+        (path "/2f2e4782-f369-4821-8f6b-862cb894a5e7/3c4cb9c0-d970-4a57-94d5-9daa6b6ac071"
+          (reference "#PWR179")
+          (unit 1)))))
+  (label "LED_en"
+    (at 125.73 254 0)
+    (fields_autoplaced)
+    (effects
+      (font (size 1.27 1.27))
+      (justify left))
+    (uuid "72f759a3-bd6d-43e8-8d48-f4a6167cd6a9"))
+  (symbol
+    (lib_id "Device:LED")
+    (at 121.92 271.78 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "4f5f8330-c234-4bc7-b09b-ff021ec19062")
+    (property "Reference" "D35"
+      (at 121.92 269.78 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Value" "LED amarillo"
+      (at 121.92 273.78 0)
+      (effects
+        (font (size 1.27 1.27))))
+    (property "Footprint" "LED_SMD:LED_0805_2012Metric"
+      (at 121.92 271.78 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Datasheet" "~"
+      (at 121.92 271.78 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "LCSC" "C2296"
+      (at 121.92 271.78 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Fabricante" "Kento KT-0805Y"
+      (at 121.92 271.78 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Función" ">M"
+      (at 121.92 267.28 0)
+      (effects
+        (font (size 1.8 1.8) bold)))
+    (pin "1" (uuid "7496ae0e-bea9-4739-9b83-c90f0ffc5dfd"))
+    (pin "2" (uuid "4a4a91bf-247a-4524-a631-8f81150f4e95"))
+    (instances
+      (project "a_y_m"
+        (path "/2f2e4782-f369-4821-8f6b-862cb894a5e7/3c4cb9c0-d970-4a57-94d5-9daa6b6ac071"
+          (reference "D35")
+          (unit 1)))))
+  (symbol
+    (lib_id "power:GND")
+    (at 118.11 271.78 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "b50f107c-48fe-4735-8104-f3c977ce6dd0")
+    (property "Reference" "#PWR180"
+      (at 118.11 269.78 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Value" "GND"
+      (at 118.11 273.78 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (pin "1" (uuid "30d1030e-7065-4812-9c5f-01f35175c127"))
+    (instances
+      (project "a_y_m"
+        (path "/2f2e4782-f369-4821-8f6b-862cb894a5e7/3c4cb9c0-d970-4a57-94d5-9daa6b6ac071"
+          (reference "#PWR180")
+          (unit 1)))))
+  (label "LED_we"
+    (at 125.73 271.78 0)
+    (fields_autoplaced)
+    (effects
+      (font (size 1.27 1.27))
+      (justify left))
+    (uuid "85ef8631-1e67-4ba3-a34d-17b7935bdf28"))
+  (symbol
+    (lib_id "Device:LED")
+    (at 121.92 289.56 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "ad262d63-ace5-4a18-bbb1-27b0a1a65565")
+    (property "Reference" "D36"
+      (at 121.92 287.56 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Value" "LED amarillo"
+      (at 121.92 291.56 0)
+      (effects
+        (font (size 1.27 1.27))))
+    (property "Footprint" "LED_SMD:LED_0805_2012Metric"
+      (at 121.92 289.56 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Datasheet" "~"
+      (at 121.92 289.56 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "LCSC" "C2296"
+      (at 121.92 289.56 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Fabricante" "Kento KT-0805Y"
+      (at 121.92 289.56 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Función" "NUM"
+      (at 121.92 285.06 0)
+      (effects
+        (font (size 1.8 1.8) bold)))
+    (pin "1" (uuid "88aee6fb-e046-4c32-8363-cf9c51cd364b"))
+    (pin "2" (uuid "b337944b-0ef3-46ae-a1b1-c751d86f463d"))
+    (instances
+      (project "a_y_m"
+        (path "/2f2e4782-f369-4821-8f6b-862cb894a5e7/3c4cb9c0-d970-4a57-94d5-9daa6b6ac071"
+          (reference "D36")
+          (unit 1)))))
+  (global_label "sel"
+    (shape passive)
+    (at 118.11 289.56 180)
+    (fields_autoplaced)
+    (effects
+      (font (size 1.27 1.27))
+      (justify right))
+    (uuid "a4e895a5-7de8-4c80-9734-c5f463d47563")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 118.11 289.56 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide)))
+  (label "LED_sel"
+    (at 125.73 289.56 0)
+    (fields_autoplaced)
+    (effects
+      (font (size 1.27 1.27))
+      (justify left))
+    (uuid "570e767c-bee4-41d1-87a5-962f9d8b55db")))
