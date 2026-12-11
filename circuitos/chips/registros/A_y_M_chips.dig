@@ -1,0 +1,485 @@
+<?xml version="1.0" encoding="utf-8"?>
+<circuit>
+  <version>2</version>
+  <attributes>
+    <entry><string>Description</string><string>Módulo A y M con chips. A carga el número (sel = 0) o RES (sel = 1); M se escribe con RES en la dirección de A; X es A o M según el bit X. Selector de entrada, registro, memoria y selector de salida de 16 bits, y un 74HC00: ~WE = NAND(we, ~RELOJ), ~RELOJ = NAND(RELOJ, RELOJ), ~E = NAND(en, en) y el reloj del registro = NAND(~RELOJ, ~RELOJ), dos puertas más tarde, para que la escritura acabe antes de que cambie la dirección.</string></entry>
+    <entry><string>shapeType</string><shapeType>LAYOUT</shapeType></entry>
+    <entry><string>Width</string><int>6</int></entry>
+    <entry><string>Height</string><int>16</int></entry>
+  </attributes>
+  <visualElements>
+    <visualElement><elementName>sel16.dig</elementName><elementAttributes></elementAttributes><pos x="500" y="0"/></visualElement>
+    <visualElement><elementName>reg16.dig</elementName><elementAttributes></elementAttributes><pos x="800" y="0"/></visualElement>
+    <visualElement><elementName>sel16.dig</elementName><elementAttributes></elementAttributes><pos x="1200" y="0"/></visualElement>
+    <visualElement><elementName>mem16.dig</elementName><elementAttributes></elementAttributes><pos x="800" y="400"/></visualElement>
+    <visualElement><elementName>Text</elementName><elementAttributes><entry><string>Description</string><string>entrada</string></entry></elementAttributes><pos x="500" y="-40"/></visualElement>
+    <visualElement><elementName>Text</elementName><elementAttributes><entry><string>Description</string><string>registro A</string></entry></elementAttributes><pos x="800" y="-40"/></visualElement>
+    <visualElement><elementName>Text</elementName><elementAttributes><entry><string>Description</string><string>salida X</string></entry></elementAttributes><pos x="1200" y="-40"/></visualElement>
+    <visualElement><elementName>Text</elementName><elementAttributes><entry><string>Description</string><string>memoria M</string></entry></elementAttributes><pos x="800" y="360"/></visualElement>
+    <visualElement><elementName>7400.dig</elementName><elementAttributes><entry><string>Label</string><string>74HC00</string></entry></elementAttributes><pos x="240" y="560"/></visualElement>
+    <visualElement><elementName>Text</elementName><elementAttributes><entry><string>Description</string><string>~WE, ~RELOJ, ~E y
+reloj del registro</string></entry></elementAttributes><pos x="220" y="880"/></visualElement>
+    <visualElement><elementName>In</elementName><elementAttributes><entry><string>Label</string><string>NUM</string></entry><entry><string>Bits</string><int>16</int></entry></elementAttributes><pos x="0" y="40"/></visualElement>
+    <visualElement><elementName>In</elementName><elementAttributes><entry><string>Label</string><string>RES</string></entry><entry><string>Bits</string><int>16</int></entry></elementAttributes><pos x="0" y="120"/></visualElement>
+    <visualElement><elementName>In</elementName><elementAttributes><entry><string>Label</string><string>sel</string></entry><entry><string>Bits</string><int>1</int></entry></elementAttributes><pos x="0" y="200"/></visualElement>
+    <visualElement><elementName>In</elementName><elementAttributes><entry><string>Label</string><string>en</string></entry><entry><string>Bits</string><int>1</int></entry></elementAttributes><pos x="0" y="280"/></visualElement>
+    <visualElement><elementName>In</elementName><elementAttributes><entry><string>Label</string><string>we</string></entry><entry><string>Bits</string><int>1</int></entry></elementAttributes><pos x="0" y="360"/></visualElement>
+    <visualElement><elementName>In</elementName><elementAttributes><entry><string>Label</string><string>RELOJ</string></entry><entry><string>Bits</string><int>1</int></entry></elementAttributes><pos x="0" y="440"/></visualElement>
+    <visualElement><elementName>In</elementName><elementAttributes><entry><string>Label</string><string>bit</string></entry><entry><string>Bits</string><int>1</int></entry></elementAttributes><pos x="0" y="520"/></visualElement>
+    <visualElement><elementName>Out</elementName><elementAttributes><entry><string>Label</string><string>A</string></entry><entry><string>Bits</string><int>16</int></entry></elementAttributes><pos x="1500" y="40"/></visualElement>
+    <visualElement><elementName>Out</elementName><elementAttributes><entry><string>Label</string><string>X</string></entry><entry><string>Bits</string><int>16</int></entry></elementAttributes><pos x="1500" y="160"/></visualElement>
+    <visualElement><elementName>Out</elementName><elementAttributes><entry><string>Label</string><string>M</string></entry><entry><string>Bits</string><int>16</int></entry></elementAttributes><pos x="1500" y="280"/></visualElement>
+    <visualElement><elementName>VDD</elementName><elementAttributes></elementAttributes><pos x="400" y="560"/></visualElement>
+    <visualElement><elementName>Ground</elementName><elementAttributes></elementAttributes><pos x="200" y="800"/></visualElement>
+    <visualElement><elementName>Testcase</elementName><elementAttributes><entry><string>Label</string><string>A y M</string></entry><entry><string>Testdata</string><testData><dataString>RELOJ RES NUM sel en we bit A X M
+1 0 0 1 0 0 0 X X X
+1 0 0 1 0 1 0 X X X
+0 0 0 1 0 1 0 X X X
+1 0 0 1 0 1 0 X X X
+1 0x0002 0x0000 0 0 1 0 X X X
+0 0x0002 0x0000 0 0 1 0 X X X
+1 0x0002 0x0000 0 0 1 0 0x0000 0x0000 0x0002
+1 0x6DEC 0x0006 1 0 0 0 X X X
+0 0x6DEC 0x0006 1 0 0 0 X X X
+1 0x6DEC 0x0006 1 0 0 0 0x0000 0x0000 0x0002
+1 0x0000 0x3F62 0 0 1 0 X X X
+0 0x0000 0x3F62 0 0 1 0 X X X
+1 0x0000 0x3F62 0 0 1 0 0x0000 0x0000 0x0000
+1 0x17D9 0x0002 1 1 0 0 X X X
+0 0x17D9 0x0002 1 1 0 0 X X X
+1 0x17D9 0x0002 1 1 0 0 0x17D9 0x17D9 0x0000
+1 0x0002 0x0003 1 0 0 0 X X X
+0 0x0002 0x0003 1 0 0 0 X X X
+1 0x0002 0x0003 1 0 0 0 0x17D9 0x17D9 0x0000
+1 0xFE2A 0xDAED 1 1 1 1 X X X
+0 0xFE2A 0xDAED 1 1 1 1 X X X
+1 0xFE2A 0xDAED 1 1 1 1 0xFE2A 0x0000 0x0000
+1 0x0002 0x7CFA 0 1 1 1 X X X
+0 0x0002 0x7CFA 0 1 1 1 X X X
+1 0x0002 0x7CFA 0 1 1 1 0x7CFA 0x0000 0x0000
+1 0x936C 0x257A 0 1 0 1 X X X
+0 0x936C 0x257A 0 1 0 1 X X X
+1 0x936C 0x257A 0 1 0 1 0x257A 0x0000 0x0000
+1 0x0007 0x0001 1 1 1 1 X X X
+0 0x0007 0x0001 1 1 1 1 X X X
+1 0x0007 0x0001 1 1 1 1 0x0007 0x0000 0x0000
+1 0x0007 0x0001 1 1 0 0 X X X
+0 0x0007 0x0001 1 1 0 0 X X X
+1 0x0007 0x0001 1 1 0 0 0x0007 0x0007 0x0000
+1 0x9E84 0xE42B 1 1 1 0 X X X
+0 0x9E84 0xE42B 1 1 1 0 X X X
+1 0x9E84 0xE42B 1 1 1 0 0x9E84 0x9E84 0x0000
+1 0xB5FF 0x0001 1 0 0 1 X X X
+0 0xB5FF 0x0001 1 0 0 1 X X X
+1 0xB5FF 0x0001 1 0 0 1 0x9E84 0x0000 0x0000
+1 0x0003 0x0007 0 0 1 1 X X X
+0 0x0003 0x0007 0 0 1 1 X X X
+1 0x0003 0x0007 0 0 1 1 0x9E84 0x0003 0x0003
+1 0x0002 0x8E8D 1 1 1 0 X X X
+0 0x0002 0x8E8D 1 1 1 0 X X X
+1 0x0002 0x8E8D 1 1 1 0 0x0002 0x0002 0x0000
+1 0x0002 0x0003 0 1 0 1 X X X
+0 0x0002 0x0003 0 1 0 1 X X X
+1 0x0002 0x0003 0 1 0 1 0x0003 0x0000 0x0000
+1 0x0002 0x0005 1 0 0 1 X X X
+0 0x0002 0x0005 1 0 0 1 X X X
+1 0x0002 0x0005 1 0 0 1 0x0003 0x0000 0x0000
+1 0xC8E5 0x0006 0 1 1 0 X X X
+0 0xC8E5 0x0006 0 1 1 0 X X X
+1 0xC8E5 0x0006 0 1 1 0 0x0006 0x0006 0x0000
+1 0x0003 0x0001 1 0 0 0 X X X
+0 0x0003 0x0001 1 0 0 0 X X X
+1 0x0003 0x0001 1 0 0 0 0x0006 0x0006 0x0000
+1 0x0001 0x0D0E 0 0 1 0 X X X
+0 0x0001 0x0D0E 0 0 1 0 X X X
+1 0x0001 0x0D0E 0 0 1 0 0x0006 0x0006 0x0001
+1 0xB1DD 0xF2C3 0 0 1 1 X X X
+0 0xB1DD 0xF2C3 0 0 1 1 X X X
+1 0xB1DD 0xF2C3 0 0 1 1 0x0006 0xB1DD 0xB1DD
+1 0x0004 0x0001 1 1 1 0 X X X
+0 0x0004 0x0001 1 1 1 0 X X X
+1 0x0004 0x0001 1 1 1 0 0x0004 0x0004 0x0000
+1 0x0003 0xB937 0 0 1 0 X X X
+0 0x0003 0xB937 0 0 1 0 X X X
+1 0x0003 0xB937 0 0 1 0 0x0004 0x0004 0x0003
+1 0x85B0 0x0002 1 0 1 0 X X X
+0 0x85B0 0x0002 1 0 1 0 X X X
+1 0x85B0 0x0002 1 0 1 0 0x0004 0x0004 0x85B0
+1 0x63EA 0xCD26 0 0 1 1 X X X
+0 0x63EA 0xCD26 0 0 1 1 X X X
+1 0x63EA 0xCD26 0 0 1 1 0x0004 0x63EA 0x63EA
+1 0x0E4D 0xF1C9 1 0 1 1 X X X
+0 0x0E4D 0xF1C9 1 0 1 1 X X X
+1 0x0E4D 0xF1C9 1 0 1 1 0x0004 0x0E4D 0x0E4D
+1 0xB2F4 0xBAB1 0 0 0 0 X X X
+0 0xB2F4 0xBAB1 0 0 0 0 X X X
+1 0xB2F4 0xBAB1 0 0 0 0 0x0004 0x0004 0x0E4D
+1 0x0005 0x0000 1 1 0 0 X X X
+0 0x0005 0x0000 1 1 0 0 X X X
+1 0x0005 0x0000 1 1 0 0 0x0005 0x0005 0x0000
+1 0x660D 0x0002 1 1 0 1 X X X
+0 0x660D 0x0002 1 1 0 1 X X X
+1 0x660D 0x0002 1 1 0 1 0x660D 0x0000 0x0000
+1 0x0001 0x570A 0 0 0 1 X X X
+0 0x0001 0x570A 0 0 0 1 X X X
+1 0x0001 0x570A 0 0 0 1 0x660D 0x0000 0x0000
+1 0x4AD7 0xF2DE 1 0 0 0 X X X
+0 0x4AD7 0xF2DE 1 0 0 0 X X X
+1 0x4AD7 0xF2DE 1 0 0 0 0x660D 0x660D 0x0000
+1 0x0001 0x0002 1 0 0 0 X X X
+0 0x0001 0x0002 1 0 0 0 X X X
+1 0x0001 0x0002 1 0 0 0 0x660D 0x660D 0x0000
+1 0x0004 0x0005 1 1 0 0 X X X
+0 0x0004 0x0005 1 1 0 0 X X X
+1 0x0004 0x0005 1 1 0 0 0x0004 0x0004 0x0E4D
+1 0xB523 0xD75C 0 0 0 1 X X X
+0 0xB523 0xD75C 0 0 0 1 X X X
+1 0xB523 0xD75C 0 0 0 1 0x0004 0x0E4D 0x0E4D
+1 0x0203 0x4CB2 0 0 1 0 X X X
+0 0x0203 0x4CB2 0 0 1 0 X X X
+1 0x0203 0x4CB2 0 0 1 0 0x0004 0x0004 0x0203
+1 0x0005 0xF708 0 0 0 0 X X X
+0 0x0005 0xF708 0 0 0 0 X X X
+1 0x0005 0xF708 0 0 0 0 0x0004 0x0004 0x0203
+1 0x0001 0x0000 0 1 1 0 X X X
+0 0x0001 0x0000 0 1 1 0 X X X
+1 0x0001 0x0000 0 1 1 0 0x0000 0x0000 0x0000
+1 0xE799 0x0007 0 1 0 1 X X X
+0 0xE799 0x0007 0 1 0 1 X X X
+1 0xE799 0x0007 0 1 0 1 0x0007 0x9E84 0x9E84
+1 0x0001 0x0005 0 0 1 0 X X X
+0 0x0001 0x0005 0 0 1 0 X X X
+1 0x0001 0x0005 0 0 1 0 0x0007 0x0007 0x0001
+1 0x0004 0x4F13 1 0 1 0 X X X
+0 0x0004 0x4F13 1 0 1 0 X X X
+1 0x0004 0x4F13 1 0 1 0 0x0007 0x0007 0x0004
+1 0x706D 0x3031 1 1 0 0 X X X
+0 0x706D 0x3031 1 1 0 0 X X X
+1 0x706D 0x3031 1 1 0 0 0x706D 0x706D 0x0000
+1 0x0006 0xCEC0 1 1 0 1 X X X
+0 0x0006 0xCEC0 1 1 0 1 X X X
+1 0x0006 0xCEC0 1 1 0 1 0x0006 0x0004 0x0004
+1 0x0005 0x0007 1 0 1 1 X X X
+0 0x0005 0x0007 1 0 1 1 X X X
+1 0x0005 0x0007 1 0 1 1 0x0006 0x0005 0x0005
+1 0x0004 0x0001 0 0 0 0 X X X
+0 0x0004 0x0001 0 0 0 0 X X X
+1 0x0004 0x0001 0 0 0 0 0x0006 0x0006 0x0005
+1 0x0000 0x5CF4 1 0 1 1 X X X
+0 0x0000 0x5CF4 1 0 1 1 X X X
+1 0x0000 0x5CF4 1 0 1 1 0x0006 0x0000 0x0000
+1 0x0007 0x2DCD 1 0 0 1 X X X
+0 0x0007 0x2DCD 1 0 0 1 X X X
+1 0x0007 0x2DCD 1 0 0 1 0x0006 0x0000 0x0000
+1 0x89B0 0x2D58 1 0 0 0 X X X
+0 0x89B0 0x2D58 1 0 0 0 X X X
+1 0x89B0 0x2D58 1 0 0 0 0x0006 0x0006 0x0000
+1 0x0001 0x0005 1 1 0 0 X X X
+0 0x0001 0x0005 1 1 0 0 X X X
+1 0x0001 0x0005 1 1 0 0 0x0001 0x0001 0x0000
+1 0x0003 0x52A9 1 0 0 0 X X X
+0 0x0003 0x52A9 1 0 0 0 X X X
+1 0x0003 0x52A9 1 0 0 0 0x0001 0x0001 0x0000
+1 0x9C29 0x0003 1 1 0 1 X X X
+0 0x9C29 0x0003 1 1 0 1 X X X
+1 0x9C29 0x0003 1 1 0 1 0x9C29 0x0000 0x0000
+1 0x0000 0x12EB 0 0 0 1 X X X
+0 0x0000 0x12EB 0 0 0 1 X X X
+1 0x0000 0x12EB 0 0 0 1 0x9C29 0x0000 0x0000
+1 0x0007 0x0006 1 1 1 0 X X X
+0 0x0007 0x0006 1 1 1 0 X X X
+1 0x0007 0x0006 1 1 1 0 0x0007 0x0007 0x0004
+1 0xAF76 0x0002 1 1 0 0 X X X
+0 0xAF76 0x0002 1 1 0 0 X X X
+1 0xAF76 0x0002 1 1 0 0 0xAF76 0xAF76 0x0000
+1 0x0004 0x0000 0 1 1 0 X X X
+0 0x0004 0x0000 0 1 1 0 X X X
+1 0x0004 0x0000 0 1 1 0 0x0000 0x0000 0x0000
+1 0x1729 0x0002 1 1 0 1 X X X
+0 0x1729 0x0002 1 1 0 1 X X X
+1 0x1729 0x0002 1 1 0 1 0x1729 0x0000 0x0000
+1 0x0005 0xA5A6 0 0 1 0 X X X
+0 0x0005 0xA5A6 0 0 1 0 X X X
+1 0x0005 0xA5A6 0 0 1 0 0x1729 0x1729 0x0005
+1 0x0000 0x0001 1 1 0 0 X X X
+0 0x0000 0x0001 1 1 0 0 X X X
+1 0x0000 0x0001 1 1 0 0 0x0000 0x0000 0x0000
+1 0x0000 0x0001 0 1 0 1 X X X
+0 0x0000 0x0001 0 1 0 1 X X X
+1 0x0000 0x0001 0 1 0 1 0x0001 0x0000 0x0000
+1 0x0004 0x2B41 0 1 1 1 X X X
+0 0x0004 0x2B41 0 1 1 1 X X X
+1 0x0004 0x2B41 0 1 1 1 0x2B41 0x0000 0x0000
+1 0x0002 0x0006 0 0 0 0 X X X
+0 0x0002 0x0006 0 0 0 0 X X X
+1 0x0002 0x0006 0 0 0 0 0x2B41 0x2B41 0x0000
+1 0x0002 0x35B7 1 1 0 0 X X X
+0 0x0002 0x35B7 1 1 0 0 X X X
+1 0x0002 0x35B7 1 1 0 0 0x0002 0x0002 0x0000
+1 0x7D36 0x0000 1 0 0 0 X X X
+0 0x7D36 0x0000 1 0 0 0 X X X
+1 0x7D36 0x0000 1 0 0 0 0x0002 0x0002 0x0000
+1 0xF29D 0x0001 1 0 0 0 X X X
+0 0xF29D 0x0001 1 0 0 0 X X X
+1 0xF29D 0x0001 1 0 0 0 0x0002 0x0002 0x0000
+1 0xEBB1 0x0006 0 1 1 0 X X X
+0 0xEBB1 0x0006 0 1 1 0 X X X
+1 0xEBB1 0x0006 0 1 1 0 0x0006 0x0006 0x0000
+1 0x6586 0x0002 1 1 1 0 X X X
+0 0x6586 0x0002 1 1 1 0 X X X
+1 0x6586 0x0002 1 1 1 0 0x6586 0x6586 0x0000
+1 0x0000 0x0001 0 1 1 1 X X X
+0 0x0000 0x0001 0 1 1 1 X X X
+1 0x0000 0x0001 0 1 1 1 0x0001 0x0004 0x0004
+1 0x0007 0x6604 1 0 1 0 X X X
+0 0x0007 0x6604 1 0 1 0 X X X
+1 0x0007 0x6604 1 0 1 0 0x0001 0x0001 0x0007
+1 0x0001 0xE61E 1 1 0 0 X X X
+0 0x0001 0xE61E 1 1 0 0 X X X
+1 0x0001 0xE61E 1 1 0 0 0x0001 0x0001 0x0007
+1 0x0001 0x0004 1 0 1 0 X X X
+0 0x0001 0x0004 1 0 1 0 X X X
+1 0x0001 0x0004 1 0 1 0 0x0001 0x0001 0x0001
+1 0x7677 0x0007 1 0 0 0 X X X
+0 0x7677 0x0007 1 0 0 0 X X X
+1 0x7677 0x0007 1 0 0 0 0x0001 0x0001 0x0001
+1 0xE6CA 0x0002 1 1 1 1 X X X
+0 0xE6CA 0x0002 1 1 1 1 X X X
+1 0xE6CA 0x0002 1 1 1 1 0xE6CA 0x0000 0x0000
+1 0x0005 0x0005 1 0 0 0 X X X
+0 0x0005 0x0005 1 0 0 0 X X X
+1 0x0005 0x0005 1 0 0 0 0xE6CA 0xE6CA 0x0000
+1 0x9464 0x0001 1 1 0 1 X X X
+0 0x9464 0x0001 1 1 0 1 X X X
+1 0x9464 0x0001 1 1 0 1 0x9464 0x0000 0x0000
+1 0x8CE1 0x8FAF 0 0 1 0 X X X
+0 0x8CE1 0x8FAF 0 0 1 0 X X X
+1 0x8CE1 0x8FAF 0 0 1 0 0x9464 0x9464 0x8CE1
+1 0x0004 0x0005 0 1 1 0 X X X
+0 0x0004 0x0005 0 1 1 0 X X X
+1 0x0004 0x0005 0 1 1 0 0x0005 0x0005 0x0000
+1 0xCCD2 0x6828 0 0 1 1 X X X
+0 0xCCD2 0x6828 0 0 1 1 X X X
+1 0xCCD2 0x6828 0 0 1 1 0x0005 0xCCD2 0xCCD2
+1 0x46F2 0x9289 1 0 0 0 X X X
+0 0x46F2 0x9289 1 0 0 0 X X X
+1 0x46F2 0x9289 1 0 0 0 0x0005 0x0005 0xCCD2
+1 0x0005 0x0004 1 1 0 1 X X X
+0 0x0005 0x0004 1 1 0 1 X X X
+1 0x0005 0x0004 1 1 0 1 0x0005 0xCCD2 0xCCD2
+1 0x0006 0x0002 0 0 1 0 X X X
+0 0x0006 0x0002 0 0 1 0 X X X
+1 0x0006 0x0002 0 0 1 0 0x0005 0x0005 0x0006
+1 0x0005 0xE661 1 0 0 0 X X X
+0 0x0005 0xE661 1 0 0 0 X X X
+1 0x0005 0xE661 1 0 0 0 0x0005 0x0005 0x0006
+1 0x0005 0x0005 0 1 1 0 X X X
+0 0x0005 0x0005 0 1 1 0 X X X
+1 0x0005 0x0005 0 1 1 0 0x0005 0x0005 0x0005
+1 0xD358 0x0003 1 1 1 0 X X X
+0 0xD358 0x0003 1 1 1 0 X X X
+1 0xD358 0x0003 1 1 1 0 0xD358 0xD358 0x0000
+1 0x0005 0x0003 0 1 0 1 X X X
+0 0x0005 0x0003 0 1 0 1 X X X
+1 0x0005 0x0003 0 1 0 1 0x0003 0xC8E5 0xC8E5
+1 0x0007 0x0004 0 0 0 1 X X X
+0 0x0007 0x0004 0 0 0 1 X X X
+1 0x0007 0x0004 0 0 0 1 0x0003 0xC8E5 0xC8E5
+1 0xF250 0xFACA 0 0 1 1 X X X
+0 0xF250 0xFACA 0 0 1 1 X X X
+1 0xF250 0xFACA 0 0 1 1 0x0003 0xF250 0xF250
+1 0x7F36 0x7295 0 0 0 1 X X X
+0 0x7F36 0x7295 0 0 0 1 X X X
+1 0x7F36 0x7295 0 0 0 1 0x0003 0xF250 0xF250
+1 0x0000 0x0002 0 0 1 0 X X X
+0 0x0000 0x0002 0 0 1 0 X X X
+1 0x0000 0x0002 0 0 1 0 0x0003 0x0003 0x0000
+1 0xDFF6 0x3969 0 0 1 0 X X X
+0 0xDFF6 0x3969 0 0 1 0 X X X
+1 0xDFF6 0x3969 0 0 1 0 0x0003 0x0003 0xDFF6
+1 0x0003 0x0096 0 1 1 1 X X X
+0 0x0003 0x0096 0 1 1 1 X X X
+1 0x0003 0x0096 0 1 1 1 0x0096 0x0000 0x0000
+1 0x7C16 0x0003 0 0 1 1 X X X
+0 0x7C16 0x0003 0 0 1 1 X X X
+1 0x7C16 0x0003 0 0 1 1 0x0096 0x7C16 0x7C16
+1 0x0003 0x0006 0 1 0 1 X X X
+0 0x0003 0x0006 0 1 0 1 X X X
+1 0x0003 0x0006 0 1 0 1 0x0006 0x6586 0x6586
+1 0x741D 0x0005 1 1 1 0 X X X
+0 0x741D 0x0005 1 1 1 0 X X X
+1 0x741D 0x0005 1 1 1 0 0x741D 0x741D 0x0000
+1 0x0004 0x2286 0 1 0 1 X X X
+0 0x0004 0x2286 0 1 0 1 X X X
+1 0x0004 0x2286 0 1 0 1 0x2286 0x0000 0x0000
+1 0x634B 0x0003 1 1 0 1 X X X
+0 0x634B 0x0003 1 1 0 1 X X X
+1 0x634B 0x0003 1 1 0 1 0x634B 0x0000 0x0000
+1 0x7257 0x0000 0 1 0 0 X X X
+0 0x7257 0x0000 0 1 0 0 X X X
+1 0x7257 0x0000 0 1 0 0 0x0000 0x0000 0x0000
+1 0x0002 0x0000 0 1 1 1 X X X
+0 0x0002 0x0000 0 1 1 1 X X X
+1 0x0002 0x0000 0 1 1 1 0x0000 0x0002 0x0002
+1 0x28A2 0xA892 0 0 1 0 X X X
+0 0x28A2 0xA892 0 0 1 0 X X X
+1 0x28A2 0xA892 0 0 1 0 0x0000 0x0000 0x28A2
+1 0x0006 0xA9D4 1 0 0 0 X X X
+0 0x0006 0xA9D4 1 0 0 0 X X X
+1 0x0006 0xA9D4 1 0 0 0 0x0000 0x0000 0x28A2
+1 0x0001 0x0001 0 1 1 1 X X X
+0 0x0001 0x0001 0 1 1 1 X X X
+1 0x0001 0x0001 0 1 1 1 0x0001 0xE6CA 0xE6CA
+1 0xDD69 0x0007 0 1 1 0 X X X
+0 0xDD69 0x0007 0 1 1 0 X X X
+1 0xDD69 0x0007 0 1 1 0 0x0007 0x0007 0x0004
+1 0x0007 0x0006 0 1 0 1 X X X
+0 0x0007 0x0006 0 1 0 1 X X X
+1 0x0007 0x0006 0 1 0 1 0x0006 0x741D 0x741D
+1 0x0001 0x1FBE 1 0 0 1 X X X
+0 0x0001 0x1FBE 1 0 0 1 X X X
+1 0x0001 0x1FBE 1 0 0 1 0x0006 0x741D 0x741D
+1 0x0005 0x1650 1 1 1 1 X X X
+0 0x0005 0x1650 1 1 1 1 X X X
+1 0x0005 0x1650 1 1 1 1 0x0005 0xD358 0xD358
+1 0x0001 0x0003 0 1 1 1 X X X
+0 0x0001 0x0003 0 1 1 1 X X X
+1 0x0001 0x0003 0 1 1 1 0x0003 0x0003 0x0003
+1 0xDC20 0x43F2 1 0 0 1 X X X
+0 0xDC20 0x43F2 1 0 0 1 X X X
+1 0xDC20 0x43F2 1 0 0 1 0x0003 0x0003 0x0003
+1 0x4D79 0xA7D5 1 1 1 0 X X X
+0 0x4D79 0xA7D5 1 1 1 0 X X X
+1 0x4D79 0xA7D5 1 1 1 0 0x4D79 0x4D79 0x0000
+1 0x0006 0x7E9F 1 0 0 1 X X X
+0 0x0006 0x7E9F 1 0 0 1 X X X
+1 0x0006 0x7E9F 1 0 0 1 0x4D79 0x0000 0x0000
+1 0x0005 0x0006 0 0 1 0 X X X
+0 0x0005 0x0006 0 0 1 0 X X X
+1 0x0005 0x0006 0 0 1 0 0x4D79 0x4D79 0x0005
+1 0x0006 0x0007 0 0 0 1 X X X
+0 0x0006 0x0007 0 0 0 1 X X X
+1 0x0006 0x0007 0 0 0 1 0x4D79 0x0005 0x0005
+1 0x0003 0x3E09 1 1 1 1 X X X
+0 0x0003 0x3E09 1 1 1 1 X X X
+1 0x0003 0x3E09 1 1 1 1 0x0003 0x4D79 0x4D79
+1 0x0004 0x0003 0 0 0 0 X X X
+0 0x0004 0x0003 0 0 0 0 X X X
+1 0x0004 0x0003 0 0 0 0 0x0003 0x0003 0x4D79
+1 0x0003 0x0006 1 0 0 0 X X X
+0 0x0003 0x0006 1 0 0 0 X X X
+1 0x0003 0x0006 1 0 0 0 0x0003 0x0003 0x4D79
+1 0x12F4 0x0007 0 1 1 0 X X X
+0 0x12F4 0x0007 0 1 1 0 X X X
+1 0x12F4 0x0007 0 1 1 0 0x0007 0x0007 0x0004
+1 0x773D 0x0003 0 0 1 0 X X X
+0 0x773D 0x0003 0 0 1 0 X X X
+1 0x773D 0x0003 0 0 1 0 0x0007 0x0007 0x773D
+1 0x0004 0x033E 0 1 0 0 X X X
+0 0x0004 0x033E 0 1 0 0 X X X
+1 0x0004 0x033E 0 1 0 0 0x033E 0x033E 0x0000
+1 0x0002 0x0004 0 0 0 1 X X X
+0 0x0002 0x0004 0 0 0 1 X X X
+1 0x0002 0x0004 0 0 0 1 0x033E 0x0000 0x0000
+1 0x0005 0x0004 0 0 0 1 X X X
+0 0x0005 0x0004 0 0 0 1 X X X
+1 0x0005 0x0004 0 0 0 1 0x033E 0x0000 0x0000
+1 0x0001 0x0006 0 0 0 1 X X X
+0 0x0001 0x0006 0 0 0 1 X X X
+1 0x0001 0x0006 0 0 0 1 0x033E 0x0000 0x0000
+1 0xD1CF 0x9D7D 1 0 1 1 X X X
+0 0xD1CF 0x9D7D 1 0 1 1 X X X
+1 0xD1CF 0x9D7D 1 0 1 1 0x033E 0xD1CF 0xD1CF
+1 0x0000 0xBA41 0 1 1 0 X X X
+0 0x0000 0xBA41 0 1 1 0 X X X
+1 0x0000 0xBA41 0 1 1 0 0xBA41 0xBA41 0x0000
+1 0xDE4A 0xD8F6 0 0 1 1 X X X
+0 0xDE4A 0xD8F6 0 0 1 1 X X X
+1 0xDE4A 0xD8F6 0 0 1 1 0xBA41 0xDE4A 0xDE4A
+</dataString></testData></entry></elementAttributes><pos x="0" y="1000"/></visualElement>
+  </visualElements>
+  <wires>
+    <wire><p1 x="0" y="40"/><p2 x="500" y="40"/></wire>
+    <wire><p1 x="0" y="80"/><p2 x="0" y="120"/></wire>
+    <wire><p1 x="0" y="80"/><p2 x="460" y="80"/></wire>
+    <wire><p1 x="0" y="200"/><p2 x="40" y="200"/></wire>
+    <wire><p1 x="0" y="280"/><p2 x="420" y="280"/></wire>
+    <wire><p1 x="0" y="360"/><p2 x="80" y="360"/></wire>
+    <wire><p1 x="0" y="440"/><p2 x="40" y="440"/></wire>
+    <wire><p1 x="0" y="520"/><p2 x="0" y="980"/></wire>
+    <wire><p1 x="0" y="980"/><p2 x="1020" y="980"/></wire>
+    <wire><p1 x="40" y="120"/><p2 x="40" y="200"/></wire>
+    <wire><p1 x="40" y="120"/><p2 x="500" y="120"/></wire>
+    <wire><p1 x="40" y="440"/><p2 x="40" y="680"/></wire>
+    <wire><p1 x="40" y="680"/><p2 x="220" y="680"/></wire>
+    <wire><p1 x="80" y="360"/><p2 x="80" y="560"/></wire>
+    <wire><p1 x="80" y="560"/><p2 x="240" y="560"/></wire>
+    <wire><p1 x="120" y="640"/><p2 x="120" y="940"/></wire>
+    <wire><p1 x="120" y="640"/><p2 x="240" y="640"/></wire>
+    <wire><p1 x="120" y="940"/><p2 x="740" y="940"/></wire>
+    <wire><p1 x="160" y="760"/><p2 x="160" y="860"/></wire>
+    <wire><p1 x="160" y="760"/><p2 x="200" y="760"/></wire>
+    <wire><p1 x="160" y="860"/><p2 x="480" y="860"/></wire>
+    <wire><p1 x="200" y="600"/><p2 x="200" y="760"/></wire>
+    <wire><p1 x="200" y="600"/><p2 x="240" y="600"/></wire>
+    <wire><p1 x="200" y="760"/><p2 x="240" y="760"/></wire>
+    <wire><p1 x="200" y="800"/><p2 x="240" y="800"/></wire>
+    <wire><p1 x="220" y="680"/><p2 x="220" y="720"/></wire>
+    <wire><p1 x="220" y="680"/><p2 x="240" y="680"/></wire>
+    <wire><p1 x="220" y="720"/><p2 x="240" y="720"/></wire>
+    <wire><p1 x="360" y="560"/><p2 x="400" y="560"/></wire>
+    <wire><p1 x="360" y="600"/><p2 x="380" y="600"/></wire>
+    <wire><p1 x="360" y="640"/><p2 x="380" y="640"/></wire>
+    <wire><p1 x="360" y="680"/><p2 x="640" y="680"/></wire>
+    <wire><p1 x="360" y="720"/><p2 x="440" y="720"/></wire>
+    <wire><p1 x="360" y="760"/><p2 x="440" y="760"/></wire>
+    <wire><p1 x="360" y="800"/><p2 x="680" y="800"/></wire>
+    <wire><p1 x="380" y="600"/><p2 x="380" y="640"/></wire>
+    <wire><p1 x="380" y="640"/><p2 x="480" y="640"/></wire>
+    <wire><p1 x="420" y="280"/><p2 x="420" y="540"/></wire>
+    <wire><p1 x="420" y="540"/><p2 x="440" y="540"/></wire>
+    <wire><p1 x="440" y="540"/><p2 x="440" y="720"/></wire>
+    <wire><p1 x="440" y="720"/><p2 x="440" y="760"/></wire>
+    <wire><p1 x="460" y="80"/><p2 x="460" y="600"/></wire>
+    <wire><p1 x="460" y="80"/><p2 x="500" y="80"/></wire>
+    <wire><p1 x="460" y="600"/><p2 x="800" y="600"/></wire>
+    <wire><p1 x="480" y="640"/><p2 x="480" y="840"/></wire>
+    <wire><p1 x="480" y="840"/><p2 x="480" y="860"/></wire>
+    <wire><p1 x="480" y="840"/><p2 x="720" y="840"/></wire>
+    <wire><p1 x="620" y="80"/><p2 x="640" y="80"/></wire>
+    <wire><p1 x="640" y="20"/><p2 x="640" y="80"/></wire>
+    <wire><p1 x="640" y="20"/><p2 x="800" y="20"/></wire>
+    <wire><p1 x="640" y="100"/><p2 x="640" y="680"/></wire>
+    <wire><p1 x="640" y="100"/><p2 x="720" y="100"/></wire>
+    <wire><p1 x="680" y="60"/><p2 x="680" y="800"/></wire>
+    <wire><p1 x="680" y="60"/><p2 x="800" y="60"/></wire>
+    <wire><p1 x="720" y="100"/><p2 x="720" y="440"/></wire>
+    <wire><p1 x="720" y="100"/><p2 x="800" y="100"/></wire>
+    <wire><p1 x="720" y="440"/><p2 x="800" y="440"/></wire>
+    <wire><p1 x="720" y="480"/><p2 x="720" y="840"/></wire>
+    <wire><p1 x="720" y="480"/><p2 x="800" y="480"/></wire>
+    <wire><p1 x="740" y="520"/><p2 x="740" y="940"/></wire>
+    <wire><p1 x="740" y="520"/><p2 x="800" y="520"/></wire>
+    <wire><p1 x="760" y="140"/><p2 x="760" y="560"/></wire>
+    <wire><p1 x="760" y="140"/><p2 x="940" y="140"/></wire>
+    <wire><p1 x="760" y="560"/><p2 x="800" y="560"/></wire>
+    <wire><p1 x="920" y="60"/><p2 x="940" y="60"/></wire>
+    <wire><p1 x="920" y="520"/><p2 x="980" y="520"/></wire>
+    <wire><p1 x="940" y="40"/><p2 x="940" y="60"/></wire>
+    <wire><p1 x="940" y="40"/><p2 x="1180" y="40"/></wire>
+    <wire><p1 x="940" y="60"/><p2 x="940" y="140"/></wire>
+    <wire><p1 x="980" y="80"/><p2 x="980" y="280"/></wire>
+    <wire><p1 x="980" y="80"/><p2 x="1200" y="80"/></wire>
+    <wire><p1 x="980" y="280"/><p2 x="980" y="520"/></wire>
+    <wire><p1 x="980" y="280"/><p2 x="1500" y="280"/></wire>
+    <wire><p1 x="1020" y="120"/><p2 x="1020" y="980"/></wire>
+    <wire><p1 x="1020" y="120"/><p2 x="1200" y="120"/></wire>
+    <wire><p1 x="1180" y="-60"/><p2 x="1180" y="40"/></wire>
+    <wire><p1 x="1180" y="-60"/><p2 x="1500" y="-60"/></wire>
+    <wire><p1 x="1180" y="40"/><p2 x="1200" y="40"/></wire>
+    <wire><p1 x="1320" y="80"/><p2 x="1500" y="80"/></wire>
+    <wire><p1 x="1500" y="-60"/><p2 x="1500" y="40"/></wire>
+    <wire><p1 x="1500" y="80"/><p2 x="1500" y="160"/></wire>
+  </wires>
+  <measurementOrdering/>
+</circuit>

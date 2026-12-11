@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<circuit>
+  <version>2</version>
+  <attributes>
+    <entry><string>Description</string><string>Selector de 16 bits: dos de 8 (sel8). Y = A con S a 0 y B con S a 1.</string></entry>
+    <entry><string>shapeType</string><shapeType>LAYOUT</shapeType></entry>
+    <entry><string>Width</string><int>6</int></entry>
+    <entry><string>Height</string><int>8</int></entry>
+  </attributes>
+  <visualElements>
+    <visualElement><elementName>sel8.dig</elementName><elementAttributes></elementAttributes><pos x="700" y="0"/></visualElement>
+    <visualElement><elementName>sel8.dig</elementName><elementAttributes></elementAttributes><pos x="700" y="320"/></visualElement>
+    <visualElement><elementName>Text</elementName><elementAttributes><entry><string>Description</string><string>bits 0-7</string></entry></elementAttributes><pos x="710" y="-40"/></visualElement>
+    <visualElement><elementName>Text</elementName><elementAttributes><entry><string>Description</string><string>bits 8-15</string></entry></elementAttributes><pos x="710" y="280"/></visualElement>
+    <visualElement><elementName>In</elementName><elementAttributes><entry><string>Label</string><string>A</string></entry><entry><string>Bits</string><int>16</int></entry></elementAttributes><pos x="100" y="0"/></visualElement>
+    <visualElement><elementName>Splitter</elementName><elementAttributes><entry><string>Input Splitting</string><string>16</string></entry><entry><string>Output Splitting</string><string>8,8</string></entry><entry><string>splitterSpreading</string><int>2</int></entry></elementAttributes><pos x="300" y="0"/></visualElement>
+    <visualElement><elementName>In</elementName><elementAttributes><entry><string>Label</string><string>B</string></entry><entry><string>Bits</string><int>16</int></entry></elementAttributes><pos x="100" y="120"/></visualElement>
+    <visualElement><elementName>Splitter</elementName><elementAttributes><entry><string>Input Splitting</string><string>16</string></entry><entry><string>Output Splitting</string><string>8,8</string></entry><entry><string>splitterSpreading</string><int>2</int></entry></elementAttributes><pos x="300" y="120"/></visualElement>
+    <visualElement><elementName>In</elementName><elementAttributes><entry><string>Label</string><string>S</string></entry><entry><string>Bits</string><int>1</int></entry></elementAttributes><pos x="100" y="240"/></visualElement>
+    <visualElement><elementName>Splitter</elementName><elementAttributes><entry><string>Input Splitting</string><string>8,8</string></entry><entry><string>Output Splitting</string><string>16</string></entry><entry><string>splitterSpreading</string><int>2</int></entry></elementAttributes><pos x="1100" y="40"/></visualElement>
+    <visualElement><elementName>Out</elementName><elementAttributes><entry><string>Label</string><string>Y</string></entry><entry><string>Bits</string><int>16</int></entry></elementAttributes><pos x="1300" y="40"/></visualElement>
+    <visualElement><elementName>Testcase</elementName><elementAttributes><entry><string>Label</string><string>sel16</string></entry><entry><string>Testdata</string><testData><dataString>A B S Y
+47385 61501 1 61501
+37346 54650 0 37346
+58557 767 1 767
+33928 31176 0 33928
+1327 38875 1 38875
+43917 18605 1 18605
+2907 28881 1 28881
+2670 20179 0 2670
+60912 59872 1 59872
+29404 40604 1 40604
+33847 55087 0 33847
+45584 64787 1 64787
+22579 38406 0 22579
+37067 10958 0 37067
+48898 30775 1 30775
+20251 40484 1 40484
+41472 60408 1 60408
+8615 21529 1 21529
+1712 58344 1 58344
+1833 62269 0 1833
+59541 10243 1 10243
+2982 18867 0 2982
+53243 48398 0 53243
+5635 52430 1 52430
+62583 9292 0 62583
+41940 13225 0 41940
+15927 31867 0 15927
+51683 6107 0 51683
+6320 51469 0 6320
+33485 31410 0 33485
+</dataString></testData></entry></elementAttributes><pos x="100" y="900"/></visualElement>
+  </visualElements>
+  <wires>
+    <wire><p1 x="100" y="0"/><p2 x="300" y="0"/></wire>
+    <wire><p1 x="100" y="120"/><p2 x="300" y="120"/></wire>
+    <wire><p1 x="100" y="240"/><p2 x="280" y="240"/></wire>
+    <wire><p1 x="280" y="240"/><p2 x="280" y="440"/></wire>
+    <wire><p1 x="280" y="240"/><p2 x="440" y="240"/></wire>
+    <wire><p1 x="280" y="440"/><p2 x="700" y="440"/></wire>
+    <wire><p1 x="320" y="0"/><p2 x="360" y="0"/></wire>
+    <wire><p1 x="320" y="40"/><p2 x="320" y="80"/></wire>
+    <wire><p1 x="320" y="80"/><p2 x="360" y="80"/></wire>
+    <wire><p1 x="320" y="120"/><p2 x="400" y="120"/></wire>
+    <wire><p1 x="320" y="160"/><p2 x="320" y="400"/></wire>
+    <wire><p1 x="320" y="400"/><p2 x="700" y="400"/></wire>
+    <wire><p1 x="360" y="0"/><p2 x="360" y="40"/></wire>
+    <wire><p1 x="360" y="40"/><p2 x="700" y="40"/></wire>
+    <wire><p1 x="360" y="80"/><p2 x="360" y="360"/></wire>
+    <wire><p1 x="360" y="360"/><p2 x="700" y="360"/></wire>
+    <wire><p1 x="400" y="80"/><p2 x="400" y="120"/></wire>
+    <wire><p1 x="400" y="80"/><p2 x="700" y="80"/></wire>
+    <wire><p1 x="440" y="120"/><p2 x="440" y="240"/></wire>
+    <wire><p1 x="440" y="120"/><p2 x="700" y="120"/></wire>
+    <wire><p1 x="820" y="80"/><p2 x="840" y="80"/></wire>
+    <wire><p1 x="820" y="400"/><p2 x="1100" y="400"/></wire>
+    <wire><p1 x="840" y="40"/><p2 x="840" y="80"/></wire>
+    <wire><p1 x="840" y="40"/><p2 x="1100" y="40"/></wire>
+    <wire><p1 x="1100" y="80"/><p2 x="1100" y="400"/></wire>
+    <wire><p1 x="1120" y="40"/><p2 x="1300" y="40"/></wire>
+  </wires>
+  <measurementOrdering/>
+</circuit>

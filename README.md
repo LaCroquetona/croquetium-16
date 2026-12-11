@@ -6,12 +6,12 @@ Ahora mismo hay:
 
 - Un **ensamblador y emulador** en Python (`croquetium.py`).
 - Un **IDE** de escritorio para escribir programas y ejecutarlos paso a paso (`croquetium_ide.py`).
-- La **CPU entera en el simulador Digital**, bloque a bloque, con tests que la comparan ciclo a ciclo con el emulador (`circuitos/logica/`), y ya empezando a pasar a chips 74HC (`circuitos/chips/`).
+- La **CPU entera en el simulador Digital**, bloque a bloque, con tests que la comparan ciclo a ciclo con el emulador (`circuitos/logica/`), y pasando a chips 74HC (`circuitos/chips/`): ya están la ALU y los módulos A y M y B y N.
 - La **placa de la ALU** en KiCad, lista para pedir (`placas/alu/`), con su datasheet (`placas/datasheets/`).
 
 Todavía no hay nada montado en protoboard. Vídeo, teclado de verdad y el BASIC vienen después.
 
-![La CPU completa en Digital](docs/img/cpu.png)
+![La CPU completa en Digital](docs/img/logica/cpu.png)
 
 ## Índice
 
@@ -28,10 +28,11 @@ Todavía no hay nada montado en protoboard. Vídeo, teclado de verdad y el BASIC
 11. [Los circuitos en Digital](#los-circuitos-en-digital)
 12. [Bloque a bloque](#bloque-a-bloque)
 13. [La ALU en chips](#la-alu-en-chips)
-14. [La palabra de control](#la-palabra-de-control)
-15. [Velocidad](#velocidad)
-16. [Qué falta](#qué-falta)
-17. [De dónde sale cada idea](#de-dónde-sale-cada-idea)
+14. [A y M y B y N en chips](#a-y-m-y-b-y-n-en-chips)
+15. [La palabra de control](#la-palabra-de-control)
+16. [Velocidad](#velocidad)
+17. [Qué falta](#qué-falta)
+18. [De dónde sale cada idea](#de-dónde-sale-cada-idea)
 
 ## La máquina en resumen
 
@@ -289,8 +290,8 @@ Sale a unas 35 instrucciones por vuelta (la primera versión iba a 45 y tardaba 
 
 La carpeta `circuitos/` tiene la CPU dibujada en [Digital](https://github.com/hneemann/Digital), un simulador de lógica gratuito hecho en Java. Está partida en dos:
 
-- `circuitos/logica/`: la CPU entera con componentes genéricos (registros, multiplexores, sumadores). Es la que se describe abajo.
-- `circuitos/chips/`: los mismos bloques pasados a chips 74HC reales, con sus patas numeradas y los mismos tests. De momento está la ALU entera, 48 chips: ver [La ALU en chips](#la-alu-en-chips).
+- `circuitos/logica/`: la CPU entera con componentes genéricos (registros, multiplexores, sumadores). Es la que se describe abajo. Arriba está `cpu.dig` y sus bloques van en `bloques/`.
+- `circuitos/chips/`: los mismos bloques pasados a chips 74HC reales, con sus patas numeradas y los mismos tests, en una carpeta por módulo (`alu/`, `registros/`); `prueba_conjunta.dig` los junta. De momento están la ALU entera (48 chips) y los módulos A y M y B y N (17 chips cada uno): ver [La ALU en chips](#la-alu-en-chips) y [A y M y B y N en chips](#a-y-m-y-b-y-n-en-chips).
 
 Cómo están dibujados:
 
@@ -316,7 +317,7 @@ La tecla es una entrada; la salida `tecla leída` se enciende en el hold de `TEC
 
 ### PROGRAMA
 
-![PROGRAMA](docs/img/programa.png)
+![PROGRAMA](docs/img/logica/programa.png)
 
 El PC elige entre tres cosas: PC+1, el destino si salta, o 0 con reset. En el ciclo de hold se queda quieto. La instrucción sale de la ROM o, si el banco vale 1, de la RAM de programas. `GRABA` escribe M en la RAM de programas, en la dirección B, y solo deja hacerlo con el banco en ROM.
 
@@ -324,7 +325,7 @@ El banco cambia de tres formas: `LANZA` lo pone en RAM, `VUELVE` lo pone en ROM 
 
 ### SISTEMA
 
-![SISTEMA](docs/img/sistema.png)
+![SISTEMA](docs/img/logica/sistema.png)
 
 Decide si la instrucción es de sistema: bit 15 a 0 y D = J = 0. Si lo es, su código (bits 8 a 14) va a la ROM de sistema, que saca los 16 cables. Si no, la ROM lee la dirección 0, que tiene todos los cables a 0. También saca `esALU`, que indica que es una operación de ALU de verdad y es lo que deja guardar el carry. La instrucción sigue tal cual hacia el decodificador.
 
@@ -332,7 +333,7 @@ Aquí está también el registro de **hold**: guarda en el flanco los cables A_T
 
 ### DECODIFICADOR
 
-![DECODIFICADOR](docs/img/decodificador.png)
+![DECODIFICADOR](docs/img/logica/decodificador.png)
 
 Corta la instrucción en campos y arma la palabra de control. Con un número (bit 15 = 1) bloquea D y J. Además decide:
 
@@ -342,7 +343,7 @@ Corta la instrucción en campos y arma la palabra de control. Con un número (bi
 
 ### ALU
 
-![ALU](docs/img/alu.png)
+![ALU](docs/img/logica/alu.png)
 
 La ROM de la ALU traduce la operación a las 8 señales, y una puerta detecta las de dividir entre 2. Abajo están los tres biestables de estado: carry, rotar y encadenar. El sumador recibe el carry solo con el modo encadenar encendido.
 
@@ -350,15 +351,15 @@ También saca `~Z`, que vale 0 cuando el resultado es 0 (la raya o el `~` signif
 
 Por dentro, el núcleo (`alu_nucleo.dig`) usa dos veces el mismo camino de entrada (`camino.dig`), uno para x y otro para y. Cada camino lleva los 16 bits de su entrada: doblar, poner a 0 y negar. Después vienen la suma o el AND, la negación final y el desplazamiento a la derecha para las de /2.
 
-![Núcleo de la ALU](docs/img/alu_nucleo.png)
+![Núcleo de la ALU](docs/img/logica/alu_nucleo.png)
 
-![Camino de una entrada](docs/img/camino.png)
+![Camino de una entrada](docs/img/logica/camino.png)
 
 Un detalle: el bit que se cae al doblar va al carry. Las operaciones que no suman (f = 0) nunca doblan las dos entradas a la vez, así que basta un OR de los dos bits para saber cuál se cayó.
 
 ### PILA R
 
-![PILA R](docs/img/pila.png)
+![PILA R](docs/img/logica/pila.png)
 
 Es una memoria de 16 palabras con un contador que apunta a la cima (SP).
 
@@ -370,19 +371,19 @@ Si se apilan más de 16, se pisa la más vieja.
 
 ### A y M
 
-![A y M](docs/img/A_y_M.png)
+![A y M](docs/img/logica/A_y_M.png)
 
 Contiene el registro A, la RAM M (con A como dirección) y el multiplexor X, que elige entre A y M según el bit X de la instrucción. A carga el número o el resultado de la ALU, según selA. M se escribe con el resultado de la ALU.
 
 ### B y N
 
-![B y N](docs/img/B_y_N.png)
+![B y N](docs/img/logica/B_y_N.png)
 
 Igual que A y M, pero más sencillo: B solo carga el resultado de la ALU. Y es B o N según el bit Y.
 
 ### SALTOS
 
-![SALTOS](docs/img/saltos.png)
+![SALTOS](docs/img/logica/saltos.png)
 
 Contiene el registro C y la lógica de salto.
 
@@ -396,7 +397,7 @@ Además:
 
 ### RELOJ
 
-![RELOJ](docs/img/reloj.png)
+![RELOJ](docs/img/logica/reloj.png)
 
 Va como en Ben Eater: automático (`Clk`) o paso a paso (botón `paso`), según el interruptor `manual`. `PARA` lo detiene, como el HLT de Ben Eater.
 
@@ -406,7 +407,7 @@ En protoboard serían tres 555 y unas puertas.
 
 ## La ALU en chips
 
-La ALU de `logica/alu.dig` pasada a chips reales en `circuitos/chips/`: 48 chips, todos 74HC menos la ROM. Cada archivo lleva el mismo test que su versión lógica y todos pasan. Será la primera placa.
+La ALU de `logica/bloques/alu.dig` pasada a chips reales en `circuitos/chips/alu/`: 48 chips, todos 74HC menos la ROM. Cada archivo lleva el mismo test que su versión lógica y todos pasan. Será la primera placa.
 
 | Pieza | Chips | Cuántos |
 |---|---|---|
@@ -420,33 +421,33 @@ La ALU de `logica/alu.dig` pasada a chips reales en `circuitos/chips/`: 48 chips
 
 ### Camino
 
-![Camino de 4 bits](docs/img/chips/camino4.png)
+![Camino de 4 bits](docs/img/chips/alu/camino4.png)
 
 Cada 4 bits de una entrada pasan por un 74HC157 y un 74HC86. El 157 elige entre el número tal cual o doblado (cada bit coge el de su derecha), y su pata G a 1 pone la salida a 0: así hace s y z con un solo chip. Las cuatro XOR del 86 dan la vuelta a los bits cuando n vale 1.
 
-![Camino de 16 bits](docs/img/chips/camino_chips.png)
+![Camino de 16 bits](docs/img/chips/alu/camino_chips.png)
 
 Cuatro trozos en fila (`camino_chips.dig`). Un 74HC08 saca el bit que entra por abajo al doblar (bit 15 y rotar) y el que se cae (bit 15 y s). En el núcleo ese 08 lo comparten X e Y.
 
 ### Suma
 
-![Suma de 16 bits](docs/img/chips/suma_chips.png)
+![Suma de 16 bits](docs/img/chips/alu/suma_chips.png)
 
 Cuatro 74HC283 (sumadores de 4 bits) en cadena: el acarreo de cada uno entra en el siguiente. La resta sale como en Hack: x - y = !(!x + y).
 
 ### Núcleo en rebanadas
 
-![Rebanada de 4 bits](docs/img/chips/nucleo4.png)
+![Rebanada de 4 bits](docs/img/chips/alu/nucleo4.png)
 
 El núcleo va cortado en rebanadas de 4 bits, como el 74181 (`nucleo4.dig`). Cada una lleva sus dos caminos, su suma, el AND (74HC08), F (74HC157: AND o suma), NO (74HC86) y mitad (74HC157: tal cual o un bit a la derecha). Nueve chips por rebanada.
 
-![Núcleo de 16 bits](docs/img/chips/nucleo_chips.png)
+![Núcleo de 16 bits](docs/img/chips/alu/nucleo_chips.png)
 
 Cuatro rebanadas en fila (`nucleo_chips.dig`). Entre ellas solo pasan tres cables: el acarreo de la suma y el bit que entra al doblar, hacia los bits altos, y el bit que entra al dividir, hacia los bajos. Debajo van los extremos: el 74HC08 de los dos caminos, un 74HC32 que junta los bits que se caen y tres 74HC157 de un canal que eligen el bit 17, lo que entra por arriba al dividir y lo que va al carry. Esos tres 157 van casi vacíos; en la placa se pueden cambiar por algo más pequeño.
 
 ### Control y ALU entera
 
-![ALU en chips](docs/img/chips/alu_chips.png)
+![ALU en chips](docs/img/chips/alu/alu_chips.png)
 
 `alu_chips.dig` junta el núcleo con el control:
 
@@ -472,6 +473,37 @@ Lleva un chip más que en Digital: un **74HCT541** entre la ROM y las 8 señales
 - Cada pieza lleva el fabricante, la referencia y su número de LCSC. Por detrás lleva serigrafiadas las 32 operaciones con sus señales, los modos y el logo.
 
 Todo lo de la placa (patillaje de los conectores, tiempos, consumo, LEDs, lista de piezas y medidas) está en su datasheet: [`placas/datasheets/CQ-ALU16_Rev0.3.pdf`](placas/datasheets/CQ-ALU16_Rev0.3.pdf).
+
+## A y M y B y N en chips
+
+Los módulos de registro y memoria (`logica/bloques/A_y_M.dig` y `B_y_N.dig`) pasados a chips reales en `circuitos/chips/registros/`: 17 chips cada uno. Los dos son la misma placa, para no pedir dos placas distintas. En B y N dos puentes de soldadura dejan el selector de entrada fijo en RES, y NUM queda sin usar, con pull-downs.
+
+| Pieza | Chips | Cuántos |
+|---|---|---|
+| Selector de entrada (número o RES) | 74HC157 | 4 |
+| Registro | 74HC377 | 2 |
+| RAM (se usan 64K de los 128K) | AS6C1008 | 2 |
+| RES hacia la RAM al escribir | 74HC541 | 2 |
+| MEM quieta mientras se escribe | 74HC573 | 2 |
+| Selector de salida (registro o MEM) | 74HC157 | 4 |
+| Reloj y escritura | 74HC00 | 1 |
+| **Total** | | **17** |
+
+Van por capas y cada archivo lleva su test:
+
+- `sel8.dig`, `reg8.dig` y `mem8.dig`: 8 bits con los chips de verdad. Los buses corren en carriles a los lados de cada chip y una toma lleva cada bit a su pata con un cable recto; los bits de salida bajan hasta el splitter que los junta. Todo va con cables, sin etiquetas: los cruces que quedan son rectos y en orden (con el patillaje del 157, que tiene A, B e Y de cada canal juntos, no se pueden quitar del todo).
+- `sel16.dig`, `reg16.dig` y `mem16.dig`: dos de 8 cada uno.
+- `A_y_M_chips.dig` y `B_y_N_chips.dig`: selector de entrada, registro y selector de salida en fila, la memoria debajo y el 74HC00.
+
+![A y M en chips](docs/img/chips/registros/A_y_M_chips.png)
+
+![Memoria de 8 bits](docs/img/chips/registros/mem8.png)
+
+- **74HC00:** saca ~RELOJ = NAND(RELOJ, RELOJ), ~E = NAND(en, en), ~WE = NAND(we, ~RELOJ) y el reloj del registro = NAND(~RELOJ, ~RELOJ). Este último va dos puertas por detrás de RELOJ: la escritura en la RAM acaba antes de que el registro cambie la dirección.
+- **RAM, 541 y 573:** con RELOJ alto la RAM saca el dato (~OE = ~RELOJ) y el 573 lo deja pasar. Con RELOJ bajo se escribe RES en la dirección de antes (el 541 lo mete en las patas de datos) y el 573 deja MEM quieta, así `M+1 => M` lee el valor viejo durante todo el ciclo.
+- **Orden de las patas:** el orden de las patas de datos y de dirección de la RAM da igual, porque se lee igual que se escribe; se eligió para que los cables vayan rectos. Por lo mismo, el biestable c del 377 guarda el bit 7 - c.
+
+**Pruebas.** Cada módulo pasa el test de su versión lógica, pasado al reloj de la placa. Estropeando a propósito una toma de un 157, los dos fallan. `circuitos/chips/prueba_conjunta.dig` junta los dos módulos con la ALU en chips y el selector de reloj del tester (74HC153), y hace lo que hará el ESP32: mete números, llena M y N, las relee y hace sumas y restas con todas las combinaciones de X e Y.
 
 ## La palabra de control
 
@@ -533,7 +565,7 @@ Si algún día hace falta más velocidad, hay tres opciones:
 ## Qué falta
 
 - Pedir la placa de la ALU y probarla con un tester: otra placa con un ESP32 que mete operaciones, lee el resultado y también graba ROMs.
-- Pasar el resto de bloques de Digital a chips 74HC reales (la ALU ya está), con los mismos tests.
+- Pasar el resto de bloques de Digital a chips 74HC reales (la ALU, A y M y B y N ya están), con los mismos tests.
 - Comparar también M, N y el carry ciclo a ciclo, y probar con programas aleatorios.
 - Decidir si los movimientos (`A => C`, `M => B`) dejan de pisar el carry.
 - Contar chips, medir la ruta crítica de la CPU entera y montar la CPU mínima.
