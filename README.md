@@ -137,14 +137,14 @@ Todo esto está en `sistema.json`, que leen el ensamblador, el emulador y el IDE
 | 4 | `RETORNA` | vuelve a donde dice R, en su banco |
 | 5 | `GRABA` | copia M[A] en la RAM de programas, en la dirección B (solo ejecutando desde la ROM) |
 | 6 | `PC+1 => C` | guarda en C la dirección de la siguiente línea (inicio de bucle) |
-| 7 | `TECLA => A` | lee la tecla pulsada (0 si no hay) |
+| 7 | `TECLA => A` | lee la tecla pulsada (0 si no hay); tarda 2 ciclos |
 | 8 | `SI CARRY` | salta a C si la última operación de la ALU dio carry |
 | 9 | `SI NO CARRY` | salta a C si no dio carry |
 | 10 | `ROTAR` | enciende el modo rotar |
 | 11 | `NO ROTAR` | lo apaga |
 | 12 | `ENCADENAR` | enciende el modo encadenar |
 | 13 | `NO ENCADENAR` | lo apaga |
-| 14 | `R => A` | saca la cima de la pila R a A |
+| 14 | `R => A` | saca la cima de la pila R a A; tarda 2 ciclos |
 
 La RAM de programas va con la idea de que no se pueda escribir y ejecutar a la vez: `GRABA` solo funciona cuando se ejecuta desde la ROM. El reset vuelve a la ROM sin borrar la RAM.
 
@@ -174,7 +174,7 @@ La fila r de la letra c está en `M[0x7000 + c * 8 + r]` y `M[0x7800 + c * 8 + r
 
 ## El teclado
 
-`TECLA => A` copia la última tecla pulsada a A y deja TECLA a 0: un 0 es que no hay tecla nueva. Solo se guarda una, así que si se pulsan dos antes de leer, la primera se pierde.
+`TECLA => A` copia la última tecla pulsada a A y deja TECLA a 0: un 0 es que no hay tecla nueva. Tarda 2 ciclos, como `R => A`: en el segundo, el *hold*, la ROM de programa suelta el bus de instrucciones, el PC espera y la tecla entra en A por ese bus con sus 16 bits. Es la base para la entrada y salida: cada aparato pone su dato en el bus con un búfer. Solo se guarda una, así que si se pulsan dos antes de leer, la primera se pierde.
 
 Cada letra entra con su código de la fuente (`a` es 0x61, `ñ` es 0x0B), así que se puede pintar tal cual sin traducir. Como la fuente ya usa de 0x00 a 0xFF, las teclas que no se pintan van de 0x100 en adelante: si la tecla es mayor que 255, es especial.
 
@@ -295,7 +295,8 @@ La carpeta `circuitos/` tiene la CPU dibujada en [Digital](https://github.com/hn
 Cómo están dibujados:
 
 - `cpu.dig` es la hoja general. Cada bloque está en su propio archivo y se abre con doble clic.
-- La palabra de control (34 bits) va por arriba como un bus, y cada bloque coge sus bits con un splitter.
+- La palabra de control (36 bits) va por arriba como un bus, y cada bloque coge sus bits con un splitter.
+- La instrucción va de PROGRAMA a SISTEMA por el bus de instrucciones. En el hold la ROM lo suelta (ROM ~OE) y entran por él la tecla o la cima de R.
 - El resultado de la ALU (bus RES) baja por el centro, y de él leen A y M, B y N y SALTOS.
 - Lo que vuelve hacia atrás (X, Y, B, M, el salto y su destino) pasa por abajo.
 - Todo va con cables de verdad. Solo CLK y reset llevan etiqueta, como en la protoboard de Ben Eater.
@@ -309,7 +310,7 @@ java -cp Digital.jar CLI test -circ circuitos/logica/cpu.dig
 
 **Para verlo funcionar:** abre `cpu.dig` y arranca la simulación. Cada clic en `Clk` cambia el reloj (dos clics, un ciclo). Con `manual` a 1, el reloj avanza con el botón `paso`. Las salidas PC, A, B y C enseñan los registros.
 
-Diferencias conocidas con el emulador: el circuito no borra TECLA al leerla, y si se saca de la pila R vacía da basura (el emulador da 0 y avisa).
+La tecla es una entrada; la salida `tecla leída` se enciende en el hold de `TECLA => A` para que el teclado de verdad borre la suya. Diferencia conocida con el emulador: si se saca de la pila R vacía da basura (el emulador da 0 y avisa).
 
 ## Bloque a bloque
 
@@ -317,7 +318,7 @@ Diferencias conocidas con el emulador: el circuito no borra TECLA al leerla, y s
 
 ![PROGRAMA](docs/img/programa.png)
 
-El PC elige entre tres cosas: PC+1, el destino si salta, o 0 con reset. La instrucción sale de la ROM o, si el banco vale 1, de la RAM de programas. `GRABA` escribe M en la RAM de programas, en la dirección B, y solo deja hacerlo con el banco en ROM.
+El PC elige entre tres cosas: PC+1, el destino si salta, o 0 con reset. En el ciclo de hold se queda quieto. La instrucción sale de la ROM o, si el banco vale 1, de la RAM de programas. `GRABA` escribe M en la RAM de programas, en la dirección B, y solo deja hacerlo con el banco en ROM.
 
 El banco cambia de tres formas: `LANZA` lo pone en RAM, `VUELVE` lo pone en ROM y `RETORNA` recupera el que se guardó en la pila.
 
@@ -327,13 +328,15 @@ El banco cambia de tres formas: `LANZA` lo pone en RAM, `VUELVE` lo pone en ROM 
 
 Decide si la instrucción es de sistema: bit 15 a 0 y D = J = 0. Si lo es, su código (bits 8 a 14) va a la ROM de sistema, que saca los 16 cables. Si no, la ROM lee la dirección 0, que tiene todos los cables a 0. También saca `esALU`, que indica que es una operación de ALU de verdad y es lo que deja guardar el carry. La instrucción sigue tal cual hacia el decodificador.
 
+Aquí está también el registro de **hold**: guarda en el flanco los cables A_TECLA y A_R de la instrucción. Durante el ciclo siguiente el bus no trae una instrucción sino un dato, así que HOLD apaga esALU y los cables de sistema. HOLD, HOLD-T y HOLD-R van al decodificador, que los mete en la palabra de control.
+
 ### DECODIFICADOR
 
 ![DECODIFICADOR](docs/img/decodificador.png)
 
 Corta la instrucción en campos y arma la palabra de control. Con un número (bit 15 = 1) bloquea D y J. Además decide:
 
-- **Qué carga A** (selA): 0 la cima de R, 1 el número, 2 la tecla, 3 el resultado de la ALU.
+- **Qué carga A** (selA, 1 bit): 0 el número, 1 el resultado de la ALU. Con un número (bit 15) o en el hold, D y J se bloquean y A carga el número; en el hold, con los 16 bits del bus (la tecla o la cima de R).
 - **Si se escribe A**: con D0, o si carga cualquier cosa que no sea el resultado.
 - **Si se escribe C**: con D2, o con `PC+1 => C`.
 
@@ -361,7 +364,7 @@ Es una memoria de 16 palabras con un contador que apunta a la cima (SP).
 
 - `LANZA` y `VUELVE` apilan PC+1 y el banco.
 - `RETORNA` desapila y devuelve los dos a PROGRAMA.
-- `R => A` desapila hacia A.
+- `R => A` pide el hold: en el ciclo siguiente la cima sale al bus de instrucciones, entra en A y se desapila.
 
 Si se apilan más de 16, se pisa la más vieja.
 
@@ -369,7 +372,7 @@ Si se apilan más de 16, se pisa la más vieja.
 
 ![A y M](docs/img/A_y_M.png)
 
-Contiene el registro A, la RAM M (con A como dirección) y el multiplexor X, que elige entre A y M según el bit X de la instrucción. A carga lo que diga selA. M se escribe con el resultado de la ALU.
+Contiene el registro A, la RAM M (con A como dirección) y el multiplexor X, que elige entre A y M según el bit X de la instrucción. A carga el número o el resultado de la ALU, según selA. M se escribe con el resultado de la ALU.
 
 ### B y N
 
@@ -472,7 +475,7 @@ Todo lo de la placa (patillaje de los conectores, tiempos, consumo, LEDs, lista 
 
 ## La palabra de control
 
-Son 34 bits que salen del decodificador y van a todos los bloques:
+Son 36 bits que salen del decodificador y van a todos los bloques:
 
 | Bits | Señal |
 |---|---|
@@ -493,16 +496,19 @@ Son 34 bits que salen del decodificador y van a todos los bloques:
 | 14 | ENCADENAR_SI |
 | 15 | ENCADENAR_NO |
 | 16 | A_R |
-| 17-18 | selA |
-| 19 | enA (se escribe A) |
-| 20 | enC |
-| 21 | weM (se escribe M) |
-| 22 | enB |
-| 23 | weN |
-| 24-26 | J |
-| 27-31 | O (operación) |
-| 32 | bit X |
-| 33 | bit Y |
+| 17 | selA (0 número, 1 RES) |
+| 18 | enA (se escribe A) |
+| 19 | enC |
+| 20 | weM (se escribe M) |
+| 21 | enB |
+| 22 | weN |
+| 23-25 | J |
+| 26-30 | O (operación) |
+| 31 | bit X |
+| 32 | bit Y |
+| 33 | HOLD (este ciclo es de hold) |
+| 34 | HOLD-T (hold de la tecla) |
+| 35 | HOLD-R (hold de la pila R) |
 
 Los bits 1 a 16 son los cables de la ROM de sistema, en el orden de `sistema.json`.
 
@@ -536,7 +542,6 @@ Si algún día hace falta más velocidad, hay tres opciones:
 
 Cambios ya decididos que todavía no están en el emulador ni en los circuitos:
 
-- `TECLA => A` y `R => A` meterán su dato por el bus de instrucciones: la ROM de programa se aparta un ciclo y el aparato pone su valor. Tardan 2 ciclos, el selector de A se queda en dos entradas (número o resultado) y es la base para la entrada y salida.
 - La pila R pasa a 256 niveles, con una instrucción nueva `A => R` para usarla también como pila de datos.
 - Almacenamiento en cartuchos de flash, sin microcontrolador: 2 MB cada uno y dos ranuras.
 

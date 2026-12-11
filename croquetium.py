@@ -103,14 +103,14 @@ SISTEMA_POR_DEFECTO = {
         {"nombre": "BANCO_ROM", "que_hace": "las instrucciones salen de la ROM"},
         {"nombre": "GRABA_PROG", "que_hace": "RAM de programas[B] = M[A], solo con banco ROM"},
         {"nombre": "GUARDA_C", "que_hace": "C guarda PC+1"},
-        {"nombre": "A_TECLA", "que_hace": "A = tecla pulsada, y la tecla se borra"},
+        {"nombre": "A_TECLA", "que_hace": "pide hold: en el ciclo siguiente la tecla entra en A por el bus y se borra"},
         {"nombre": "SI_CARRY", "que_hace": "el PC carga C si el carry vale 1"},
         {"nombre": "SI_NO_CARRY", "que_hace": "el PC carga C si el carry vale 0"},
         {"nombre": "ROTAR_SI", "que_hace": "enciende el modo rotar"},
         {"nombre": "ROTAR_NO", "que_hace": "apaga el modo rotar"},
         {"nombre": "ENCADENAR_SI", "que_hace": "enciende el modo encadenar"},
         {"nombre": "ENCADENAR_NO", "que_hace": "apaga el modo encadenar"},
-        {"nombre": "A_R", "que_hace": "A carga la cima de la pila R y la desapila"},
+        {"nombre": "A_R", "que_hace": "pide hold: en el ciclo siguiente la cima de R entra en A por el bus y se desapila"},
     ],
     "instrucciones": [
         {"codigo": 1, "texto": "PARA", "cables": ["PARA"],
@@ -126,7 +126,7 @@ SISTEMA_POR_DEFECTO = {
         {"codigo": 6, "texto": "PC+1 => C", "cables": ["GUARDA_C"],
          "que_hace": "guarda en C la dirección de la siguiente línea (inicio de bucle)"},
         {"codigo": 7, "texto": "TECLA => A", "cables": ["A_TECLA"],
-         "que_hace": "lee la tecla pulsada (0 si no hay)"},
+         "que_hace": "lee la tecla pulsada (0 si no hay); tarda 2 ciclos"},
         {"codigo": 8, "texto": "SI CARRY", "cables": ["SI_CARRY"],
          "que_hace": "salta a C si la última operación de la ALU dio carry"},
         {"codigo": 9, "texto": "SI NO CARRY", "cables": ["SI_NO_CARRY"],
@@ -140,7 +140,7 @@ SISTEMA_POR_DEFECTO = {
         {"codigo": 13, "texto": "NO ENCADENAR", "cables": ["ENCADENAR_NO"],
          "que_hace": "las sumas y restas vuelven a ignorar el carry"},
         {"codigo": 14, "texto": "R => A", "cables": ["A_R"],
-         "que_hace": "saca la cima de la pila R a A"},
+         "que_hace": "saca la cima de la pila R a A; tarda 2 ciclos"},
     ],
 }
 
@@ -179,6 +179,8 @@ class Sistema:
                     raise ValueError(f"{ins['texto']}: el cable {cable} no existe")
             if "BANCO_RAM" in ins["cables"] and "BANCO_ROM" in ins["cables"]:
                 raise ValueError(f"{ins['texto']}: BANCO_RAM y BANCO_ROM a la vez se pelean")
+            if "A_TECLA" in ins["cables"] and "A_R" in ins["cables"]:
+                raise ValueError(f"{ins['texto']}: A_TECLA y A_R a la vez ponen dos valores en el bus")
             self.por_codigo[codigo] = ins
             self.por_texto[texto] = ins
 
@@ -519,6 +521,8 @@ class Croquetium:
         self.vistos = set()
         self.escritura_vista = 0
         self.parado = False
+        # Hold: el ciclo siguiente la ROM suelta el bus y la tecla o la cima de R entran en A.
+        self.hold = None
 
     @property
     def R(self):
@@ -555,18 +559,23 @@ class Croquetium:
             self.vistos.clear()
             self.escritura_vista = self.ultima_escritura
         estado = (self.PC, self.banco, self.A, self.B, self.C, tuple(self.pila_r), self.carry,
-                  self.rotar, self.encadenar, self.ultima_escritura)
+                  self.rotar, self.encadenar, self.ultima_escritura, self.hold)
         if estado in self.vistos:
             return True
         self.vistos.add(estado)
         return False
 
     def instruccion_actual(self):
+        # En hold el bus no trae una instruccion: trae el valor que va a A.
+        if self.hold:
+            return self.TECLA if self.hold == "TECLA" else self.R
         if self.banco:
             return self.P[self.PC]
         return self.rom[self.PC] if self.PC < len(self.rom) else 0
 
     def texto_actual(self):
+        if self.hold:
+            return f"hold: {self.hold} => A"
         if not self.banco and self.PC < len(self.texto):
             return self.texto[self.PC]
         return desensamblar(self.instruccion_actual(), self.sistema)
@@ -575,6 +584,8 @@ class Croquetium:
         return not self.banco and self.PC >= len(self.rom)
 
     def paso(self):
+        if self.hold:
+            return self.paso_hold()
         ins = self.instruccion_actual()
         pc = self.PC
         self.ciclos += 1
@@ -625,6 +636,20 @@ class Croquetium:
         flags = "Z" if z else "N" if n else "P"
         return {"pc": pc, "salida": salida, "flags": flags, "salta": salta, "cables": None}
 
+    def paso_hold(self):
+        # La ROM esta apagada y el bus trae la tecla o la cima de R. A carga los 16 bits;
+        # D, J, carry y sistema estan bloqueados y el PC no cuenta.
+        pc = self.PC
+        self.ciclos += 1
+        if self.hold == "TECLA":
+            self.A, self.TECLA = self.TECLA, 0
+            # Leer el teclado cuenta como cambio: un bucle que espera una tecla no es un bucle final.
+            self.ultima_escritura = self.ciclos
+        else:
+            self.A = self.desapilar_r()[0]
+        fuente, self.hold = self.hold, None
+        return {"pc": pc, "salida": None, "flags": "", "salta": False, "cables": None, "hold": fuente}
+
     def paso_sistema(self, pc, codigo):
         mascara = self.sistema.mascara(codigo)
         cables = [c["nombre"] for c in self.sistema.cables if mascara >> self.sistema.bit_cable[c["nombre"]] & 1]
@@ -655,7 +680,7 @@ class Croquetium:
             self.usadas_p.add(self.B)
             self.ultima_escritura = self.ciclos
         if "A_R" in activo:
-            self.A = self.desapilar_r()[0]
+            self.hold = "R"
         if "ROTAR_SI" in activo:
             self.rotar = 1
         if "ROTAR_NO" in activo:
@@ -667,9 +692,7 @@ class Croquetium:
         if "GUARDA_C" in activo:
             self.C = (pc + 1) & MASCARA
         if "A_TECLA" in activo:
-            self.A, self.TECLA = self.TECLA, 0
-            # Leer el teclado cuenta como cambio: un bucle que espera una tecla no es un bucle final.
-            self.ultima_escritura = self.ciclos
+            self.hold = "TECLA"
         if "PARA" in activo:
             self.parado = True
             nuevo_pc = pc
@@ -944,6 +967,7 @@ def datasheet(sistema=None):
         "## 12. Teclado",
         "",
         "`TECLA => A` copia la última tecla pulsada a A y deja TECLA a 0, así que un 0 es que no hay tecla nueva. "
+        "Tarda 2 ciclos: en el segundo (hold) la ROM de programa suelta el bus y la tecla entra por él. "
         "Solo se guarda una: si se pulsan dos antes de leer, la primera se pierde.",
         "",
         "Las letras, números y signos entran con su código de la fuente (apartado 11): `a` es 0x61, `ñ` 0x0B. "
@@ -972,6 +996,7 @@ def datasheet(sistema=None):
         "9. `GRABA` solo funciona ejecutando desde la ROM: un programa en la RAM de programas no puede reescribirse.",
         f"10. La pila R guarda {NIVELES_PILA_R} vueltas. Con una más se pisa la más vieja (el IDE avisa).",
         "11. Las de `/2` tratan los números como positivos (0 a 65535): con negativos no dan la mitad (-4/2 da 32766). A cambio, con A y B positivos, `(A+B)/2` da la media aunque la suma se pase de 16 bits y `(A-B)/2` da la mitad de la resta aunque salga negativa.",
+        "12. `TECLA => A` y `R => A` tardan 2 ciclos: en el segundo (hold) la ROM de programa suelta el bus, el PC no cuenta y el valor entra en A por el bus de instrucciones. No tocan el carry, C ni la RAM.",
         "",
         "## 14. Archivos",
         "",

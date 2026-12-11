@@ -34,7 +34,7 @@
     },
     {
       "nombre": "A_TECLA",
-      "que_hace": "A = tecla pulsada, y la tecla se borra"
+      "que_hace": "pide hold: en el ciclo siguiente la tecla entra en A por el bus y se borra"
     },
     {
       "nombre": "SI_CARRY",
@@ -62,7 +62,7 @@
     },
     {
       "nombre": "A_R",
-      "que_hace": "A carga la cima de la pila R y la desapila"
+      "que_hace": "pide hold: en el ciclo siguiente la cima de R entra en A por el bus y se desapila"
     }
   ],
   "instrucciones": [
@@ -124,7 +124,7 @@
       "cables": [
         "A_TECLA"
       ],
-      "que_hace": "lee la tecla pulsada (0 si no hay)"
+      "que_hace": "lee la tecla pulsada (0 si no hay); tarda 2 ciclos"
     },
     {
       "codigo": 8,
@@ -180,7 +180,7 @@
       "cables": [
         "A_R"
       ],
-      "que_hace": "saca la cima de la pila R a A"
+      "que_hace": "saca la cima de la pila R a A; tarda 2 ciclos"
     }
   ]
 }

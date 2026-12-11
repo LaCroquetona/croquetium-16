@@ -2155,7 +2155,7 @@ class IDE:
         elif m.vacias_r != vacias:
             self.aviso = f"Pila R vacía en {r['pc']}: no había vuelta que sacar (sale 0)"
         self.ultimo = r
-        if not ins & 0x8000:
+        if not r.get("hold") and not ins & 0x8000:
             d = (ins >> 3) & 0x1F
             if d & 0b01000:
                 self.cambiadas.add(("M", antes["A"]))
@@ -2301,12 +2301,17 @@ class IDE:
             ins = m.instruccion_actual()
             sitio = "P " if m.banco else ""
             self.texto_linea.config(text=f"{sitio}{m.PC}:  {m.texto_actual()}")
-            self.pintar_bits(ins)
-            if es_sistema(ins):
+            if m.hold:
+                self.pintar_bits(None)
+                self.texto_cables.config(text=f"el bus trae {cq.con_signo(ins)} (0x{ins:04X}) y entra entero en A. "
+                                              f"La ROM está apagada y el PC espera en {m.PC}.")
+            elif es_sistema(ins):
+                self.pintar_bits(ins)
                 mascara = cq.SISTEMA.mascara((ins >> 8) & 0x7F)
                 cables = [c["nombre"] for c in cq.SISTEMA.cables if mascara >> cq.SISTEMA.bit_cable[c["nombre"]] & 1]
                 self.texto_cables.config(text="cables: " + (", ".join(cables) or "ninguno (NOP)"))
             else:
+                self.pintar_bits(ins)
                 self.texto_cables.config(text="")
 
         self.ram_m.refrescar()

@@ -2,10 +2,10 @@
 <circuit>
   <version>2</version>
   <attributes>
-    <entry><string>Description</string><string>Croquetium 16. Arriba va la palabra de control (34 bits) que arma el decodificador; cada bloque coge sus bits. La instrucción pasa de PROGRAMA a SISTEMA y al DECODIFICADOR. La ALU deja su resultado en el bus RES (la línea vertical del centro), del que leen A y M, B y N y SALTOS; a SALTOS le llegan también ~Z y el carry. Por abajo vuelven X, Y, B, M y el salto. CLK y reset van con etiquetas, como en Ben Eater.</string></entry>
+    <entry><string>Description</string><string>Croquetium 16. Arriba va la palabra de control (36 bits) que arma el decodificador; cada bloque coge sus bits. La instrucción pasa de PROGRAMA a SISTEMA y al DECODIFICADOR por el bus de instrucciones. En el hold (TECLA =&gt; A y R =&gt; A) la ROM suelta el bus (ROM ~OE) y la tecla o la cima de R entran por él. La ALU deja su resultado en el bus RES (la línea vertical del centro), del que leen A y M, B y N y SALTOS; a SALTOS le llegan también ~Z y el carry. Por abajo vuelven X, Y, B, M y el salto. CLK y reset van con etiquetas, como en Ben Eater.</string></entry>
   </attributes>
   <visualElements>
-    <visualElement><elementName>Text</elementName><elementAttributes><entry><string>Description</string><string>PALABRA DE CONTROL (34 bits)</string></entry></elementAttributes><pos x="300" y="10"/></visualElement>
+    <visualElement><elementName>Text</elementName><elementAttributes><entry><string>Description</string><string>PALABRA DE CONTROL (36 bits)</string></entry></elementAttributes><pos x="300" y="10"/></visualElement>
     <visualElement><elementName>programa.dig</elementName><elementAttributes><entry><string>Label</string><string>PROGRAMA</string></entry></elementAttributes><pos x="300" y="240"/></visualElement>
     <visualElement><elementName>sistema.dig</elementName><elementAttributes><entry><string>Label</string><string>SISTEMA</string></entry></elementAttributes><pos x="1200" y="320"/></visualElement>
     <visualElement><elementName>decodificador.dig</elementName><elementAttributes><entry><string>Label</string><string>DECODIFICADOR</string></entry></elementAttributes><pos x="1480" y="300"/></visualElement>
@@ -15,18 +15,24 @@
     <visualElement><elementName>B_y_N.dig</elementName><elementAttributes><entry><string>Label</string><string>B y N</string></entry></elementAttributes><pos x="1900" y="1040"/></visualElement>
     <visualElement><elementName>saltos.dig</elementName><elementAttributes><entry><string>Label</string><string>SALTOS</string></entry></elementAttributes><pos x="1900" y="1380"/></visualElement>
     <visualElement><elementName>reloj.dig</elementName><elementAttributes><entry><string>Label</string><string>RELOJ</string></entry></elementAttributes><pos x="300" y="2000"/></visualElement>
-    <visualElement><elementName>Splitter</elementName><elementAttributes><entry><string>Input Splitting</string><string>34</string></entry><entry><string>splitterSpreading</string><int>3</int></entry><entry><string>Output Splitting</string><string>7-7,6-6,5-5,3-3</string></entry><entry><string>rotation</string><rotation rotation="3"/></entry></elementAttributes><pos x="520" y="180"/></visualElement>
-    <visualElement><elementName>Splitter</elementName><elementAttributes><entry><string>Input Splitting</string><string>34</string></entry><entry><string>splitterSpreading</string><int>4</int></entry><entry><string>Output Splitting</string><string>4-4,3-3,16-16</string></entry><entry><string>rotation</string><rotation rotation="3"/></entry></elementAttributes><pos x="640" y="720"/></visualElement>
-    <visualElement><elementName>Splitter</elementName><elementAttributes><entry><string>Input Splitting</string><string>34</string></entry><entry><string>splitterSpreading</string><int>2</int></entry><entry><string>Output Splitting</string><string>0-0,27-31,14-14,12-12,15-15,13-13</string></entry><entry><string>rotation</string><rotation rotation="3"/></entry></elementAttributes><pos x="1160" y="720"/></visualElement>
-    <visualElement><elementName>Splitter</elementName><elementAttributes><entry><string>Input Splitting</string><string>34</string></entry><entry><string>splitterSpreading</string><int>2</int></entry><entry><string>Output Splitting</string><string>32-32,21-21,19-19,17-18</string></entry><entry><string>rotation</string><rotation rotation="3"/></entry></elementAttributes><pos x="2080" y="640"/></visualElement>
-    <visualElement><elementName>Splitter</elementName><elementAttributes><entry><string>Input Splitting</string><string>34</string></entry><entry><string>splitterSpreading</string><int>3</int></entry><entry><string>Output Splitting</string><string>33-33,23-23,22-22</string></entry><entry><string>rotation</string><rotation rotation="3"/></entry></elementAttributes><pos x="2080" y="980"/></visualElement>
-    <visualElement><elementName>Splitter</elementName><elementAttributes><entry><string>Input Splitting</string><string>34</string></entry><entry><string>splitterSpreading</string><int>3</int></entry><entry><string>Output Splitting</string><string>2-2,3-3,20-20,8-8,24-26,10-10,11-11</string></entry><entry><string>rotation</string><rotation rotation="3"/></entry></elementAttributes><pos x="2320" y="1320"/></visualElement>
-    <visualElement><elementName>Splitter</elementName><elementAttributes><entry><string>Input Splitting</string><string>34</string></entry><entry><string>splitterSpreading</string><int>1</int></entry><entry><string>Output Splitting</string><string>1-1</string></entry><entry><string>rotation</string><rotation rotation="3"/></entry></elementAttributes><pos x="380" y="1940"/></visualElement>
+    <visualElement><elementName>DriverInvSel</elementName><elementAttributes><entry><string>Bits</string><int>16</int></entry><entry><string>Label</string><string>ROM ~OE</string></entry></elementAttributes><pos x="700" y="400"/></visualElement>
+    <visualElement><elementName>Driver</elementName><elementAttributes><entry><string>Bits</string><int>16</int></entry><entry><string>Label</string><string>TECLA al bus</string></entry></elementAttributes><pos x="1040" y="320"/></visualElement>
+    <visualElement><elementName>Splitter</elementName><elementAttributes><entry><string>Input Splitting</string><string>36</string></entry><entry><string>splitterSpreading</string><int>2</int></entry><entry><string>Output Splitting</string><string>7-7,6-6,33-33,5-5,3-3</string></entry><entry><string>rotation</string><rotation rotation="3"/></entry></elementAttributes><pos x="520" y="180"/></visualElement>
+    <visualElement><elementName>Splitter</elementName><elementAttributes><entry><string>Input Splitting</string><string>36</string></entry><entry><string>splitterSpreading</string><int>1</int></entry><entry><string>Output Splitting</string><string>33-33</string></entry><entry><string>rotation</string><rotation rotation="3"/></entry></elementAttributes><pos x="700" y="320"/></visualElement>
+    <visualElement><elementName>Splitter</elementName><elementAttributes><entry><string>Input Splitting</string><string>36</string></entry><entry><string>splitterSpreading</string><int>1</int></entry><entry><string>Output Splitting</string><string>34-34</string></entry><entry><string>rotation</string><rotation rotation="3"/></entry></elementAttributes><pos x="1040" y="240"/></visualElement>
+    <visualElement><elementName>Splitter</elementName><elementAttributes><entry><string>Input Splitting</string><string>36</string></entry><entry><string>splitterSpreading</string><int>4</int></entry><entry><string>Output Splitting</string><string>35-35,4-4,3-3</string></entry><entry><string>rotation</string><rotation rotation="3"/></entry></elementAttributes><pos x="640" y="720"/></visualElement>
+    <visualElement><elementName>Splitter</elementName><elementAttributes><entry><string>Input Splitting</string><string>36</string></entry><entry><string>splitterSpreading</string><int>2</int></entry><entry><string>Output Splitting</string><string>0-0,26-30,14-14,12-12,15-15,13-13</string></entry><entry><string>rotation</string><rotation rotation="3"/></entry></elementAttributes><pos x="1160" y="720"/></visualElement>
+    <visualElement><elementName>Splitter</elementName><elementAttributes><entry><string>Input Splitting</string><string>36</string></entry><entry><string>splitterSpreading</string><int>2</int></entry><entry><string>Output Splitting</string><string>31-31,20-20,18-18,17-17</string></entry><entry><string>rotation</string><rotation rotation="3"/></entry></elementAttributes><pos x="2080" y="640"/></visualElement>
+    <visualElement><elementName>Splitter</elementName><elementAttributes><entry><string>Input Splitting</string><string>36</string></entry><entry><string>splitterSpreading</string><int>3</int></entry><entry><string>Output Splitting</string><string>32-32,22-22,21-21</string></entry><entry><string>rotation</string><rotation rotation="3"/></entry></elementAttributes><pos x="2080" y="980"/></visualElement>
+    <visualElement><elementName>Splitter</elementName><elementAttributes><entry><string>Input Splitting</string><string>36</string></entry><entry><string>splitterSpreading</string><int>3</int></entry><entry><string>Output Splitting</string><string>2-2,3-3,19-19,8-8,23-25,10-10,11-11</string></entry><entry><string>rotation</string><rotation rotation="3"/></entry></elementAttributes><pos x="2320" y="1320"/></visualElement>
+    <visualElement><elementName>Splitter</elementName><elementAttributes><entry><string>Input Splitting</string><string>36</string></entry><entry><string>splitterSpreading</string><int>1</int></entry><entry><string>Output Splitting</string><string>1-1</string></entry><entry><string>rotation</string><rotation rotation="3"/></entry></elementAttributes><pos x="380" y="1940"/></visualElement>
+    <visualElement><elementName>Text</elementName><elementAttributes><entry><string>Description</string><string>BUS DE INSTRUCCIONES</string></entry></elementAttributes><pos x="840" y="420"/></visualElement>
+    <visualElement><elementName>In</elementName><elementAttributes><entry><string>Label</string><string>TECLA</string></entry><entry><string>Bits</string><int>16</int></entry></elementAttributes><pos x="980" y="320"/></visualElement>
+    <visualElement><elementName>Out</elementName><elementAttributes><entry><string>Label</string><string>tecla leída</string></entry><entry><string>Bits</string><int>1</int></entry><entry><string>rotation</string><rotation rotation="2"/></entry></elementAttributes><pos x="1000" y="260"/></visualElement>
     <visualElement><elementName>Text</elementName><elementAttributes><entry><string>Description</string><string>RES</string></entry></elementAttributes><pos x="1810" y="1240"/></visualElement>
     <visualElement><elementName>Text</elementName><elementAttributes><entry><string>Description</string><string>VUELTAS: salta, destino, X, Y, B, M (vuelven a PROGRAMA y PILA)</string></entry></elementAttributes><pos x="560" y="1850"/></visualElement>
     <visualElement><elementName>Text</elementName><elementAttributes><entry><string>Description</string><string>PRUEBAS (programas del emulador, ciclo a ciclo)</string></entry></elementAttributes><pos x="700" y="2220"/></visualElement>
-    <visualElement><elementName>Out</elementName><elementAttributes><entry><string>Label</string><string>PC</string></entry><entry><string>Bits</string><int>16</int></entry><entry><string>intFormat</string><intFormat>dec</intFormat></entry></elementAttributes><pos x="640" y="340"/></visualElement>
-    <visualElement><elementName>In</elementName><elementAttributes><entry><string>Label</string><string>TECLA</string></entry><entry><string>Bits</string><int>16</int></entry></elementAttributes><pos x="1860" y="820"/></visualElement>
+    <visualElement><elementName>Out</elementName><elementAttributes><entry><string>Label</string><string>PC</string></entry><entry><string>Bits</string><int>16</int></entry><entry><string>intFormat</string><intFormat>dec</intFormat></entry></elementAttributes><pos x="600" y="340"/></visualElement>
     <visualElement><elementName>Out</elementName><elementAttributes><entry><string>Label</string><string>A</string></entry><entry><string>Bits</string><int>16</int></entry><entry><string>intFormat</string><intFormat>decSigned</intFormat></entry></elementAttributes><pos x="2200" y="740"/></visualElement>
     <visualElement><elementName>Out</elementName><elementAttributes><entry><string>Label</string><string>B</string></entry><entry><string>Bits</string><int>16</int></entry><entry><string>intFormat</string><intFormat>decSigned</intFormat></entry></elementAttributes><pos x="2280" y="1060"/></visualElement>
     <visualElement><elementName>Out</elementName><elementAttributes><entry><string>Label</string><string>C</string></entry><entry><string>Bits</string><int>16</int></entry><entry><string>intFormat</string><intFormat>dec</intFormat></entry></elementAttributes><pos x="2440" y="1560"/></visualElement>
@@ -42,7 +48,9 @@
     <visualElement><elementName>Tunnel</elementName><elementAttributes><entry><string>NetName</string><string>CLK</string></entry><entry><string>rotation</string><rotation rotation="2"/></entry></elementAttributes><pos x="2020" y="920"/></visualElement>
     <visualElement><elementName>Tunnel</elementName><elementAttributes><entry><string>NetName</string><string>CLK</string></entry><entry><string>rotation</string><rotation rotation="2"/></entry></elementAttributes><pos x="2020" y="1260"/></visualElement>
     <visualElement><elementName>Tunnel</elementName><elementAttributes><entry><string>NetName</string><string>CLK</string></entry><entry><string>rotation</string><rotation rotation="3"/></entry></elementAttributes><pos x="2140" y="1640"/></visualElement>
+    <visualElement><elementName>Tunnel</elementName><elementAttributes><entry><string>NetName</string><string>CLK</string></entry><entry><string>rotation</string><rotation rotation="3"/></entry></elementAttributes><pos x="1340" y="500"/></visualElement>
     <visualElement><elementName>Tunnel</elementName><elementAttributes><entry><string>NetName</string><string>reset</string></entry><entry><string>rotation</string><rotation rotation="3"/></entry></elementAttributes><pos x="480" y="500"/></visualElement>
+    <visualElement><elementName>Tunnel</elementName><elementAttributes><entry><string>NetName</string><string>reset</string></entry><entry><string>rotation</string><rotation rotation="3"/></entry></elementAttributes><pos x="1260" y="500"/></visualElement>
     <visualElement><elementName>Testcase</elementName><elementAttributes><entry><string>Label</string><string>programa de prueba</string></entry><entry><string>Testdata</string><testData><dataString>Clk reset A B C PC
 C 0 0x0007 0x0000 0x0000 0x0001
 C 0 0x0007 0x0007 0x0000 0x0002
@@ -151,6 +159,7 @@ C 0 0x000C 0x0005 0x0020 0x002B
 C 0 0x002F 0x0005 0x0020 0x002C
 C 0 0x002F 0x0005 0x002F 0x002D
 C 0 0x002F 0x0005 0x002F 0x002F
+C 0 0x002F 0x0005 0x002F 0x0030
 C 0 0x002E 0x0005 0x002F 0x0030
 C 0 0x002E 0x0005 0x002E 0x0031
 C 0 0x002E 0x0005 0x002E 0x002E
@@ -159,6 +168,20 @@ C 0 0x002E 0x0005 0x002E 0x002E
 C 0 0x002E 0x0005 0x002E 0x002E
 C 0 0x002E 0x0005 0x002E 0x002E
 </dataString></testData></entry></elementAttributes><pos x="1040" y="2300"/></visualElement>
+    <visualElement><elementName>Testcase</elementName><elementAttributes><entry><string>Label</string><string>tecla por el bus</string></entry><entry><string>Testdata</string><testData><dataString>Clk reset A B C PC TECLA
+program(0x8007,0x0310,0x0700,0x1310,0x8003,0x0320,0x0100)
+C 0 0x0007 0x0000 0x0000 0x0001 0x9234
+C 0 0x0007 0x0007 0x0000 0x0002 0x9234
+C 0 0x0007 0x0007 0x0000 0x0003 0x9234
+C 0 0x9234 0x0007 0x0000 0x0003 0x9234
+C 0 0x9234 0x923B 0x0000 0x0004 0x9234
+C 0 0x0003 0x923B 0x0000 0x0005 0x9234
+C 0 0x0003 0x923B 0x0003 0x0006 0x9234
+C 0 0x0003 0x923B 0x0003 0x0006 0x9234
+C 0 0x0003 0x923B 0x0003 0x0006 0x9234
+C 0 0x0003 0x923B 0x0003 0x0006 0x9234
+C 0 0x0003 0x923B 0x0003 0x0006 0x9234
+</dataString></testData></entry></elementAttributes><pos x="1380" y="2300"/></visualElement>
     <visualElement><elementName>Testcase</elementName><elementAttributes><entry><string>Label</string><string>Multiplicacion con negativos</string></entry><entry><string>Testdata</string><testData><dataString>Clk reset A B C PC
 program(0x8008,0x0B10,0x8010,0x0540,0x8004,0x0B10,0x8011,0x0540,0x8010,0x4310,0x8012,0x0040,0x0600,0x8012,0x5340,0x8011,0x5143,0x8017,0x0600,0x8012,0x5740,0x8011,0x4F45,0x0100)
 C 0 0x0008 0x0000 0x0000 0x0001
@@ -204,7 +227,7 @@ C 0 0x0011 0xFFF8 0x0013 0x0017
 C 0 0x0011 0xFFF8 0x0013 0x0017
 C 0 0x0011 0xFFF8 0x0013 0x0017
 C 0 0x0011 0xFFF8 0x0013 0x0017
-</dataString></testData></entry></elementAttributes><pos x="1380" y="2300"/></visualElement>
+</dataString></testData></entry></elementAttributes><pos x="1720" y="2300"/></visualElement>
     <visualElement><elementName>Testcase</elementName><elementAttributes><entry><string>Label</string><string>Rellena M en orden</string></entry><entry><string>Testdata</string><testData><dataString>Clk reset A B C PC
 program(0x80C8,0x0310,0x8000,0x0540,0x8001,0x0310,0x0600,0x0508,0x0540,0x1010,0x8000,0x5B06,0x0100)
 C 0 0x00C8 0x0000 0x0000 0x0001
@@ -1218,7 +1241,7 @@ C 0 0x0000 0x00C9 0x0007 0x000C
 C 0 0x0000 0x00C9 0x0007 0x000C
 C 0 0x0000 0x00C9 0x0007 0x000C
 C 0 0x0000 0x00C9 0x0007 0x000C
-</dataString></testData></entry></elementAttributes><pos x="1720" y="2300"/></visualElement>
+</dataString></testData></entry></elementAttributes><pos x="700" y="2420"/></visualElement>
     <visualElement><elementName>Testcase</elementName><elementAttributes><entry><string>Label</string><string>comparador de dos numeros</string></entry><entry><string>Testdata</string><testData><dataString>Clk reset A B C PC
 program(0x8007,0x0310,0x8010,0x0540,0x8008,0x0310,0x8011,0x0540,0x8012,0x0540,0x8011,0x0320,0x8010,0x5706,0x4310,0x8012,0x0540,0x0100)
 C 0 0x0007 0x0000 0x0000 0x0001
@@ -1239,7 +1262,7 @@ C 0 0x0010 0x0008 0x0011 0x0011
 C 0 0x0010 0x0008 0x0011 0x0011
 C 0 0x0010 0x0008 0x0011 0x0011
 C 0 0x0010 0x0008 0x0011 0x0011
-</dataString></testData></entry></elementAttributes><pos x="700" y="2420"/></visualElement>
+</dataString></testData></entry></elementAttributes><pos x="1040" y="2420"/></visualElement>
     <visualElement><elementName>Testcase</elementName><elementAttributes><entry><string>Label</string><string>demo</string></entry><entry><string>Testdata</string><testData><dataString>Clk reset A B C PC
 program(0x8005,0x0310,0x8010,0x0540,0x8006,0x0320,0x8010,0x5141,0x0100)
 C 0 0x0005 0x0000 0x0000 0x0001
@@ -1262,7 +1285,7 @@ C 0 0x0010 0x0005 0x0006 0x0008
 C 0 0x0010 0x0005 0x0006 0x0008
 C 0 0x0010 0x0005 0x0006 0x0008
 C 0 0x0010 0x0005 0x0006 0x0008
-</dataString></testData></entry></elementAttributes><pos x="1040" y="2420"/></visualElement>
+</dataString></testData></entry></elementAttributes><pos x="1380" y="2420"/></visualElement>
     <visualElement><elementName>Testcase</elementName><elementAttributes><entry><string>Label</string><string>fibonacci</string></entry><entry><string>Testdata</string><testData><dataString>Clk reset A B C PC
 program(0x0040,0x0110,0x0600,0x0F08,0x0540,0x1108,0x4310,0x0F08,0x5311,0x0100)
 C 0 0x0000 0x0000 0x0000 0x0001
@@ -1410,7 +1433,7 @@ C 0 0x0017 0xB520 0x0003 0x0009
 C 0 0x0017 0xB520 0x0003 0x0009
 C 0 0x0017 0xB520 0x0003 0x0009
 C 0 0x0017 0xB520 0x0003 0x0009
-</dataString></testData></entry></elementAttributes><pos x="1380" y="2420"/></visualElement>
+</dataString></testData></entry></elementAttributes><pos x="1720" y="2420"/></visualElement>
     <visualElement><elementName>Testcase</elementName><elementAttributes><entry><string>Label</string><string>numero e</string></entry><entry><string>Testdata</string><testData><dataString>Clk reset A B C PC
 program(0x8082,0x0310,0x0600,0x0180,0x1210,0x1201,0x83E8,0x0310,0x8010,0x0540,0x8002,0x0310,0x83E8,0x0540,0x8010,0x4F40,0x80C8,0x0310,0x8011,0x0540,0x8012,0x0040,0x8082,0x0310,0x8012,0x7540,0x7540,0x7540,0x7540,0x7540,0x0080,0x0600,0x3080,0x5743,0x5340,0x3280,0x7340,0x7780,0x7740,0x8018,0x0320,0x1210,0x1201,0x8012,0x4310,0x8010,0x4308,0x0540,0x8010,0x4F40,0x8014,0x0320,0x8011,0x5141,0x0100)
 C 0 0x0082 0x0000 0x0000 0x0001
@@ -6413,7 +6436,7 @@ C 0 0x0012 0x001F 0x0020 0x0024
 C 0 0x0012 0x001F 0x0020 0x0025
 C 0 0x0012 0x001F 0x0020 0x0026
 C 0 0x0012 0x001F 0x0020 0x0027
-</dataString></testData></entry></elementAttributes><pos x="1720" y="2420"/></visualElement>
+</dataString></testData></entry></elementAttributes><pos x="700" y="2540"/></visualElement>
   </visualElements>
   <wires>
     <wire><p1 x="100" y="60"/><p2 x="100" y="1900"/></wire>
@@ -6446,7 +6469,7 @@ C 0 0x0012 0x001F 0x0020 0x0027
     <wire><p1 x="260" y="2080"/><p2 x="300" y="2080"/></wire>
     <wire><p1 x="280" y="2100"/><p2 x="280" y="2200"/></wire>
     <wire><p1 x="280" y="2100"/><p2 x="300" y="2100"/></wire>
-    <wire><p1 x="340" y="200"/><p2 x="340" y="240"/></wire>
+    <wire><p1 x="360" y="200"/><p2 x="360" y="240"/></wire>
     <wire><p1 x="360" y="660"/><p2 x="360" y="880"/></wire>
     <wire><p1 x="360" y="660"/><p2 x="780" y="660"/></wire>
     <wire><p1 x="360" y="880"/><p2 x="420" y="880"/></wire>
@@ -6459,33 +6482,41 @@ C 0 0x0012 0x001F 0x0020 0x0027
     <wire><p1 x="380" y="1900"/><p2 x="380" y="1940"/></wire>
     <wire><p1 x="380" y="1960"/><p2 x="380" y="2000"/></wire>
     <wire><p1 x="400" y="200"/><p2 x="400" y="240"/></wire>
-    <wire><p1 x="460" y="200"/><p2 x="460" y="240"/></wire>
+    <wire><p1 x="440" y="200"/><p2 x="440" y="240"/></wire>
     <wire><p1 x="460" y="2060"/><p2 x="520" y="2060"/></wire>
+    <wire><p1 x="480" y="200"/><p2 x="480" y="240"/></wire>
     <wire><p1 x="480" y="480"/><p2 x="480" y="500"/></wire>
     <wire><p1 x="480" y="740"/><p2 x="480" y="780"/></wire>
     <wire><p1 x="520" y="60"/><p2 x="520" y="180"/></wire>
-    <wire><p1 x="520" y="60"/><p2 x="820" y="60"/></wire>
+    <wire><p1 x="520" y="60"/><p2 x="700" y="60"/></wire>
     <wire><p1 x="520" y="200"/><p2 x="520" y="240"/></wire>
     <wire><p1 x="560" y="740"/><p2 x="560" y="780"/></wire>
     <wire><p1 x="560" y="940"/><p2 x="560" y="960"/></wire>
     <wire><p1 x="580" y="300"/><p2 x="740" y="300"/></wire>
-    <wire><p1 x="580" y="340"/><p2 x="640" y="340"/></wire>
-    <wire><p1 x="580" y="380"/><p2 x="1200" y="380"/></wire>
+    <wire><p1 x="580" y="340"/><p2 x="600" y="340"/></wire>
+    <wire><p1 x="580" y="380"/><p2 x="620" y="380"/></wire>
     <wire><p1 x="580" y="420"/><p2 x="780" y="420"/></wire>
+    <wire><p1 x="620" y="380"/><p2 x="620" y="400"/></wire>
+    <wire><p1 x="620" y="400"/><p2 x="680" y="400"/></wire>
     <wire><p1 x="640" y="680"/><p2 x="640" y="720"/></wire>
     <wire><p1 x="640" y="680"/><p2 x="820" y="680"/></wire>
     <wire><p1 x="640" y="740"/><p2 x="640" y="780"/></wire>
-    <wire><p1 x="700" y="820"/><p2 x="760" y="820"/></wire>
-    <wire><p1 x="700" y="860"/><p2 x="720" y="860"/></wire>
-    <wire><p1 x="720" y="860"/><p2 x="720" y="1700"/></wire>
+    <wire><p1 x="700" y="60"/><p2 x="700" y="320"/></wire>
+    <wire><p1 x="700" y="60"/><p2 x="820" y="60"/></wire>
+    <wire><p1 x="700" y="340"/><p2 x="700" y="380"/></wire>
+    <wire><p1 x="700" y="800"/><p2 x="760" y="800"/></wire>
+    <wire><p1 x="700" y="840"/><p2 x="740" y="840"/></wire>
+    <wire><p1 x="700" y="880"/><p2 x="720" y="880"/></wire>
+    <wire><p1 x="720" y="400"/><p2 x="760" y="400"/></wire>
+    <wire><p1 x="720" y="880"/><p2 x="720" y="1700"/></wire>
     <wire><p1 x="740" y="300"/><p2 x="740" y="640"/></wire>
-    <wire><p1 x="760" y="700"/><p2 x="760" y="820"/></wire>
-    <wire><p1 x="760" y="700"/><p2 x="1860" y="700"/></wire>
-    <wire><p1 x="760" y="820"/><p2 x="760" y="1580"/></wire>
-    <wire><p1 x="760" y="1580"/><p2 x="1900" y="1580"/></wire>
+    <wire><p1 x="740" y="840"/><p2 x="740" y="1580"/></wire>
+    <wire><p1 x="740" y="1580"/><p2 x="1900" y="1580"/></wire>
+    <wire><p1 x="760" y="400"/><p2 x="760" y="800"/></wire>
+    <wire><p1 x="760" y="400"/><p2 x="1080" y="400"/></wire>
     <wire><p1 x="780" y="420"/><p2 x="780" y="660"/></wire>
     <wire><p1 x="820" y="60"/><p2 x="820" y="680"/></wire>
-    <wire><p1 x="820" y="60"/><p2 x="1160" y="60"/></wire>
+    <wire><p1 x="820" y="60"/><p2 x="1040" y="60"/></wire>
     <wire><p1 x="860" y="860"/><p2 x="860" y="1820"/></wire>
     <wire><p1 x="860" y="860"/><p2 x="900" y="860"/></wire>
     <wire><p1 x="860" y="1820"/><p2 x="2660" y="1820"/></wire>
@@ -6493,9 +6524,17 @@ C 0 0x0012 0x001F 0x0020 0x0027
     <wire><p1 x="880" y="940"/><p2 x="900" y="940"/></wire>
     <wire><p1 x="880" y="1760"/><p2 x="2600" y="1760"/></wire>
     <wire><p1 x="960" y="740"/><p2 x="960" y="780"/></wire>
+    <wire><p1 x="980" y="320"/><p2 x="1020" y="320"/></wire>
+    <wire><p1 x="1000" y="260"/><p2 x="1040" y="260"/></wire>
     <wire><p1 x="1000" y="740"/><p2 x="1000" y="780"/></wire>
+    <wire><p1 x="1040" y="60"/><p2 x="1040" y="240"/></wire>
+    <wire><p1 x="1040" y="60"/><p2 x="1160" y="60"/></wire>
+    <wire><p1 x="1040" y="260"/><p2 x="1040" y="300"/></wire>
     <wire><p1 x="1040" y="740"/><p2 x="1040" y="780"/></wire>
+    <wire><p1 x="1060" y="320"/><p2 x="1080" y="320"/></wire>
     <wire><p1 x="1060" y="1020"/><p2 x="1060" y="1040"/></wire>
+    <wire><p1 x="1080" y="320"/><p2 x="1080" y="400"/></wire>
+    <wire><p1 x="1080" y="400"/><p2 x="1200" y="400"/></wire>
     <wire><p1 x="1080" y="740"/><p2 x="1080" y="780"/></wire>
     <wire><p1 x="1120" y="740"/><p2 x="1120" y="780"/></wire>
     <wire><p1 x="1160" y="60"/><p2 x="1160" y="720"/></wire>
@@ -6504,32 +6543,29 @@ C 0 0x0012 0x001F 0x0020 0x0027
     <wire><p1 x="1220" y="840"/><p2 x="1800" y="840"/></wire>
     <wire><p1 x="1220" y="900"/><p2 x="1780" y="900"/></wire>
     <wire><p1 x="1220" y="960"/><p2 x="1760" y="960"/></wire>
+    <wire><p1 x="1260" y="480"/><p2 x="1260" y="500"/></wire>
+    <wire><p1 x="1340" y="480"/><p2 x="1340" y="500"/></wire>
     <wire><p1 x="1400" y="340"/><p2 x="1480" y="340"/></wire>
-    <wire><p1 x="1400" y="380"/><p2 x="1440" y="380"/></wire>
-    <wire><p1 x="1400" y="420"/><p2 x="1460" y="420"/></wire>
-    <wire><p1 x="1440" y="380"/><p2 x="1440" y="400"/></wire>
-    <wire><p1 x="1440" y="400"/><p2 x="1480" y="400"/></wire>
-    <wire><p1 x="1460" y="420"/><p2 x="1460" y="460"/></wire>
-    <wire><p1 x="1460" y="460"/><p2 x="1480" y="460"/></wire>
+    <wire><p1 x="1400" y="360"/><p2 x="1480" y="360"/></wire>
+    <wire><p1 x="1400" y="380"/><p2 x="1480" y="380"/></wire>
+    <wire><p1 x="1400" y="400"/><p2 x="1480" y="400"/></wire>
+    <wire><p1 x="1400" y="420"/><p2 x="1480" y="420"/></wire>
+    <wire><p1 x="1400" y="440"/><p2 x="1480" y="440"/></wire>
     <wire><p1 x="1680" y="360"/><p2 x="1700" y="360"/></wire>
     <wire><p1 x="1680" y="440"/><p2 x="1740" y="440"/></wire>
     <wire><p1 x="1700" y="60"/><p2 x="1700" y="360"/></wire>
     <wire><p1 x="1700" y="60"/><p2 x="2080" y="60"/></wire>
-    <wire><p1 x="1740" y="440"/><p2 x="1740" y="780"/></wire>
-    <wire><p1 x="1740" y="780"/><p2 x="1900" y="780"/></wire>
+    <wire><p1 x="1740" y="440"/><p2 x="1740" y="760"/></wire>
+    <wire><p1 x="1740" y="760"/><p2 x="1900" y="760"/></wire>
     <wire><p1 x="1760" y="960"/><p2 x="1760" y="1420"/></wire>
     <wire><p1 x="1760" y="1420"/><p2 x="1900" y="1420"/></wire>
     <wire><p1 x="1780" y="900"/><p2 x="1780" y="1500"/></wire>
     <wire><p1 x="1780" y="1500"/><p2 x="1900" y="1500"/></wire>
-    <wire><p1 x="1800" y="840"/><p2 x="1800" y="860"/></wire>
-    <wire><p1 x="1800" y="860"/><p2 x="1800" y="1140"/></wire>
-    <wire><p1 x="1800" y="860"/><p2 x="1900" y="860"/></wire>
+    <wire><p1 x="1800" y="840"/><p2 x="1800" y="1140"/></wire>
+    <wire><p1 x="1800" y="840"/><p2 x="1900" y="840"/></wire>
     <wire><p1 x="1800" y="1140"/><p2 x="1800" y="1460"/></wire>
     <wire><p1 x="1800" y="1140"/><p2 x="1900" y="1140"/></wire>
     <wire><p1 x="1800" y="1460"/><p2 x="1900" y="1460"/></wire>
-    <wire><p1 x="1860" y="700"/><p2 x="1860" y="740"/></wire>
-    <wire><p1 x="1860" y="740"/><p2 x="1900" y="740"/></wire>
-    <wire><p1 x="1860" y="820"/><p2 x="1900" y="820"/></wire>
     <wire><p1 x="1960" y="660"/><p2 x="1960" y="700"/></wire>
     <wire><p1 x="1960" y="1000"/><p2 x="1960" y="1040"/></wire>
     <wire><p1 x="1960" y="1340"/><p2 x="1960" y="1380"/></wire>
