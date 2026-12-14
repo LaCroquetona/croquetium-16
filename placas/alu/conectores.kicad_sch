@@ -8,6 +8,236 @@
     (company "Javier Meneses Perez")
     (rev "1"))
   (lib_symbols
+    (symbol "Device:R"
+      (pin_numbers hide)
+      (pin_names (offset 0))
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "R"
+        (at 2.032 0 90)
+        (effects
+          (font (size 1.27 1.27))))
+      (property "Value" "R"
+        (at 0 0 90)
+        (effects
+          (font (size 1.27 1.27))))
+      (property "Footprint" ""
+        (at 0 0 0)
+        (effects
+          (font (size 1.27 1.27))
+          hide))
+      (property "Datasheet" "~"
+        (at 0 0 0)
+        (effects
+          (font (size 1.27 1.27))
+          hide))
+      (symbol "R_0_1"
+        (rectangle
+          (start -1.016 -2.54)
+          (end 1.016 2.54)
+          (stroke (width 0.254) (type default))
+          (fill (type none))))
+      (symbol "R_1_1"
+        (pin passive line
+          (at 0 3.81 270)
+          (length 1.27)
+          (name "~"
+            (effects
+              (font (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font (size 1.27 1.27)))))
+        (pin passive line
+          (at 0 -3.81 90)
+          (length 1.27)
+          (name "~"
+            (effects
+              (font (size 1.27 1.27))))
+          (number "2"
+            (effects
+              (font (size 1.27 1.27)))))))
+    (symbol "Device:D"
+      (pin_numbers hide)
+      (pin_names (offset 0))
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "D"
+        (at 2.032 0 90)
+        (effects
+          (font (size 1.27 1.27))))
+      (property "Value" "D"
+        (at 0 0 90)
+        (effects
+          (font (size 1.27 1.27))))
+      (property "Footprint" ""
+        (at 0 0 0)
+        (effects
+          (font (size 1.27 1.27))
+          hide))
+      (property "Datasheet" "~"
+        (at 0 0 0)
+        (effects
+          (font (size 1.27 1.27))
+          hide))
+      (symbol "D_0_1"
+        (polyline
+          (pts (xy -1.27 1.27) (xy -1.27 -1.27))
+          (stroke (width 0.254) (type default))
+          (fill (type none)))
+        (polyline
+          (pts (xy 1.27 1.27) (xy 1.27 -1.27) (xy -1.27 0) (xy 1.27 1.27))
+          (stroke (width 0.254) (type default))
+          (fill (type none))))
+      (symbol "D_1_1"
+        (pin passive line
+          (at -3.81 0 0)
+          (length 2.54)
+          (name "~"
+            (effects
+              (font (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font (size 1.27 1.27)))))
+        (pin passive line
+          (at 3.81 0 180)
+          (length 2.54)
+          (name "~"
+            (effects
+              (font (size 1.27 1.27))))
+          (number "2"
+            (effects
+              (font (size 1.27 1.27)))))))
+    (symbol "Device:LED"
+      (pin_numbers hide)
+      (pin_names (offset 1.016) hide)
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "D"
+        (at 0 2.54 0)
+        (effects
+          (font (size 1.27 1.27))))
+      (property "Value" "LED"
+        (at 0 -2.54 0)
+        (effects
+          (font (size 1.27 1.27))))
+      (property "Footprint" ""
+        (at 0 0 0)
+        (effects
+          (font (size 1.27 1.27))
+          hide))
+      (property "Datasheet" "~"
+        (at 0 0 0)
+        (effects
+          (font (size 1.27 1.27))
+          hide))
+      (property "ki_keywords" "LED diode"
+        (at 0 0 0)
+        (effects
+          (font (size 1.27 1.27))
+          hide))
+      (property "ki_description" "Light emitting diode"
+        (at 0 0 0)
+        (effects
+          (font (size 1.27 1.27))
+          hide))
+      (property "ki_fp_filters" "LED* LED_SMD:* LED_THT:*"
+        (at 0 0 0)
+        (effects
+          (font (size 1.27 1.27))
+          hide))
+      (symbol "LED_0_1"
+        (polyline
+          (pts (xy -1.27 -1.27) (xy -1.27 1.27))
+          (stroke (width 0.254) (type default))
+          (fill (type none)))
+        (polyline
+          (pts (xy -1.27 0) (xy 1.27 0))
+          (stroke (width 0) (type default))
+          (fill (type none)))
+        (polyline
+          (pts
+            (xy 1.27 -1.27)
+            (xy 1.27 1.27)
+            (xy -1.27 0)
+            (xy 1.27 -1.27))
+          (stroke (width 0.254) (type default))
+          (fill (type none)))
+        (polyline
+          (pts
+            (xy -3.048 -0.762)
+            (xy -4.572 -2.286)
+            (xy -3.81 -2.286)
+            (xy -4.572 -2.286)
+            (xy -4.572 -1.524))
+          (stroke (width 0) (type default))
+          (fill (type none)))
+        (polyline
+          (pts
+            (xy -1.778 -0.762)
+            (xy -3.302 -2.286)
+            (xy -2.54 -2.286)
+            (xy -3.302 -2.286)
+            (xy -3.302 -1.524))
+          (stroke (width 0) (type default))
+          (fill (type none))))
+      (symbol "LED_1_1"
+        (pin passive line
+          (at -3.81 0 0)
+          (length 2.54)
+          (name "K"
+            (effects
+              (font (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font (size 1.27 1.27)))))
+        (pin passive line
+          (at 3.81 0 180)
+          (length 2.54)
+          (name "A"
+            (effects
+              (font (size 1.27 1.27))))
+          (number "2"
+            (effects
+              (font (size 1.27 1.27)))))))
+    (symbol "Connector:TestPoint"
+      (pin_numbers hide)
+      (pin_names (offset 0.762) hide)
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "TP"
+        (at 0 6.858 0)
+        (effects
+          (font (size 1.27 1.27))))
+      (property "Value" "TestPoint"
+        (at 0 5.08 0)
+        (effects
+          (font (size 1.27 1.27))))
+      (property "Footprint" ""
+        (at 5.08 0 0)
+        (effects
+          (font (size 1.27 1.27))
+          hide))
+      (property "Datasheet" "~"
+        (at 5.08 0 0)
+        (effects
+          (font (size 1.27 1.27))
+          hide))
+      (symbol "TestPoint_0_1"
+        (circle
+          (center 0 3.302)
+          (radius 0.762)
+          (stroke (width 0) (type default))
+          (fill (type none))))
+      (symbol "TestPoint_1_1"
+        (pin passive line
+          (at 0 0 90)
+          (length 2.54)
+          (name "1"
+            (effects
+              (font (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font (size 1.27 1.27)))))))
     (symbol "Connector_Generic:Conn_02x08_Odd_Even"
       (pin_names (offset 1.016) hide)
       (in_bom yes)
@@ -1427,32 +1657,21 @@
       (effects
         (font (size 1.27 1.27))
         hide)))
+  (global_label "nRST"
+    (shape passive)
+    (at 78.26 48.26 0)
+    (fields_autoplaced)
+    (effects
+      (font (size 1.27 1.27))
+      (justify left))
+    (uuid "1037839f-1074-43a8-bd73-2d1e67b96f55")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 78.26 48.26 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide)))
   (symbol
     (lib_id "power:GND")
-    (at 78.26 48.26 0)
-    (unit 1)
-    (in_bom yes)
-    (on_board yes)
-    (dnp no)
-    (uuid "bd3cd9dd-e5a1-433f-925f-01e129a9a51b")
-    (property "Reference" "#PWR002"
-      (at 78.26 46.26 0)
-      (effects
-        (font (size 1.27 1.27))
-        hide))
-    (property "Value" "GND"
-      (at 78.26 50.26 0)
-      (effects
-        (font (size 1.27 1.27))
-        hide))
-    (pin "1" (uuid "ae2f3895-f275-4ae3-9026-f07ae8a5eea4"))
-    (instances
-      (project "alu"
-        (path "/d701cd11-5b1a-4038-b153-85f70086a311/a15089ac-1986-4a09-be14-c991551f50f9"
-          (reference "#PWR002")
-          (unit 1)))))
-  (symbol
-    (lib_id "power:VCC")
     (at 65.56 50.8 0)
     (unit 1)
     (in_bom yes)
@@ -1464,7 +1683,7 @@
       (effects
         (font (size 1.27 1.27))
         hide))
-    (property "Value" "VCC"
+    (property "Value" "GND"
       (at 65.56 52.8 0)
       (effects
         (font (size 1.27 1.27))
@@ -1476,7 +1695,7 @@
           (reference "#PWR003")
           (unit 1)))))
   (symbol
-    (lib_id "power:GND")
+    (lib_id "power:VCC")
     (at 78.26 50.8 0)
     (unit 1)
     (in_bom yes)
@@ -1488,7 +1707,7 @@
       (effects
         (font (size 1.27 1.27))
         hide))
-    (property "Value" "GND"
+    (property "Value" "VCC"
       (at 78.26 52.8 0)
       (effects
         (font (size 1.27 1.27))
@@ -5027,4 +5246,1169 @@
       (project "alu"
         (path "/d701cd11-5b1a-4038-b153-85f70086a311/a15089ac-1986-4a09-be14-c991551f50f9"
           (reference "#PWR064")
-          (unit 1))))))
+          (unit 1)))))
+  (symbol
+    (lib_id "Device:C")
+    (at 342.42 268.92 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "694986f9-77d8-4fc0-b445-4675e60c0e0d")
+    (property "Reference" "C52"
+      (at 342.42 266.92 0)
+      (effects
+        (font (size 1.27 1.27))))
+    (property "Value" "100n"
+      (at 342.42 270.92 0)
+      (effects
+        (font (size 1.27 1.27))))
+    (property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+      (at 342.42 268.92 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Datasheet" "~"
+      (at 342.42 268.92 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "LCSC" "C14663"
+      (at 342.42 268.92 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Fabricante" "Samsung CL10B104KB8NNNC"
+      (at 342.42 268.92 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (pin "1" (uuid "340bcee1-6b59-4ae9-809c-5933f440ad38"))
+    (pin "2" (uuid "b3ad34e7-4c21-41d1-af56-18ad1ae474ff"))
+    (instances
+      (project "alu"
+        (path "/d701cd11-5b1a-4038-b153-85f70086a311/a15089ac-1986-4a09-be14-c991551f50f9"
+          (reference "C52")
+          (unit 1)))))
+  (symbol
+    (lib_id "power:VCC")
+    (at 342.42 265.11 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "e48e928b-9eb7-4313-b818-c096d353165c")
+    (property "Reference" "#PWR407"
+      (at 342.42 263.11 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Value" "VCC"
+      (at 342.42 267.11 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (pin "1" (uuid "14303f0a-7561-45f6-a638-c2ef902977bb"))
+    (instances
+      (project "alu"
+        (path "/d701cd11-5b1a-4038-b153-85f70086a311/a15089ac-1986-4a09-be14-c991551f50f9"
+          (reference "#PWR407")
+          (unit 1)))))
+  (symbol
+    (lib_id "power:GND")
+    (at 342.42 272.73 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "3ea291b7-76aa-40ee-a8e1-b88f8cc3734c")
+    (property "Reference" "#PWR408"
+      (at 342.42 270.73 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Value" "GND"
+      (at 342.42 274.73 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (pin "1" (uuid "14e289da-1137-4a89-8736-837995aaed82"))
+    (instances
+      (project "alu"
+        (path "/d701cd11-5b1a-4038-b153-85f70086a311/a15089ac-1986-4a09-be14-c991551f50f9"
+          (reference "#PWR408")
+          (unit 1)))))
+  (symbol
+    (lib_id "Device:C")
+    (at 355.12 268.92 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "cedda920-4405-4497-bba1-7daf4939e737")
+    (property "Reference" "C53"
+      (at 355.12 266.92 0)
+      (effects
+        (font (size 1.27 1.27))))
+    (property "Value" "1u"
+      (at 355.12 270.92 0)
+      (effects
+        (font (size 1.27 1.27))))
+    (property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+      (at 355.12 268.92 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Datasheet" "~"
+      (at 355.12 268.92 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "LCSC" "C15849"
+      (at 355.12 268.92 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Fabricante" "Samsung CL10A105KB8NNNC"
+      (at 355.12 268.92 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (pin "1" (uuid "052dd013-166b-449a-b645-efb89187b44d"))
+    (pin "2" (uuid "86c798b5-05bc-4843-b012-54462f5b9346"))
+    (instances
+      (project "alu"
+        (path "/d701cd11-5b1a-4038-b153-85f70086a311/a15089ac-1986-4a09-be14-c991551f50f9"
+          (reference "C53")
+          (unit 1)))))
+  (symbol
+    (lib_id "power:VCC")
+    (at 355.12 265.11 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "d1686e90-1640-4fb4-9bdf-f92332daeae3")
+    (property "Reference" "#PWR409"
+      (at 355.12 263.11 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Value" "VCC"
+      (at 355.12 267.11 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (pin "1" (uuid "20ff7cef-4bb1-4bf9-802d-c4683495daca"))
+    (instances
+      (project "alu"
+        (path "/d701cd11-5b1a-4038-b153-85f70086a311/a15089ac-1986-4a09-be14-c991551f50f9"
+          (reference "#PWR409")
+          (unit 1)))))
+  (symbol
+    (lib_id "power:GND")
+    (at 355.12 272.73 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "130d4035-0f73-4d8e-8abd-19d982e7aaf6")
+    (property "Reference" "#PWR410"
+      (at 355.12 270.73 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Value" "GND"
+      (at 355.12 274.73 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (pin "1" (uuid "b370d32b-3d47-41bb-b449-000624da362a"))
+    (instances
+      (project "alu"
+        (path "/d701cd11-5b1a-4038-b153-85f70086a311/a15089ac-1986-4a09-be14-c991551f50f9"
+          (reference "#PWR410")
+          (unit 1)))))
+  (symbol
+    (lib_id "Device:C")
+    (at 380.52 243.52 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "5af92178-5dc6-4360-9a33-3b5c6a82d39c")
+    (property "Reference" "C54"
+      (at 380.52 241.52 0)
+      (effects
+        (font (size 1.27 1.27))))
+    (property "Value" "10u"
+      (at 380.52 245.52 0)
+      (effects
+        (font (size 1.27 1.27))))
+    (property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+      (at 380.52 243.52 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Datasheet" "~"
+      (at 380.52 243.52 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "LCSC" "C15850"
+      (at 380.52 243.52 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Fabricante" "Samsung CL21A106KAYNNNE"
+      (at 380.52 243.52 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (pin "1" (uuid "2c80ca7d-a565-4ed3-8a1d-2a937fcac5bc"))
+    (pin "2" (uuid "1b93c798-91fa-4c84-b199-147abc840786"))
+    (instances
+      (project "alu"
+        (path "/d701cd11-5b1a-4038-b153-85f70086a311/a15089ac-1986-4a09-be14-c991551f50f9"
+          (reference "C54")
+          (unit 1)))))
+  (symbol
+    (lib_id "power:VCC")
+    (at 380.52 239.71 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "f176b8e1-4d9a-4c3c-80a1-22321f9613a4")
+    (property "Reference" "#PWR425"
+      (at 380.52 237.71 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Value" "VCC"
+      (at 380.52 241.71 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (pin "1" (uuid "7356668e-6cc4-450d-9f70-0c8510ccc410"))
+    (instances
+      (project "alu"
+        (path "/d701cd11-5b1a-4038-b153-85f70086a311/a15089ac-1986-4a09-be14-c991551f50f9"
+          (reference "#PWR425")
+          (unit 1)))))
+  (symbol
+    (lib_id "power:GND")
+    (at 380.52 247.33 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "7aa35e9a-4d39-4a76-b543-eb6ed3203577")
+    (property "Reference" "#PWR426"
+      (at 380.52 245.33 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Value" "GND"
+      (at 380.52 249.33 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (pin "1" (uuid "0e3379f7-0e90-453d-81be-224229c464af"))
+    (instances
+      (project "alu"
+        (path "/d701cd11-5b1a-4038-b153-85f70086a311/a15089ac-1986-4a09-be14-c991551f50f9"
+          (reference "#PWR426")
+          (unit 1)))))  (symbol
+    (lib_id "Device:R")
+    (at 345.44 213.36 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "1737cc33-7ec3-4f7d-8b1c-9ddc70218275")
+    (property "Reference" "R1"
+      (at 347.94 211.86 0)
+      (effects
+        (font (size 1.27 1.27))))
+    (property "Value" "10k"
+      (at 347.94 214.86 0)
+      (effects
+        (font (size 1.27 1.27))))
+    (property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+      (at 345.44 213.36 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Datasheet" "~"
+      (at 345.44 213.36 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "LCSC" "C25804"
+      (at 345.44 213.36 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (pin "1" (uuid "6f6490ba-f4ee-41c8-9ddd-7a37c2d58969"))
+    (pin "2" (uuid "65231ea3-734c-48cd-91b1-daa7ad2f6d1e"))
+    (instances
+      (project "alu"
+        (path "/d701cd11-5b1a-4038-b153-85f70086a311/a15089ac-1986-4a09-be14-c991551f50f9"
+          (reference "R1")
+          (unit 1)))))
+  (symbol
+    (lib_id "power:VCC")
+    (at 345.44 209.55 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "4af93623-5968-4281-afce-7ca8686d851d")
+    (property "Reference" "#PWR427"
+      (at 345.44 207.55 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Value" "VCC"
+      (at 345.44 211.55 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (pin "1" (uuid "5a4e2139-91d6-4212-b819-376b66c65b23"))
+    (instances
+      (project "alu"
+        (path "/d701cd11-5b1a-4038-b153-85f70086a311/a15089ac-1986-4a09-be14-c991551f50f9"
+          (reference "#PWR427")
+          (unit 1)))))
+  (global_label "nRST"
+    (shape passive)
+    (at 345.44 217.17 0)
+    (fields_autoplaced)
+    (effects
+      (font (size 1.27 1.27))
+      (justify left))
+    (uuid "0a8836f1-8912-4e78-8da7-9a6306c4ff47")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 345.44 217.17 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide)))
+  (symbol
+    (lib_id "Device:C")
+    (at 360.68 213.36 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "905665f7-e1b1-45f9-8458-e3139b89e581")
+    (property "Reference" "C55"
+      (at 363.18 211.86 0)
+      (effects
+        (font (size 1.27 1.27))))
+    (property "Value" "1u"
+      (at 363.18 214.86 0)
+      (effects
+        (font (size 1.27 1.27))))
+    (property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+      (at 360.68 213.36 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Datasheet" "~"
+      (at 360.68 213.36 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "LCSC" "C15849"
+      (at 360.68 213.36 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (pin "1" (uuid "0c86b678-3e52-4696-bb14-54a14b4fcfb3"))
+    (pin "2" (uuid "3ec91562-623d-4af9-9b1e-46476dbc8513"))
+    (instances
+      (project "alu"
+        (path "/d701cd11-5b1a-4038-b153-85f70086a311/a15089ac-1986-4a09-be14-c991551f50f9"
+          (reference "C55")
+          (unit 1)))))
+  (global_label "nRST"
+    (shape passive)
+    (at 360.68 209.55 0)
+    (fields_autoplaced)
+    (effects
+      (font (size 1.27 1.27))
+      (justify left))
+    (uuid "b9753404-209e-48d4-8482-06fa637855a8")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 360.68 209.55 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide)))
+  (symbol
+    (lib_id "power:GND")
+    (at 360.68 217.17 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "b7fab1a4-23a5-406e-b786-f42da5a7c0df")
+    (property "Reference" "#PWR428"
+      (at 360.68 215.17 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Value" "GND"
+      (at 360.68 219.17 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (pin "1" (uuid "403e7fca-1211-487e-9579-f1081269589c"))
+    (instances
+      (project "alu"
+        (path "/d701cd11-5b1a-4038-b153-85f70086a311/a15089ac-1986-4a09-be14-c991551f50f9"
+          (reference "#PWR428")
+          (unit 1)))))
+  (symbol
+    (lib_id "Device:D")
+    (at 378.46 213.36 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "5e687ff9-9a67-4966-9180-4d319390a549")
+    (property "Reference" "D65"
+      (at 380.96 211.86 0)
+      (effects
+        (font (size 1.27 1.27))))
+    (property "Value" "1N4148W"
+      (at 380.96 214.86 0)
+      (effects
+        (font (size 1.27 1.27))))
+    (property "Footprint" "Diode_SMD:D_SOD-123"
+      (at 378.46 213.36 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Datasheet" "~"
+      (at 378.46 213.36 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "LCSC" "C81598"
+      (at 378.46 213.36 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (pin "1" (uuid "a52d878f-7455-4553-906c-9d2e63d4a180"))
+    (pin "2" (uuid "ce46bf3d-c7ad-4cec-ada9-3cb8c4114ef5"))
+    (instances
+      (project "alu"
+        (path "/d701cd11-5b1a-4038-b153-85f70086a311/a15089ac-1986-4a09-be14-c991551f50f9"
+          (reference "D65")
+          (unit 1)))))
+  (symbol
+    (lib_id "power:VCC")
+    (at 374.65 213.36 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "edadb4f9-3f1b-4c6f-a7bd-2ce25a8b8723")
+    (property "Reference" "#PWR429"
+      (at 374.65 211.36 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Value" "VCC"
+      (at 374.65 215.36 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (pin "1" (uuid "36c3d2a0-2087-45f1-a9cc-2dcd67bfa40e"))
+    (instances
+      (project "alu"
+        (path "/d701cd11-5b1a-4038-b153-85f70086a311/a15089ac-1986-4a09-be14-c991551f50f9"
+          (reference "#PWR429")
+          (unit 1)))))
+  (global_label "nRST"
+    (shape passive)
+    (at 382.27 213.36 0)
+    (fields_autoplaced)
+    (effects
+      (font (size 1.27 1.27))
+      (justify left))
+    (uuid "f06847c8-fedf-433e-8c2c-424af5f303f6")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 382.27 213.36 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide)))
+  (symbol
+    (lib_id "Device:R")
+    (at 345.44 233.68 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "0e84aaaf-d876-45fb-baea-e8740be28a98")
+    (property "Reference" "R2"
+      (at 347.94 232.18 0)
+      (effects
+        (font (size 1.27 1.27))))
+    (property "Value" "2k2"
+      (at 347.94 235.18 0)
+      (effects
+        (font (size 1.27 1.27))))
+    (property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+      (at 345.44 233.68 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Datasheet" "~"
+      (at 345.44 233.68 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "LCSC" "C4190"
+      (at 345.44 233.68 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (pin "1" (uuid "0e8ce054-0f5e-4b15-bf5b-570613bb5a28"))
+    (pin "2" (uuid "fa2d3996-031f-4d0d-927c-c7810202bad3"))
+    (instances
+      (project "alu"
+        (path "/d701cd11-5b1a-4038-b153-85f70086a311/a15089ac-1986-4a09-be14-c991551f50f9"
+          (reference "R2")
+          (unit 1)))))
+  (symbol
+    (lib_id "power:VCC")
+    (at 345.44 229.87 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "c47640c9-0633-4c46-b989-db6c42b1ccfc")
+    (property "Reference" "#PWR430"
+      (at 345.44 227.87 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Value" "VCC"
+      (at 345.44 231.87 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (pin "1" (uuid "20920972-2495-4f5d-8e67-c3efdb011599"))
+    (instances
+      (project "alu"
+        (path "/d701cd11-5b1a-4038-b153-85f70086a311/a15089ac-1986-4a09-be14-c991551f50f9"
+          (reference "#PWR430")
+          (unit 1)))))
+  (global_label "LED_PWR"
+    (shape passive)
+    (at 345.44 237.49 0)
+    (fields_autoplaced)
+    (effects
+      (font (size 1.27 1.27))
+      (justify left))
+    (uuid "5bc0b9dd-27bb-4256-8d4f-5c60fab0df29")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 345.44 237.49 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide)))
+  (symbol
+    (lib_id "Device:LED")
+    (at 378.46 233.68 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "33968726-ddbe-42f3-b93b-7ab930d4cf21")
+    (property "Reference" "D66"
+      (at 380.96 232.18 0)
+      (effects
+        (font (size 1.27 1.27))))
+    (property "Value" "LED verde"
+      (at 380.96 235.18 0)
+      (effects
+        (font (size 1.27 1.27))))
+    (property "Footprint" "LED_SMD:LED_0805_2012Metric"
+      (at 378.46 233.68 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Datasheet" "~"
+      (at 378.46 233.68 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "LCSC" "C2297"
+      (at 378.46 233.68 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (pin "1" (uuid "2658011a-7e2f-4f79-9807-e13592a24393"))
+    (pin "2" (uuid "5360fba0-9414-47e5-898f-fba614a71ecf"))
+    (instances
+      (project "alu"
+        (path "/d701cd11-5b1a-4038-b153-85f70086a311/a15089ac-1986-4a09-be14-c991551f50f9"
+          (reference "D66")
+          (unit 1)))))
+  (symbol
+    (lib_id "power:GND")
+    (at 374.65 233.68 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "45810262-0aca-4df3-a0c9-e4a53ff24c05")
+    (property "Reference" "#PWR431"
+      (at 374.65 231.68 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Value" "GND"
+      (at 374.65 235.68 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (pin "1" (uuid "40f0205f-4913-4e5e-9cc7-4bc5bc18d5ce"))
+    (instances
+      (project "alu"
+        (path "/d701cd11-5b1a-4038-b153-85f70086a311/a15089ac-1986-4a09-be14-c991551f50f9"
+          (reference "#PWR431")
+          (unit 1)))))
+  (global_label "LED_PWR"
+    (shape passive)
+    (at 382.27 233.68 0)
+    (fields_autoplaced)
+    (effects
+      (font (size 1.27 1.27))
+      (justify left))
+    (uuid "5f779781-73fa-4664-be84-0ca4af9fd76d")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 382.27 233.68 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide)))
+  (symbol
+    (lib_id "Connector:TestPoint")
+    (at 345.44 259.08 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "bb66b0da-39d2-41b5-a14b-3d3d90ecbb57")
+    (property "Reference" "TP2"
+      (at 347.94 257.58 0)
+      (effects
+        (font (size 1.27 1.27))))
+    (property "Value" "Clk"
+      (at 347.94 260.58 0)
+      (effects
+        (font (size 1.27 1.27))))
+    (property "Footprint" "TestPoint:TestPoint_THTPad_D2.0mm_Drill1.0mm"
+      (at 345.44 259.08 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Datasheet" "~"
+      (at 345.44 259.08 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (pin "1" (uuid "2a7dc2cb-0277-4557-b220-a7ae840e2b7e"))
+    (instances
+      (project "alu"
+        (path "/d701cd11-5b1a-4038-b153-85f70086a311/a15089ac-1986-4a09-be14-c991551f50f9"
+          (reference "TP2")
+          (unit 1)))))
+  (global_label "Clk"
+    (shape passive)
+    (at 345.44 259.08 270)
+    (fields_autoplaced)
+    (effects
+      (font (size 1.27 1.27))
+      (justify right))
+    (uuid "6a4f2fe1-58a3-420c-93d0-cca4e010ffd9")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 345.44 259.08 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide)))
+  (symbol
+    (lib_id "Connector:TestPoint")
+    (at 351.79 259.08 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "e547371c-092b-4e26-9e4a-1746cb8b74c4")
+    (property "Reference" "TP3"
+      (at 354.29 257.58 0)
+      (effects
+        (font (size 1.27 1.27))))
+    (property "Value" "O0"
+      (at 354.29 260.58 0)
+      (effects
+        (font (size 1.27 1.27))))
+    (property "Footprint" "TestPoint:TestPoint_THTPad_D2.0mm_Drill1.0mm"
+      (at 351.79 259.08 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Datasheet" "~"
+      (at 351.79 259.08 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (pin "1" (uuid "0f08f667-7b04-478f-80d2-e7cb4007ec23"))
+    (instances
+      (project "alu"
+        (path "/d701cd11-5b1a-4038-b153-85f70086a311/a15089ac-1986-4a09-be14-c991551f50f9"
+          (reference "TP3")
+          (unit 1)))))
+  (global_label "O0"
+    (shape passive)
+    (at 351.79 259.08 270)
+    (fields_autoplaced)
+    (effects
+      (font (size 1.27 1.27))
+      (justify right))
+    (uuid "ce3645fe-92ad-41f5-a4a2-a6c68dcf477b")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 351.79 259.08 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide)))
+  (symbol
+    (lib_id "Connector:TestPoint")
+    (at 358.14 259.08 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "3c1666f2-87a6-4a98-9c27-9164572fd42a")
+    (property "Reference" "TP1"
+      (at 360.64 257.58 0)
+      (effects
+        (font (size 1.27 1.27))))
+    (property "Value" "X0"
+      (at 360.64 260.58 0)
+      (effects
+        (font (size 1.27 1.27))))
+    (property "Footprint" "TestPoint:TestPoint_THTPad_D2.0mm_Drill1.0mm"
+      (at 358.14 259.08 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Datasheet" "~"
+      (at 358.14 259.08 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (pin "1" (uuid "3fd8f705-34d2-4b8d-a2f0-2ef0dd1a8a2f"))
+    (instances
+      (project "alu"
+        (path "/d701cd11-5b1a-4038-b153-85f70086a311/a15089ac-1986-4a09-be14-c991551f50f9"
+          (reference "TP1")
+          (unit 1)))))
+  (global_label "X0"
+    (shape passive)
+    (at 358.14 259.08 270)
+    (fields_autoplaced)
+    (effects
+      (font (size 1.27 1.27))
+      (justify right))
+    (uuid "be384949-93b4-4862-95a1-00333ebbb26e")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 358.14 259.08 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide)))
+  (symbol
+    (lib_id "Connector:TestPoint")
+    (at 364.49 259.08 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "56e2a42c-9093-4b4a-8381-a4fec4f897f3")
+    (property "Reference" "TP5"
+      (at 366.99 257.58 0)
+      (effects
+        (font (size 1.27 1.27))))
+    (property "Value" "f"
+      (at 366.99 260.58 0)
+      (effects
+        (font (size 1.27 1.27))))
+    (property "Footprint" "TestPoint:TestPoint_THTPad_D2.0mm_Drill1.0mm"
+      (at 364.49 259.08 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Datasheet" "~"
+      (at 364.49 259.08 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (pin "1" (uuid "57b8347d-5a14-4543-89ca-68e1ad4e8c35"))
+    (instances
+      (project "alu"
+        (path "/d701cd11-5b1a-4038-b153-85f70086a311/a15089ac-1986-4a09-be14-c991551f50f9"
+          (reference "TP5")
+          (unit 1)))))
+  (global_label "f"
+    (shape passive)
+    (at 364.49 259.08 270)
+    (fields_autoplaced)
+    (effects
+      (font (size 1.27 1.27))
+      (justify right))
+    (uuid "ff1058a5-80da-44ab-938f-1ad625189c4c")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 364.49 259.08 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide)))
+  (symbol
+    (lib_id "Connector:TestPoint")
+    (at 370.84 259.08 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "cfc6ff12-4d83-403e-acb1-c730b3487336")
+    (property "Reference" "TP8"
+      (at 373.34 257.58 0)
+      (effects
+        (font (size 1.27 1.27))))
+    (property "Value" "c16"
+      (at 373.34 260.58 0)
+      (effects
+        (font (size 1.27 1.27))))
+    (property "Footprint" "TestPoint:TestPoint_THTPad_D2.0mm_Drill1.0mm"
+      (at 370.84 259.08 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Datasheet" "~"
+      (at 370.84 259.08 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (pin "1" (uuid "7fa4f8a8-ddbc-494e-9e9a-aae8959957a2"))
+    (instances
+      (project "alu"
+        (path "/d701cd11-5b1a-4038-b153-85f70086a311/a15089ac-1986-4a09-be14-c991551f50f9"
+          (reference "TP8")
+          (unit 1)))))
+  (global_label "c16"
+    (shape passive)
+    (at 370.84 259.08 270)
+    (fields_autoplaced)
+    (effects
+      (font (size 1.27 1.27))
+      (justify right))
+    (uuid "b0027200-585f-4422-a686-579f782ba703")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 370.84 259.08 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide)))
+  (symbol
+    (lib_id "Connector:TestPoint")
+    (at 377.19 259.08 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "76e6acb4-3711-44e7-ac64-18147eb76481")
+    (property "Reference" "TP11"
+      (at 379.69 257.58 0)
+      (effects
+        (font (size 1.27 1.27))))
+    (property "Value" "RES15"
+      (at 379.69 260.58 0)
+      (effects
+        (font (size 1.27 1.27))))
+    (property "Footprint" "TestPoint:TestPoint_THTPad_D2.0mm_Drill1.0mm"
+      (at 377.19 259.08 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Datasheet" "~"
+      (at 377.19 259.08 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (pin "1" (uuid "c126f6ea-dfcc-4d8a-b115-75323b992e09"))
+    (instances
+      (project "alu"
+        (path "/d701cd11-5b1a-4038-b153-85f70086a311/a15089ac-1986-4a09-be14-c991551f50f9"
+          (reference "TP11")
+          (unit 1)))))
+  (global_label "RES15"
+    (shape passive)
+    (at 377.19 259.08 270)
+    (fields_autoplaced)
+    (effects
+      (font (size 1.27 1.27))
+      (justify right))
+    (uuid "251228ad-111d-4d6d-a09a-b30fd1b48a8d")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 377.19 259.08 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide)))
+  (symbol
+    (lib_id "Connector:TestPoint")
+    (at 383.54 259.08 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "5ad9dbd4-27ee-4c4e-886f-92ee3170be7a")
+    (property "Reference" "TP9"
+      (at 386.04 257.58 0)
+      (effects
+        (font (size 1.27 1.27))))
+    (property "Value" "RES0"
+      (at 386.04 260.58 0)
+      (effects
+        (font (size 1.27 1.27))))
+    (property "Footprint" "TestPoint:TestPoint_THTPad_D2.0mm_Drill1.0mm"
+      (at 383.54 259.08 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Datasheet" "~"
+      (at 383.54 259.08 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (pin "1" (uuid "461ec7df-7bbb-4ae4-b9a8-48916f0b5a7b"))
+    (instances
+      (project "alu"
+        (path "/d701cd11-5b1a-4038-b153-85f70086a311/a15089ac-1986-4a09-be14-c991551f50f9"
+          (reference "TP9")
+          (unit 1)))))
+  (global_label "RES0"
+    (shape passive)
+    (at 383.54 259.08 270)
+    (fields_autoplaced)
+    (effects
+      (font (size 1.27 1.27))
+      (justify right))
+    (uuid "9b349a43-85d8-4dfd-8aa7-e6d1d6895fd4")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 383.54 259.08 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide)))
+  (symbol
+    (lib_id "Connector:TestPoint")
+    (at 389.89 259.08 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "01d21a5c-2016-4876-9024-203713e49c9f")
+    (property "Reference" "TP10"
+      (at 392.39 257.58 0)
+      (effects
+        (font (size 1.27 1.27))))
+    (property "Value" "nZ"
+      (at 392.39 260.58 0)
+      (effects
+        (font (size 1.27 1.27))))
+    (property "Footprint" "TestPoint:TestPoint_THTPad_D2.0mm_Drill1.0mm"
+      (at 389.89 259.08 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Datasheet" "~"
+      (at 389.89 259.08 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (pin "1" (uuid "d3878958-198e-47da-affb-52ca611d4804"))
+    (instances
+      (project "alu"
+        (path "/d701cd11-5b1a-4038-b153-85f70086a311/a15089ac-1986-4a09-be14-c991551f50f9"
+          (reference "TP10")
+          (unit 1)))))
+  (global_label "nZ"
+    (shape passive)
+    (at 389.89 259.08 270)
+    (fields_autoplaced)
+    (effects
+      (font (size 1.27 1.27))
+      (justify right))
+    (uuid "8a4686d5-c1a7-498e-8a15-9d8d40c6c977")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 389.89 259.08 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide)))
+  (symbol
+    (lib_id "Connector:TestPoint")
+    (at 396.24 259.08 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "f17ff4ee-4bd7-4fbe-8a76-b91a00373c68")
+    (property "Reference" "TP6"
+      (at 398.74 257.58 0)
+      (effects
+        (font (size 1.27 1.27))))
+    (property "Value" "carry"
+      (at 398.74 260.58 0)
+      (effects
+        (font (size 1.27 1.27))))
+    (property "Footprint" "TestPoint:TestPoint_THTPad_D2.0mm_Drill1.0mm"
+      (at 396.24 259.08 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Datasheet" "~"
+      (at 396.24 259.08 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (pin "1" (uuid "2459e983-affd-422b-bac8-17c191d403fa"))
+    (instances
+      (project "alu"
+        (path "/d701cd11-5b1a-4038-b153-85f70086a311/a15089ac-1986-4a09-be14-c991551f50f9"
+          (reference "TP6")
+          (unit 1)))))
+  (global_label "carry"
+    (shape passive)
+    (at 396.24 259.08 270)
+    (fields_autoplaced)
+    (effects
+      (font (size 1.27 1.27))
+      (justify right))
+    (uuid "97250a4e-f27b-4a3d-a92b-37a6ca5b7f63")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 396.24 259.08 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide)))
+  (symbol
+    (lib_id "Connector:TestPoint")
+    (at 402.59 259.08 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "77117306-46e6-4a50-b145-c81db1f81190")
+    (property "Reference" "TP4"
+      (at 405.09 257.58 0)
+      (effects
+        (font (size 1.27 1.27))))
+    (property "Value" "GND"
+      (at 405.09 260.58 0)
+      (effects
+        (font (size 1.27 1.27))))
+    (property "Footprint" "TestPoint:TestPoint_THTPad_D2.0mm_Drill1.0mm"
+      (at 402.59 259.08 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Datasheet" "~"
+      (at 402.59 259.08 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (pin "1" (uuid "0c836701-3566-4217-9bf6-3aaaac1aa341"))
+    (instances
+      (project "alu"
+        (path "/d701cd11-5b1a-4038-b153-85f70086a311/a15089ac-1986-4a09-be14-c991551f50f9"
+          (reference "TP4")
+          (unit 1)))))
+  (symbol
+    (lib_id "power:GND")
+    (at 402.59 259.08 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "b6219e1a-755f-47d9-a02c-b3e51d7f72db")
+    (property "Reference" "#PWR432"
+      (at 402.59 257.08 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Value" "GND"
+      (at 402.59 261.08 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (pin "1" (uuid "804c2648-e78f-418c-bde4-5e92f1ba7ba8"))
+    (instances
+      (project "alu"
+        (path "/d701cd11-5b1a-4038-b153-85f70086a311/a15089ac-1986-4a09-be14-c991551f50f9"
+          (reference "#PWR432")
+          (unit 1)))))
+  (symbol
+    (lib_id "Connector:TestPoint")
+    (at 408.94 259.08 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "488b9346-7faf-41c5-a602-31f5ff1e0492")
+    (property "Reference" "TP7"
+      (at 411.44 257.58 0)
+      (effects
+        (font (size 1.27 1.27))))
+    (property "Value" "GND"
+      (at 411.44 260.58 0)
+      (effects
+        (font (size 1.27 1.27))))
+    (property "Footprint" "TestPoint:TestPoint_THTPad_D2.0mm_Drill1.0mm"
+      (at 408.94 259.08 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Datasheet" "~"
+      (at 408.94 259.08 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (pin "1" (uuid "1bc26d2b-c13f-4b62-98b2-3d90e5734895"))
+    (instances
+      (project "alu"
+        (path "/d701cd11-5b1a-4038-b153-85f70086a311/a15089ac-1986-4a09-be14-c991551f50f9"
+          (reference "TP7")
+          (unit 1)))))
+  (symbol
+    (lib_id "power:GND")
+    (at 408.94 259.08 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "97d6a25c-66d2-4971-9645-bb97cdf9fc86")
+    (property "Reference" "#PWR433"
+      (at 408.94 257.08 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (property "Value" "GND"
+      (at 408.94 261.08 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide))
+    (pin "1" (uuid "2b9aee19-dfde-4dd1-bd5d-9fa89f13a57e"))
+    (instances
+      (project "alu"
+        (path "/d701cd11-5b1a-4038-b153-85f70086a311/a15089ac-1986-4a09-be14-c991551f50f9"
+          (reference "#PWR433")
+          (unit 1)))))
+)

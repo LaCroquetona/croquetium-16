@@ -2213,19 +2213,19 @@
           (unit 1)))))
   (symbol
     (lib_id "power:VCC")
-    (at 76.2 116.84 0)
+    (at 83.82 116.84 0)
     (unit 1)
     (in_bom yes)
     (on_board yes)
     (dnp no)
     (uuid "ed12f915-bff3-4d1e-acc5-d34a44f00f01")
     (property "Reference" "#PWR360"
-      (at 76.2 114.84 0)
+      (at 83.82 114.84 0)
       (effects
         (font (size 1.27 1.27))
         hide))
     (property "Value" "VCC"
-      (at 76.2 118.84 0)
+      (at 83.82 118.84 0)
       (effects
         (font (size 1.27 1.27))
         hide))
@@ -2237,66 +2237,66 @@
           (unit 1)))))
   (global_label "RES15"
     (shape passive)
-    (at 78.74 116.84 270)
+    (at 81.28 116.84 270)
     (fields_autoplaced)
     (effects
       (font (size 1.27 1.27))
       (justify right))
     (uuid "db58bd6e-206c-47e2-856e-5828441e67fe")
     (property "Intersheetrefs" "${INTERSHEET_REFS}"
-      (at 78.74 116.84 0)
+      (at 81.28 116.84 0)
       (effects
         (font (size 1.27 1.27))
         hide)))
   (global_label "nZ"
     (shape passive)
-    (at 81.28 116.84 270)
+    (at 78.74 116.84 270)
     (fields_autoplaced)
     (effects
       (font (size 1.27 1.27))
       (justify right))
     (uuid "3471d5a2-6686-4525-8c16-f5b1d974fb56")
     (property "Intersheetrefs" "${INTERSHEET_REFS}"
-      (at 81.28 116.84 0)
+      (at 78.74 116.84 0)
       (effects
         (font (size 1.27 1.27))
         hide)))
   (global_label "sx"
     (shape passive)
-    (at 83.82 116.84 270)
+    (at 76.2 116.84 270)
     (fields_autoplaced)
     (effects
       (font (size 1.27 1.27))
       (justify right))
     (uuid "6f416a98-15d0-430b-9a48-c1582312f4d6")
     (property "Intersheetrefs" "${INTERSHEET_REFS}"
-      (at 83.82 116.84 0)
+      (at 76.2 116.84 0)
       (effects
         (font (size 1.27 1.27))
         hide)))
   (label "LED_sx"
-    (at 83.82 106.68 90)
+    (at 76.2 106.68 90)
     (fields_autoplaced)
     (effects
       (font (size 1.27 1.27))
       (justify left))
     (uuid "6eecc9a8-2997-447a-ad19-3b813b83ccbc"))
   (label "LED_P"
-    (at 81.28 106.68 90)
+    (at 78.74 106.68 90)
     (fields_autoplaced)
     (effects
       (font (size 1.27 1.27))
       (justify left))
     (uuid "52bb1031-185c-4a12-9785-63145a261299"))
   (label "LED_N"
-    (at 78.74 106.68 90)
+    (at 81.28 106.68 90)
     (fields_autoplaced)
     (effects
       (font (size 1.27 1.27))
       (justify left))
     (uuid "a5f39b8e-3743-4c2d-99a9-eaafc40c01cb"))
   (label "LED_Z"
-    (at 76.2 106.68 90)
+    (at 83.82 106.68 90)
     (fields_autoplaced)
     (effects
       (font (size 1.27 1.27))
@@ -2647,79 +2647,79 @@
           (unit 1)))))
   (global_label "zx"
     (shape passive)
-    (at 76.2 205.74 270)
+    (at 83.82 205.74 270)
     (fields_autoplaced)
     (effects
       (font (size 1.27 1.27))
       (justify right))
     (uuid "de096bf9-b1d6-4b16-a7cb-9f9d99159722")
     (property "Intersheetrefs" "${INTERSHEET_REFS}"
-      (at 76.2 205.74 0)
+      (at 83.82 205.74 0)
       (effects
         (font (size 1.27 1.27))
         hide)))
   (global_label "nx"
-    (shape passive)
-    (at 78.74 205.74 270)
-    (fields_autoplaced)
-    (effects
-      (font (size 1.27 1.27))
-      (justify right))
-    (uuid "08baf9ce-bc2d-4aee-9afe-87b244e9d4bc")
-    (property "Intersheetrefs" "${INTERSHEET_REFS}"
-      (at 78.74 205.74 0)
-      (effects
-        (font (size 1.27 1.27))
-        hide)))
-  (global_label "sy"
     (shape passive)
     (at 81.28 205.74 270)
     (fields_autoplaced)
     (effects
       (font (size 1.27 1.27))
       (justify right))
-    (uuid "3553a44d-0155-430c-b795-59a5ed1c79fc")
+    (uuid "08baf9ce-bc2d-4aee-9afe-87b244e9d4bc")
     (property "Intersheetrefs" "${INTERSHEET_REFS}"
       (at 81.28 205.74 0)
       (effects
         (font (size 1.27 1.27))
         hide)))
+  (global_label "sy"
+    (shape passive)
+    (at 78.74 205.74 270)
+    (fields_autoplaced)
+    (effects
+      (font (size 1.27 1.27))
+      (justify right))
+    (uuid "3553a44d-0155-430c-b795-59a5ed1c79fc")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 78.74 205.74 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide)))
   (global_label "zy"
     (shape passive)
-    (at 83.82 205.74 270)
+    (at 76.2 205.74 270)
     (fields_autoplaced)
     (effects
       (font (size 1.27 1.27))
       (justify right))
     (uuid "4da3dc9e-ff00-47c3-bcf8-aa1befecc78a")
     (property "Intersheetrefs" "${INTERSHEET_REFS}"
-      (at 83.82 205.74 0)
+      (at 76.2 205.74 0)
       (effects
         (font (size 1.27 1.27))
         hide)))
   (label "LED_zy"
-    (at 83.82 195.58 90)
+    (at 76.2 195.58 90)
     (fields_autoplaced)
     (effects
       (font (size 1.27 1.27))
       (justify left))
     (uuid "87e8f81f-8448-4770-a6db-62f656e2a2d9"))
   (label "LED_sy"
-    (at 81.28 195.58 90)
+    (at 78.74 195.58 90)
     (fields_autoplaced)
     (effects
       (font (size 1.27 1.27))
       (justify left))
     (uuid "8eba1423-b6c4-4697-ae1c-44a55fe9a0d2"))
   (label "LED_nx"
-    (at 78.74 195.58 90)
+    (at 81.28 195.58 90)
     (fields_autoplaced)
     (effects
       (font (size 1.27 1.27))
       (justify left))
     (uuid "a8024b35-1d45-47d7-b234-16cc5ae4d6f7"))
   (label "LED_zx"
-    (at 76.2 195.58 90)
+    (at 83.82 195.58 90)
     (fields_autoplaced)
     (effects
       (font (size 1.27 1.27))
@@ -3092,79 +3092,79 @@
           (unit 1)))))
   (global_label "ny"
     (shape passive)
-    (at 76.2 294.64 270)
+    (at 83.82 294.64 270)
     (fields_autoplaced)
     (effects
       (font (size 1.27 1.27))
       (justify right))
     (uuid "e486e1a2-121e-4e4b-979d-3f977bb0fc2b")
     (property "Intersheetrefs" "${INTERSHEET_REFS}"
-      (at 76.2 294.64 0)
+      (at 83.82 294.64 0)
       (effects
         (font (size 1.27 1.27))
         hide)))
   (global_label "f"
-    (shape passive)
-    (at 78.74 294.64 270)
-    (fields_autoplaced)
-    (effects
-      (font (size 1.27 1.27))
-      (justify right))
-    (uuid "230e9ed0-dd6c-4092-830b-8a4176e44bd2")
-    (property "Intersheetrefs" "${INTERSHEET_REFS}"
-      (at 78.74 294.64 0)
-      (effects
-        (font (size 1.27 1.27))
-        hide)))
-  (global_label "no"
     (shape passive)
     (at 81.28 294.64 270)
     (fields_autoplaced)
     (effects
       (font (size 1.27 1.27))
       (justify right))
-    (uuid "c7153d36-9f65-4259-bcdf-80c29d791c7e")
+    (uuid "230e9ed0-dd6c-4092-830b-8a4176e44bd2")
     (property "Intersheetrefs" "${INTERSHEET_REFS}"
       (at 81.28 294.64 0)
       (effects
         (font (size 1.27 1.27))
         hide)))
+  (global_label "no"
+    (shape passive)
+    (at 78.74 294.64 270)
+    (fields_autoplaced)
+    (effects
+      (font (size 1.27 1.27))
+      (justify right))
+    (uuid "c7153d36-9f65-4259-bcdf-80c29d791c7e")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 78.74 294.64 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide)))
   (global_label "mitad"
     (shape passive)
-    (at 83.82 294.64 270)
+    (at 76.2 294.64 270)
     (fields_autoplaced)
     (effects
       (font (size 1.27 1.27))
       (justify right))
     (uuid "febc40f9-87e6-4b7a-a6a7-5e1ce6fb923a")
     (property "Intersheetrefs" "${INTERSHEET_REFS}"
-      (at 83.82 294.64 0)
+      (at 76.2 294.64 0)
       (effects
         (font (size 1.27 1.27))
         hide)))
   (label "LED_mitad"
-    (at 83.82 284.48 90)
+    (at 76.2 284.48 90)
     (fields_autoplaced)
     (effects
       (font (size 1.27 1.27))
       (justify left))
     (uuid "acad0a48-1a02-4745-a8e6-d587c6268115"))
   (label "LED_no"
-    (at 81.28 284.48 90)
+    (at 78.74 284.48 90)
     (fields_autoplaced)
     (effects
       (font (size 1.27 1.27))
       (justify left))
     (uuid "ef6aa376-966f-441a-bb7f-75f95480630c"))
   (label "LED_f"
-    (at 78.74 284.48 90)
+    (at 81.28 284.48 90)
     (fields_autoplaced)
     (effects
       (font (size 1.27 1.27))
       (justify left))
     (uuid "89a07e1a-1cba-46c2-9e48-73f3bf2fa348"))
   (label "LED_ny"
-    (at 76.2 284.48 90)
+    (at 83.82 284.48 90)
     (fields_autoplaced)
     (effects
       (font (size 1.27 1.27))
@@ -3537,79 +3537,79 @@
           (unit 1)))))
   (global_label "cin"
     (shape passive)
-    (at 116.84 99.06 270)
+    (at 124.46 99.06 270)
     (fields_autoplaced)
     (effects
       (font (size 1.27 1.27))
       (justify right))
     (uuid "69b50b56-a263-4223-9d73-978c95bf5f99")
     (property "Intersheetrefs" "${INTERSHEET_REFS}"
-      (at 116.84 99.06 0)
+      (at 124.46 99.06 0)
       (effects
         (font (size 1.27 1.27))
         hide)))
   (global_label "carry"
-    (shape passive)
-    (at 119.38 99.06 270)
-    (fields_autoplaced)
-    (effects
-      (font (size 1.27 1.27))
-      (justify right))
-    (uuid "131b346c-4f16-4d93-90a0-31daf6284156")
-    (property "Intersheetrefs" "${INTERSHEET_REFS}"
-      (at 119.38 99.06 0)
-      (effects
-        (font (size 1.27 1.27))
-        hide)))
-  (global_label "rotar"
     (shape passive)
     (at 121.92 99.06 270)
     (fields_autoplaced)
     (effects
       (font (size 1.27 1.27))
       (justify right))
-    (uuid "80164bc3-e94e-4837-99c1-3f30556f2b03")
+    (uuid "131b346c-4f16-4d93-90a0-31daf6284156")
     (property "Intersheetrefs" "${INTERSHEET_REFS}"
       (at 121.92 99.06 0)
       (effects
         (font (size 1.27 1.27))
         hide)))
+  (global_label "rotar"
+    (shape passive)
+    (at 119.38 99.06 270)
+    (fields_autoplaced)
+    (effects
+      (font (size 1.27 1.27))
+      (justify right))
+    (uuid "80164bc3-e94e-4837-99c1-3f30556f2b03")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 119.38 99.06 0)
+      (effects
+        (font (size 1.27 1.27))
+        hide)))
   (global_label "encadenar"
     (shape passive)
-    (at 124.46 99.06 270)
+    (at 116.84 99.06 270)
     (fields_autoplaced)
     (effects
       (font (size 1.27 1.27))
       (justify right))
     (uuid "fefe493e-b4ec-4ced-9dba-95576ec4d415")
     (property "Intersheetrefs" "${INTERSHEET_REFS}"
-      (at 124.46 99.06 0)
+      (at 116.84 99.06 0)
       (effects
         (font (size 1.27 1.27))
         hide)))
   (label "LED_encadenar"
-    (at 124.46 88.9 90)
+    (at 116.84 88.9 90)
     (fields_autoplaced)
     (effects
       (font (size 1.27 1.27))
       (justify left))
     (uuid "09972191-63d6-4bc6-abea-77e7382b912b"))
   (label "LED_rotar"
-    (at 121.92 88.9 90)
+    (at 119.38 88.9 90)
     (fields_autoplaced)
     (effects
       (font (size 1.27 1.27))
       (justify left))
     (uuid "317064d4-e908-4db3-90d1-2d1e1f40fa00"))
   (label "LED_carry"
-    (at 119.38 88.9 90)
+    (at 121.92 88.9 90)
     (fields_autoplaced)
     (effects
       (font (size 1.27 1.27))
       (justify left))
     (uuid "20511aa6-efb0-40ae-8166-e86bbe833051"))
   (label "LED_cin"
-    (at 116.84 88.9 90)
+    (at 124.46 88.9 90)
     (fields_autoplaced)
     (effects
       (font (size 1.27 1.27))

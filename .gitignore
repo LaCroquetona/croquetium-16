@@ -12,4 +12,9 @@ fp-info-cache
 *_report.txt
 
 # Datasheets: en el repo solo la ultima revision de cada placa
-placas/datasheets/*Rev0.2*
+placas/datasheets/CQ-ALU16_Rev0.2*
+placas/datasheets/CQ-ALU16_Rev0.3*
+
+# Archivos de paso de Freerouting
+placas/*/*.dsn
+placas/*/*.ses

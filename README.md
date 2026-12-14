@@ -462,17 +462,21 @@ Cuatro rebanadas en fila (`nucleo_chips.dig`). Entre ellas solo pasan tres cable
 
 ### La placa en KiCad
 
-En `placas/alu/` está el proyecto de KiCad de la ALU con LEDs (versión 4.5): el esquema en varias hojas (conectores, control, una por cada rebanada de 4 bits, extremos, flag Z y LEDs) y la placa de 100 × 100 mm y 4 capas, enrutada, con cuatro taladros M3. Las conexiones salen de las mismas que `alu_chips.dig`. En `gerber/` y `jlc/` están los archivos para pedirla montada (gerbers, taladros, lista de piezas y posiciones).
+![Placa de la ALU, vista isométrica](docs/img/placas/alu_isometrica.png)
+
+En `placas/alu/` está el proyecto de KiCad de la ALU con LEDs (versión 5.0): el esquema en varias hojas (conectores, control, una por cada rebanada de 4 bits, extremos, flag Z y LEDs) y la placa de 100 × 100 mm y 4 capas, enrutada, con cuatro taladros M3. Las conexiones salen de las mismas que `alu_chips.dig`. En `gerber/` y `jlc/` están los archivos para pedirla montada (gerbers, taladros, lista de piezas y posiciones).
 
 Lleva un chip más que en Digital: un **74HCT541** entre la ROM y las 8 señales. La ROM saca niveles TTL (un 1 puede ser solo 2,4 V) y un PicoROM saca 3,3 V, pero los 74HC necesitan unos 3,5 V para leer un 1. El 541 lee niveles TTL y saca 5 V; además mueve los LEDs de esas señales.
 
-- 64 LEDs con 2,2 kΩ: RES en rojo; Z, N y P en verde; las 8 señales de la ROM, mitad y cin en amarillo; carry, rotar y encadenar en azul; X e Y en blanco.
+- 64 LEDs con 2,2 kΩ: RES en rojo; Z, N y P en verde; las 8 señales de la ROM, mitad y cin en amarillo; carry, rotar y encadenar en azul; X e Y en blanco. Uno más, verde, avisa de que hay alimentación.
+- Reset al encender: una resistencia, un condensador y un diodo ponen carry, rotar y encadenar a 0. También se puede resetear desde fuera por el pin 14 del conector de control (`~RST`).
+- 11 puntos de medida en el borde derecho, en tres grupos, para medir los tiempos con la placa montada.
 - Conectores por grupos, por debajo de la placa: X a la izquierda, Y a la derecha, RES + carry + ~Z abajo, control y alimentación arriba. Las entradas llevan pull-downs de 10 kΩ para que no floten sin la placa de pruebas.
-- Un condensador de 100 nF por chip y dos de 10 µF en la entrada; planos de GND y VCC en las capas de dentro.
+- Un condensador de 100 nF junto a cada chip y tres de 10 µF de reserva; planos de GND y VCC en las capas de dentro.
 - Chips en TSSOP, resistencias de los LEDs en redes de 4 y conectores de 1,27 mm: así cabe en 100 × 100 mm. Los bits van en columnas como un número (el 15 a la izquierda) y los datos bajan en el orden en que se calculan; los LEDs de X e Y quedan encima de sus bits y los de RES debajo.
 - Cada pieza lleva el fabricante, la referencia y su número de LCSC. Por detrás lleva serigrafiadas las 32 operaciones con sus señales, los modos y el logo.
 
-Todo lo de la placa (patillaje de los conectores, tiempos, consumo, LEDs, lista de piezas y medidas) está en su datasheet: [`placas/datasheets/CQ-ALU16_Rev0.3.pdf`](placas/datasheets/CQ-ALU16_Rev0.3.pdf).
+Todo lo de la placa (patillaje de los conectores, tiempos, consumo, LEDs, lista de piezas y medidas) está en su datasheet: [`placas/datasheets/CQ-ALU16_Rev0.4.pdf`](placas/datasheets/CQ-ALU16_Rev0.4.pdf).
 
 ## A y M y B y N en chips
 

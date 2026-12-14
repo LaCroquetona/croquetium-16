@@ -3290,30 +3290,19 @@
         (path "/d701cd11-5b1a-4038-b153-85f70086a311/2d548b60-9f0c-45d4-899f-e12f2689b026"
           (reference "U5")
           (unit 1)))))
-  (symbol
-    (lib_id "power:VCC")
-    (at 177.32 92.71 0)
-    (unit 1)
-    (in_bom yes)
-    (on_board yes)
-    (dnp no)
-    (uuid "908165d5-950d-4cc2-9a51-658d0a1da85e")
-    (property "Reference" "#PWR103"
-      (at 177.32 90.71 0)
+  (global_label "nRST"
+    (shape passive)
+    (at 177.32 92.71 180)
+    (fields_autoplaced)
+    (effects
+      (font (size 1.27 1.27))
+      (justify right))
+    (uuid "48ea6510-0dae-4cbf-9df9-465684a7dd58")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 177.32 92.71 0)
       (effects
         (font (size 1.27 1.27))
-        hide))
-    (property "Value" "VCC"
-      (at 177.32 94.71 0)
-      (effects
-        (font (size 1.27 1.27))
-        hide))
-    (pin "1" (uuid "494f123e-af61-4a6e-9747-2d05494e933e"))
-    (instances
-      (project "alu"
-        (path "/d701cd11-5b1a-4038-b153-85f70086a311/2d548b60-9f0c-45d4-899f-e12f2689b026"
-          (reference "#PWR103")
-          (unit 1)))))
+        hide)))
   (global_label "rotar"
     (shape passive)
     (at 177.32 95.25 180)
